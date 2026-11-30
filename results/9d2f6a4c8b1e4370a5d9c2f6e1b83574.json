@@ -1,0 +1,52 @@
+{
+  "schema": "chat-cloud-result/v2",
+  "job_id": "9d2f6a4c8b1e4370a5d9c2f6e1b83574",
+  "stream_id": "stream_22036b923f",
+  "stream_name": "ОТ ФУНДАМЕНТА ДА КРОВЛИ",
+  "repository": "dbnzzdbnz/servis-remstroi",
+  "branch": "main",
+  "status": "completed",
+  "local_sandbox_job_id": "631b211e37c94e7da68e345e255566da",
+  "duration_seconds": 18.386,
+  "started_at": "2026-11-30T18:24:20Z",
+  "finished_at": "2026-11-30T18:24:20Z",
+  "source_sha": "527515831b9473f2bb329e880764ab26d181432e",
+  "input_files": [],
+  "output_files": [
+    {
+      "name": "deployment_report.json",
+      "path": "artifacts/9d2f6a4c8b1e4370a5d9c2f6e1b83574/deployment_report.json",
+      "size": 5108,
+      "sha256": "eae1dba6312b66c869350194cfe940644ce0943c8150329be60616a2b21b9cb5"
+    },
+    {
+      "name": "index-before.html",
+      "path": "artifacts/9d2f6a4c8b1e4370a5d9c2f6e1b83574/index-before.html",
+      "size": 37991,
+      "sha256": "c2146f436524f3aba9d757fe88b5ced124e61cfbe3a6dc47a5c7b99f70130c28"
+    },
+    {
+      "name": "index-readback.html",
+      "path": "artifacts/9d2f6a4c8b1e4370a5d9c2f6e1b83574/index-readback.html",
+      "size": 43464,
+      "sha256": "22dfe8e20805eff06d69eddbc80c1429e82fa6c6e277a497f53e25bc096cd9cc"
+    },
+    {
+      "name": "index.html",
+      "path": "artifacts/9d2f6a4c8b1e4370a5d9c2f6e1b83574/index.html",
+      "size": 43464,
+      "sha256": "22dfe8e20805eff06d69eddbc80c1429e82fa6c6e277a497f53e25bc096cd9cc"
+    }
+  ],
+  "output_warnings": [],
+  "report": {
+    "status": "ok",
+    "exit_code": 0,
+    "stdout": "{\r\n  \"job_id\": \"9d2f6a4c8b1e4370a5d9c2f6e1b83574\",\r\n  \"status\": \"published\",\r\n  \"asset_checks\": [\r\n    {\r\n      \"name\": \"service-foundation.png\",\r\n      \"remote_sha256\": \"ce9720acc4342d7114e01144d8257ef7e9b7f98377b4e8fdb80692ef75d8e992\",\r\n      \"expected_sha256\": \"ce9720acc4342d7114e01144d8257ef7e9b7f98377b4e8fdb80692ef75d8e992\"\r\n    },\r\n    {\r\n      \"name\": \"service-roof.png\",\r\n      \"remote_sha256\": \"acadef6e35aee6889d70a92425f90452d644de0c01dfa526b1ddb77a594f46bd\",\r\n      \"expected_sha256\": \"acadef6e35aee6889d70a92425f90452d644de0c01dfa526b1ddb77a594f46bd\"\r\n    },\r\n    {\r\n      \"name\": \"service-exterior.png\",\r\n      \"remote_sha256\": \"7d6e0cc4ce0dcd569fc7cf20aaac0b3221ffa7ed2be39a263254484f394bb86e\",\r\n      \"expected_sha256\": \"7d6e0cc4ce0dcd569fc7cf20aaac0b3221ffa7ed2be39a263254484f394bb86e\"\r\n    },\r\n    {\r\n      \"name\": \"service-interior.png\",\r\n      \"remote_sha256\": \"dc49f5c2c3c20a1ae11c46d9eb303f99b71241db89ae6c03940f37a3a3f1eb85\",\r\n      \"expected_sha256\": \"dc49f5c2c3c20a1ae11c46d9eb303f99b71241db89ae6c03940f37a3a3f1eb85\"\r\n    },\r\n    {\r\n      \"name\": \"service-renovation.png\",\r\n      \"remote_sha256\": \"eb7318228da89b4d0c3080501c08b1a3036120f9364e8d846e391163c56e0c2e\",\r\n      \"expected_sha256\": \"eb7318228da89b4d0c3080501c08b1a3036120f9364e8d846e391163c56e0c2e\"\r\n    },\r\n    {\r\n      \"name\": \"service-terrace.png\",\r\n      \"remote_sha256\": \"367733d9ce4a4d72bcf29228facbddc6d5ab9b264ecd9f004555bbc5fa36263d\",\r\n      \"expected_sha256\": \"367733d9ce4a4d72bcf29228facbddc6d5ab9b264ecd9f004555bbc5fa36263d\"\r\n    }\r\n  ],\r\n  \"index_before\": {\r\n    \"size\": 37991,\r\n    \"sha256\": \"c2146f436524f3aba9d757fe88b5ced124e61cfbe3a6dc47a5c7b99f70130c28\",\r\n    \"read_result\": {\r\n      \"path\": \"C:\\\\Users\\\\dbnzd\\\\OneDrive\\\\Рабочий стол\\\\CloudAgent_4\\\\jobs\\\\streams\\\\stream_22036b923f\\\\9d2f6a4c8b1e4370a5d9c2f6e1b83574\\\\output\\\\index-before.html\",\r\n      \"bytes\": 37991,\r\n      \"sha256\": \"c2146f436524f3aba9d757fe88b5ced124e61cfbe3a6dc47a5c7b99f70130c28\",\r\n      \"resumed\": false\r\n    }\r\n  },\r\n  \"html_structure\": {\r\n    \"service_cards\": 6,\r\n    \"categories\": 6,\r\n    \"photo_icons\": 6,\r\n    \"numbers\": 0,\r\n    \"plus_controls\": 0,\r\n    \"old_chevron_markup\": 0,\r\n    \"hamburger\": 1\r\n  },\r\n  \"index_write\": {\r\n    \"result\": {\r\n      \"upload_id\": \"53bf8518485c54d6e71cba5ca23204b6\",\r\n      \"path\": \"index.html\",\r\n      \"bytes\": 43464,\r\n      \"sha256\": \"22dfe8e20805eff06d69eddbc80c1429e82fa6c6e277a497f53e25bc096cd9cc\",\r\n      \"backup\": {\r\n        \"schema\": \"cloud-agent-site-file-backup/v1\",\r\n        \"remote_path\": \"index.html\",\r\n        \"backup_path\": \"C:\\\\Users\\\\dbnzd\\\\OneDrive\\\\Рабочий стол\\\\CloudAgent_4\\\\backups\\\\site_files\\\\20261130T182406652919Z-bbbcc6\\\\index.html.bak\",\r\n        \"created_at\": \"2026-11-30T18:24:07.245051+00:00\",\r\n        \"size_bytes\": 37991,\r\n        \"sha256\": \"c2146f436524f3aba9d757fe88b5ced124e61cfbe3a6dc47a5c7b99f70130c28\"\r\n      },\r\n      \"committed\": true\r\n    },\r\n    \"size\": 43464,\r\n    \"sha256\": \"22dfe8e20805eff06d69eddbc80c1429e82fa6c6e277a497f53e25bc096cd9cc\",\r\n    \"remote_sha256\": \"22dfe8e20805eff06d69eddbc80c1429e82fa6c6e277a497f53e25bc096cd9cc\"\r\n  },\r\n  \"index_readback\": {\r\n    \"size\": 43464,\r\n    \"sha256\": \"22dfe8e20805eff06d69eddbc80c1429e82fa6c6e277a497f53e25bc096cd9cc\",\r\n    \"expected\": \"22dfe8e20805eff06d69eddbc80c1429e82fa6c6e277a497f53e25bc096cd9cc\",\r\n    \"result\": {\r\n      \"path\": \"C:\\\\Users\\\\dbnzd\\\\OneDrive\\\\Рабочий стол\\\\CloudAgent_4\\\\jobs\\\\streams\\\\stream_22036b923f\\\\9d2f6a4c8b1e4370a5d9c2f6e1b83574\\\\output\\\\index-readback.html\",\r\n      \"bytes\": 43464,\r\n      \"sha256\": \"22dfe8e20805eff06d69eddbc80c1429e82fa6c6e277a497f53e25bc096cd9cc\",\r\n      \"resumed\": false\r\n    }\r\n  },\r\n  \"http_root\": {\r\n    \"status\": 200,\r\n    \"content_type\": \"text/html; charset=utf-8\"\r\n  },\r\n  \"http_images\": [\r\n    {\r\n      \"name\": \"service-foundation.png\",\r\n      \"status\": 200,\r\n      \"content_type\": \"image/png\",\r\n      \"size\": 1387590,\r\n      \"sha256\": \"ce9720acc4342d7114e01144d8257ef7e9b7f98377b4e8fdb80692ef75d8e992\"\r\n    },\r\n    {\r\n      \"name\": \"service-roof.png\",\r\n      \"status\": 200,\r\n      \"content_type\": \"image/png\",\r\n      \"size\": 1289745,\r\n      \"sha256\": \"acadef6e35aee6889d70a92425f90452d644de0c01dfa526b1ddb77a594f46bd\"\r\n    },\r\n    {\r\n      \"name\": \"service-exterior.png\",\r\n      \"status\": 200,\r\n      \"content_type\": \"image/png\",\r\n      \"size\": 1433082,\r\n      \"sha256\": \"7d6e0cc4ce0dcd569fc7cf20aaac0b3221ffa7ed2be39a263254484f394bb86e\"\r\n    },\r\n    {\r\n      \"name\": \"service-interior.png\",\r\n      \"status\": 200,\r\n      \"content_type\": \"image/png\",\r\n      \"size\": 1345620,\r\n      \"sha256\": \"dc49f5c2c3c20a1ae11c46d9eb303f99b71241db89ae6c03940f37a3a3f1eb85\"\r\n    },\r\n    {\r\n      \"name\": \"service-renovation.png\",\r\n      \"status\": 200,\r\n      \"content_type\": \"image/png\",\r\n      \"size\": 1429956,\r\n      \"sha256\": \"eb7318228da89b4d0c3080501c08b1a3036120f9364e8d846e391163c56e0c2e\"\r\n    },\r\n    {\r\n      \"name\": \"service-terrace.png\",\r\n      \"status\": 200,\r\n      \"content_type\": \"image/png\",\r\n      \"size\": 1479760,\r\n      \"sha256\": \"367733d9ce4a4d72bcf29228facbddc6d5ab9b264ecd9f004555bbc5fa36263d\"\r\n    }\r\n  ]\r\n}\r\n",
+    "stderr": "",
+    "duration_sec": 6.874,
+    "files": [],
+    "files_skipped": [],
+    "job": "631b211e37c94e7da68e345e255566da"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "schema": "chat-cloud-result/v2",
+  "job_id": "c9e51a7d3b4f4281a8d6e2f0c7b93514",
+  "stream_id": "stream_22036b923f",
+  "stream_name": "ОТ ФУНДАМЕНТА ДА КРОВЛИ",
+  "repository": "dbnzzdbnz/servis-remstroi",
+  "branch": "main",
+  "status": "completed",
+  "local_sandbox_job_id": "e056137215264557a7194f772e00d51d",
+  "duration_seconds": 7.519,
+  "started_at": "2026-11-30T14:26:55Z",
+  "finished_at": "2026-11-30T14:26:55Z",
+  "source_sha": "888f07bcf4e02f4bb9ff8d02c2b6a29b64ad680c",
+  "input_files": [],
+  "output_files": [
+    {
+      "name": "logo_transparency_report.json",
+      "path": "artifacts/c9e51a7d3b4f4281a8d6e2f0c7b93514/logo_transparency_report.json",
+      "size": 236,
+      "sha256": "8569bff9e33c5d71a57a41aa09eb09ee9ca962f70076748a82ff986a72baf3a4"
+    }
+  ],
+  "output_warnings": [],
+  "report": {
+    "status": "ok",
+    "exit_code": 0,
+    "stdout": "{\r\n  \"status\": \"failed\",\r\n  \"target\": \"servis-logo-6.png\",\r\n  \"error_type\": \"RuntimeError\",\r\n  \"error\": \"Generated Crazyrouter image not uniquely found in this Cloud Agent jobs folder (matches=0, verified=0); no website file changed\"\r\n}\r\n",
+    "stderr": "",
+    "duration_sec": 0.805,
+    "files": [],
+    "files_skipped": [],
+    "job": "e056137215264557a7194f772e00d51d"
+  }
+}

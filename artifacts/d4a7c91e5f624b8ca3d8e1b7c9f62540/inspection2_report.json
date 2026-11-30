@@ -1,0 +1,824 @@
+{
+  "job_id": "d4a7c91e5f624b8ca3d8e1b7c9f62540",
+  "status": "completed",
+  "site_api": {
+    "capabilities": {
+      "handler_version": "2.4.1",
+      "api_version": 2,
+      "php_version": "8.5.13",
+      "sapi": "apache2handler",
+      "extensions": {
+        "pdo_drivers": [
+          "dblib",
+          "firebird",
+          "mysql",
+          "odbc",
+          "pgsql",
+          "sqlite"
+        ],
+        "zip": true,
+        "curl": true,
+        "mbstring": true,
+        "mysqli": true
+      },
+      "features": {
+        "pagination": true,
+        "recursive_inventory": true,
+        "inventory_snapshots": true,
+        "sha256": true,
+        "resumable_upload": true,
+        "backup_list_restore": true,
+        "zip_create": true,
+        "zip_list_test_extract": true,
+        "database": false,
+        "database_export": false,
+        "database_table_backups": false,
+        "database_write": false,
+        "database_group_restore": false,
+        "database_idempotency": false
+      },
+      "limits": {
+        "list_page_max": 1000,
+        "walk_page_max": 500,
+        "read_write_chunk_bytes": 1048576,
+        "upload_chunk_bytes": 1048576,
+        "walk_scan_max_entries": 500000,
+        "upload_session_max_age_seconds": 86400,
+        "inventory_snapshot_max_age_seconds": 3600
+      }
+    },
+    "read_index_result": {
+      "path": "C:\\Users\\dbnzd\\OneDrive\\Рабочий стол\\CloudAgent_4\\jobs\\streams\\stream_22036b923f\\d4a7c91e5f624b8ca3d8e1b7c9f62540\\output\\current-index.html",
+      "bytes": 43464,
+      "sha256": "22dfe8e20805eff06d69eddbc80c1429e82fa6c6e277a497f53e25bc096cd9cc",
+      "resumed": false
+    },
+    "index_bytes": 43464,
+    "index_sha256": {
+      "path": "index.html",
+      "size": 43464,
+      "sha256": "22dfe8e20805eff06d69eddbc80c1429e82fa6c6e277a497f53e25bc096cd9cc"
+    }
+  },
+  "current_site": {
+    "title": "Servis-Remstroi — ремонт и строительство от фундамента до кровли",
+    "header_excerpt": "<header class=\"site-header\"><div class=\"wrap header-inner\"><a class=\"brand\" href=\"#top\" aria-label=\"Servis-Remstroi — главная\"><img src=\"servis-logo-6-transparent.png\" alt=\"Servis-Remstroi — ремонт и строительство от фундамента до кровли\"></a> <button class=\"mobile-menu-toggle\" type=\"button\" aria-label=\"Открыть меню\" aria-controls=\"primary-nav\" aria-expanded=\"false\"> <span class=\"mobile-menu-lines\" aria-hidden=\"true\"><i></i><i></i><i></i></span><span class=\"mobile-menu-label\">Меню</span> </button> <nav class=\"nav\" id=\"primary-nav\" aria-label=\"Основная навигация\"> <div class=\"nav-services\"> <button class=\"nav-services-toggle\" type=\"button\" aria-expanded=\"false\" aria-controls=\"services-mega\"><span class=\"nav-services-hamburger\" aria-hidden=\"true\"><i></i><i></i><i></i></span><span class=\"nav-services-label\">Услуги</span></button> <div class=\"mega-menu\" id=\"services-mega\" hidden> <div class=\"mega-menu-head\"> <div> <span class=\"mega-eyebrow\">НАПРАВЛЕНИЯ РАБОТ</span> <h2>Всё для надёжного дома</h2> <p>Шесть основных направлений — от устройства фундамента до завершающей отделки.</p> </div> <a class=\"mega-menu-cta\" href=\"#contacts\">Обсудить вашу задачу <span aria-hidden=\"true\">→</span></a> </div> <div class=\"mega-grid\"> <details class=\"mega-card\"> <summary><img class=\"mega-icon\" src=\"service-foundation.png\" alt=\"\" loading=\"lazy\" decoding=\"async\"><span class=\"mega-card-heading\"><strong>Фундаментные работы</strong><small>Надёжное основание дома</small></span></summary> <div class=\"mega-links\"> <a href=\"#contacts\" data-service=\"Заливка фундаментов\">Заливка фундаментов</a> <a href=\"#contacts\" data-service=\"Ленточные фундаменты\">Ленточные фундаменты</a> <a href=\"#contacts\" data-service=\"Монолитные основания\">Монолитные основания</a> <a href=\"#contacts\" data-service=\"Ремонт старых фундаментов\">Ремонт старых фундаментов</a> <a href=\"#contacts\" data-service=\"Усиление и укрепление\">Усиление и укрепление</a> <a href=\"#contacts\" data-service=\"Гидроизоляция фундамента\">Гидроизоляция фундамента</a> <a href=\"#contacts\" data-service=\"Утепление цоколя\">Утепление цоколя</a> <a href=\"#contacts\" data-service=\"Отмостка вокруг дома\">Отмостка вокруг дома</a> </div> </details> <details class=\"mega-card\"> <summary><img class=\"mega-icon\" src=\"service-roof.png\" alt=\"\" loading=\"lazy\" decoding=\"async\"><span class=\"mega-card-heading\"><strong>Кровельные работы</strong><small>Защита дома от непогоды</small></span></summary> <div class=\"mega-links\"> <a href=\"#contacts\" data-service=\"Монтаж кровли с нуля\">Монтаж кровли с нуля</a> <a href=\"#contacts\" data-service=\"Полная замена кровли\">Полная замена кровли</a> <a href=\"#contacts\" data-service=\"Ремонт протечек\">Ремонт протечек</a> <a href=\"#contacts\" data-service=\"Металлочерепица и профнастил\">Металлочерепица и профнастил</a> <a href=\"#contacts\" data-service=\"Монтаж мягкой кровли\">Монтаж мягкой кровли</a> <a href=\"#contacts\" data-service=\"Ремонт стропильной системы\">Ремонт стропильной системы</a> <a href=\"#contacts\" data-service=\"Утепление и гидроизоляция крыши\">Утепление и гидроизоляция крыши</a> <a href=\"#contacts\" data-service=\"Водостоки и кровельные элементы\">Водостоки и кровельные элементы</a> </div> </details> <details class=\"mega-card\"> <summary><img class=\"mega-icon\" src=\"service-exterior.png\" alt=\"\" loading=\"lazy\" decoding=\"async\"><span class=\"mega-card-heading\"><strong>Наружная отделка</strong><small>Фасады, утепление, внешний вид</small></span></summary> <div class=\"mega-links\"> <a href=\"#contacts\" data-service=\"Комплексная отделка фасада\">Комплексная отделка фасада</a> <a href=\"#contacts\" data-service=\"Обшивка сайдингом\">Обшивка сайдингом</a> <a href=\"#contacts\" data-service=\"Отделка блок-хаусом и деревом\">Отделка блок-хаусом и деревом</a> <a href=\"#contacts\" data-service=\"Утепление фасада\">Утепление фасада</a> <a href=\"#contacts\" data-service=\"Ремонт и восстановление фасада\">Ремонт и восстановление фасада</a> <a href=\"#contacts\" data-service=\"Отделка цоколя\">Отделка цоколя</a> <a href=\"#contacts\" data-service=\"Покраска и защита дерева\">Покраска и защита дерева</a> <a href=\"#contacts\" data-service=\"Обновление внешнего вида дома\">Обновление внешнего вида дома</a> </div> </details> <details class=\"mega-card\"> <summary><img class=\"mega-icon\" src=\"service-interior.png\" alt=\"\" loading=\"lazy\" decoding=\"async\"><span class=\"mega-card-heading\"><strong>Внутренняя отделка</strong><small>Комфорт и уют внутри дома</small></span></summary> <div class=\"mega-links\"> <a href=\"#contacts\" data-service=\"Черновая и чистовая отделка\">Черновая и чистовая отделка</a> <a href=\"#contacts\" data-service=\"Штукатурка и шпаклёвка\">Штукатурка и шпаклёвка</a> <a href=\"#contacts\" data-service=\"Монтаж гипсокартона\">Монтаж гипсокартона</a> <a href=\"#contacts\" data-service=\"Покраска стен и потолков\">Покраска стен и потолков</a> <a href=\"#contacts\" data-service=\"Отделка потолков\">Отделка потолков</a> <a href=\"#contacts\" data-service=\"Укладка ламината и напольных покрытий\">Укладка ламината и напольных покрытий</a> <a href=\"#contacts\" data-service=\"Укладка плитки\">Укладка плитки</a> <a href=\"#contacts\" data-service=\"Отделка панелями и деревом\">Отделка панелями и деревом</a> </div> </details> <details class=\"mega-card\"> <summary><img class=\"mega-icon\" src=\"service-renovation.png\" alt=\"\" loading=\"lazy\" decoding=\"async\"><span class=\"mega-card-heading\"><strong>Ремонт и реконструкция</strong><small>Восстановление и обновление</small></span></summary> <div class=\"mega-links\"> <a href=\"#contacts\" data-service=\"Комплексный ремонт домов\">Комплексный ремонт домов</a> <a href=\"#contacts\" data-service=\"Капитальный ремонт\">Капитальный ремонт</a> <a href=\"#contacts\" data-service=\"Ремонт деревянных домов\">Ремонт деревянных домов</a> <a href=\"#contacts\" data-service=\"Реконструкция зданий\">Реконструкция зданий</a> <a href=\"#contacts\" data-service=\"Восстановление конструкций\">Восстановление конструкций</a> <a href=\"#contacts\" data-service=\"Замена повреждённых элементов\">Замена повреждённых элементов</a> <a href=\"#contacts\" data-service=\"Ремонт пристроек\">Ремонт пристроек</a> <a href=\"#contacts\" data-service=\"Ремонт отдельных помещений\">Ремонт отдельных помещений</a> </div> </details> <details class=\"mega-card\"> <summary><img class=\"mega-icon\" src=\"service-terrace.png\" alt=\"\" loading=\"lazy\" decoding=\"async\"><span class=\"mega-card-heading\"><strong>Пристройки и доп. работы</strong><small>Полезное пространство вокруг дома</small></span></summary> <div class=\"mega-links\"> <a href=\"#contacts\" data-service=\"Строительство пристроек\">Строительство пристроек</a> <a href=\"#contacts\" data-service=\"Террасы и веранды\">Террасы и веранды</a> <a href=\"#contacts\" data-service=\"Ремонт крыльца и входной группы\">Ремонт крыльца и входной группы</a> <a href=\"#contacts\" data-service=\"Навесы\">Навесы</a> <a href=\"#contacts\" data-service=\"Наружные лестницы\">Наружные лестницы</a> <a href=\"#contacts\" data-service=\"Бетонные работы\">Бетонные работы</a> <a href=\"#contacts\" data-service=\"Подготовка основания\">Подготовка основания</a> </div> </details> </div> <div class=\"mega-menu-foot\"><span>Не нашли нужную работу?</span><a href=\"#contacts\">Расскажите, что требуется сделать <b aria-hidden=\"true\">→</b></a></div> </div> </div> <a href=\"#advantages\">Преимущества</a> <a href=\"#process\">Этапы</a> <a href=\"#about\">Наши работы</a> <a href=\"#reviews\">Отзывы</a> <a href=\"#contacts\">Контакты</a> </nav> <div class=\"header-contact\"><a class=\"phone\" href=\"tel:+74951234567\">☎ +7 (495) 123-45-67<small>с 9:00 до 21:00</small></a><a class=\"round-action\" href=\"#contacts\">Обратный звонок</a></div></div></header>",
+    "phone_links": [
+      "tel:+74951234567",
+      "tel:+74951234567",
+      "tel:+74951234567",
+      "tel:+74951234567"
+    ],
+    "mail_links": [],
+    "forms": 0,
+    "nav_links": [
+      {
+        "text": "",
+        "href": "#top"
+      },
+      {
+        "text": "Обсудить вашу задачу  →",
+        "href": "#contacts"
+      },
+      {
+        "text": "Заливка фундаментов",
+        "href": "#contacts"
+      },
+      {
+        "text": "Ленточные фундаменты",
+        "href": "#contacts"
+      },
+      {
+        "text": "Монолитные основания",
+        "href": "#contacts"
+      },
+      {
+        "text": "Ремонт старых фундаментов",
+        "href": "#contacts"
+      },
+      {
+        "text": "Усиление и укрепление",
+        "href": "#contacts"
+      },
+      {
+        "text": "Гидроизоляция фундамента",
+        "href": "#contacts"
+      },
+      {
+        "text": "Утепление цоколя",
+        "href": "#contacts"
+      },
+      {
+        "text": "Отмостка вокруг дома",
+        "href": "#contacts"
+      },
+      {
+        "text": "Монтаж кровли с нуля",
+        "href": "#contacts"
+      },
+      {
+        "text": "Полная замена кровли",
+        "href": "#contacts"
+      },
+      {
+        "text": "Ремонт протечек",
+        "href": "#contacts"
+      },
+      {
+        "text": "Металлочерепица и профнастил",
+        "href": "#contacts"
+      },
+      {
+        "text": "Монтаж мягкой кровли",
+        "href": "#contacts"
+      },
+      {
+        "text": "Ремонт стропильной системы",
+        "href": "#contacts"
+      },
+      {
+        "text": "Утепление и гидроизоляция крыши",
+        "href": "#contacts"
+      },
+      {
+        "text": "Водостоки и кровельные элементы",
+        "href": "#contacts"
+      },
+      {
+        "text": "Комплексная отделка фасада",
+        "href": "#contacts"
+      },
+      {
+        "text": "Обшивка сайдингом",
+        "href": "#contacts"
+      },
+      {
+        "text": "Отделка блок-хаусом и деревом",
+        "href": "#contacts"
+      },
+      {
+        "text": "Утепление фасада",
+        "href": "#contacts"
+      },
+      {
+        "text": "Ремонт и восстановление фасада",
+        "href": "#contacts"
+      },
+      {
+        "text": "Отделка цоколя",
+        "href": "#contacts"
+      },
+      {
+        "text": "Покраска и защита дерева",
+        "href": "#contacts"
+      },
+      {
+        "text": "Обновление внешнего вида дома",
+        "href": "#contacts"
+      },
+      {
+        "text": "Черновая и чистовая отделка",
+        "href": "#contacts"
+      },
+      {
+        "text": "Штукатурка и шпаклёвка",
+        "href": "#contacts"
+      },
+      {
+        "text": "Монтаж гипсокартона",
+        "href": "#contacts"
+      },
+      {
+        "text": "Покраска стен и потолков",
+        "href": "#contacts"
+      },
+      {
+        "text": "Отделка потолков",
+        "href": "#contacts"
+      },
+      {
+        "text": "Укладка ламината и напольных покрытий",
+        "href": "#contacts"
+      },
+      {
+        "text": "Укладка плитки",
+        "href": "#contacts"
+      },
+      {
+        "text": "Отделка панелями и деревом",
+        "href": "#contacts"
+      },
+      {
+        "text": "Комплексный ремонт домов",
+        "href": "#contacts"
+      },
+      {
+        "text": "Капитальный ремонт",
+        "href": "#contacts"
+      },
+      {
+        "text": "Ремонт деревянных домов",
+        "href": "#contacts"
+      },
+      {
+        "text": "Реконструкция зданий",
+        "href": "#contacts"
+      },
+      {
+        "text": "Восстановление конструкций",
+        "href": "#contacts"
+      },
+      {
+        "text": "Замена повреждённых элементов",
+        "href": "#contacts"
+      },
+      {
+        "text": "Ремонт пристроек",
+        "href": "#contacts"
+      },
+      {
+        "text": "Ремонт отдельных помещений",
+        "href": "#contacts"
+      },
+      {
+        "text": "Строительство пристроек",
+        "href": "#contacts"
+      },
+      {
+        "text": "Террасы и веранды",
+        "href": "#contacts"
+      },
+      {
+        "text": "Ремонт крыльца и входной группы",
+        "href": "#contacts"
+      },
+      {
+        "text": "Навесы",
+        "href": "#contacts"
+      },
+      {
+        "text": "Наружные лестницы",
+        "href": "#contacts"
+      },
+      {
+        "text": "Бетонные работы",
+        "href": "#contacts"
+      },
+      {
+        "text": "Подготовка основания",
+        "href": "#contacts"
+      },
+      {
+        "text": "Расскажите, что требуется сделать  →",
+        "href": "#contacts"
+      },
+      {
+        "text": "Преимущества",
+        "href": "#advantages"
+      },
+      {
+        "text": "Этапы",
+        "href": "#process"
+      },
+      {
+        "text": "Наши работы",
+        "href": "#about"
+      },
+      {
+        "text": "Отзывы",
+        "href": "#reviews"
+      },
+      {
+        "text": "Контакты",
+        "href": "#contacts"
+      },
+      {
+        "text": "☎ +7 (495) 123-45-67 с 9:00 до 21:00",
+        "href": "tel:+74951234567"
+      },
+      {
+        "text": "Обратный звонок",
+        "href": "#contacts"
+      }
+    ],
+    "classes": [
+      "brand",
+      "header-contact",
+      "mega-card",
+      "mega-card-heading",
+      "mega-eyebrow",
+      "mega-grid",
+      "mega-icon",
+      "mega-links",
+      "mega-menu",
+      "mega-menu-cta",
+      "mega-menu-foot",
+      "mega-menu-head",
+      "mobile-menu-label",
+      "mobile-menu-lines",
+      "mobile-menu-toggle",
+      "nav",
+      "nav-services",
+      "nav-services-hamburger",
+      "nav-services-label",
+      "nav-services-toggle",
+      "phone",
+      "round-action",
+      "site-header",
+      "wrap header-inner"
+    ],
+    "inline_script_count": 1,
+    "existing_form_handlers": [
+      "action{border:1px solid #6a9b18",
+      "actions{display:flex",
+      "action{display:none}.benefits:after{display:none}.benefit-grid{max-width:none}.hero{min-height:610px}.hero-copy{max-width:500px}}",
+      "actions{gap:14px}.footer-inner{grid-template-columns:1fr}.footer-nav{grid-template-columns:repeat(2,1fr)}.footer-bottom{font-size:11px}.footer-slogan{font-size:23px}}",
+      "action{display:none}",
+      "action\" href=\"#contacts\">Обратный звонок</a></div></div></header>",
+      "actions\"><a class=\"btn yellow\" href=\"tel:+74951234567\">Получить консультацию →</a><a class=\"phone\" href=\"tel:+74951234567\">☎ &nbsp"
+    ],
+    "relevant_css": [
+      "*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;color:var(--ink);font-family:Manrope,Arial,sans-serif;background:#fff9e8}a{color:inherit;text-decoration:none}img{display:block;max-width:100%}.wrap{width:min(100%,var(--max));margin:0 auto;padding-inline:clamp(22px,4vw,76px)}.script{font-family:Caveat,cursive;font-weight:700}.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;border:0;border-radius:999px;padding:15px 28px;background:linear-gradient(110deg,",
+      "@media(max-width:1200px){.header-inner{gap:16px}.brand{width:190px}.nav{gap:12px;font-size:12px}.header-contact .round-action{display:none}.benefits:after{display:none}.benefit-grid{max-width:none}.hero{min-height:610px}.hero-copy{max-width:500px}}",
+      "@media(max-width:800px){.header-inner{min-height:82px;flex-wrap:wrap;justify-content:space-between}.brand{width:170px}.nav{order:3;width:100%;overflow:auto;padding:8px 0 12px;white-space:nowrap}.header-contact{margin-left:0;font-size:13px}.header-contact .phone small{display:none}.hero{padding-top:140px;min-height:650px;background-position:58% center}.hero:before{background:linear-gradient(90deg,#fff9e9ed 0%,#fff9e9b8 55%,#fff9e955)}.hero-copy{padding-top:20px;padding-bottom:180px;max-width:440p",
+      "@media(max-width:520px){.wrap{padding-inline:18px}.brand{width:145px}.hero{min-height:620px;background-position:60% center}.hero-copy{padding-top:10px;padding-bottom:170px}.hero h1{font-size:40px}.service-grid{border-radius:22px}.service img{height:90px}.service h3{font-size:13px}.benefit{font-size:13px;gap:8px}.benefit-icon{width:46px;height:46px;font-size:22px}.about{grid-template-columns:1fr}.about-photo{height:260px;order:-1}.process{padding:0}.steps{grid-template-columns:repeat(2,1fr);row-g",
+      "@media(max-width:800px){.header-inner{padding:10px 16px;margin-top:10px;border-radius:22px;}}",
+      "@media(max-width:520px){.header-inner{padding:9px 12px;border-radius:18px;}.benefits:after{right:3%;top:3px;width:210px;min-height:78px;font-size:25px;padding:10px 18px;}}",
+      ".header-inner{position:relative}",
+      ".mobile-menu-toggle{display:none;align-items:center;justify-content:center;gap:9px;min-height:44px;padding:10px 14px;border:1px solid rgba(47,91,19,.22);border-radius:999px;background:rgba(255,255,255,.72);color:#21470d;font:800 13px Manrope,Arial,sans-serif;cursor:pointer;box-shadow:0 4px 14px rgba(37,71,22,.08)}",
+      ".mobile-menu-lines{display:flex;flex-direction:column;gap:4px;width:17px}",
+      ".mobile-menu-lines i{display:block;height:2px;width:17px;background:#285b10;border-radius:3px;transition:transform .2s ease,opacity .2s ease}",
+      ".mobile-menu-toggle[aria-expanded=\"true\"] .mobile-menu-lines i:first-child{transform:translateY(6px) rotate(45deg)}",
+      ".mobile-menu-toggle[aria-expanded=\"true\"] .mobile-menu-lines i:nth-child(2){opacity:0}",
+      ".mobile-menu-toggle[aria-expanded=\"true\"] .mobile-menu-lines i:last-child{transform:translateY(-6px) rotate(-45deg)}",
+      "@media(max-width:1200px) and (min-width:1101px){.brand{width:170px}.nav{gap:10px;font-size:11px}.header-inner{gap:14px}.mega-menu{top:116px}}",
+      ".header-inner{position:relative;display:flex;flex-wrap:nowrap;justify-content:space-between;align-items:center;gap:10px;min-height:82px}",
+      ".mobile-menu-toggle{display:inline-flex;flex:none}",
+      ".site-header.is-mobile-open .nav{position:absolute;z-index:25;top:calc(100% + 10px);left:0;right:0;width:auto;display:flex;flex-direction:column;align-items:stretch;gap:2px;order:initial;overflow-y:auto;overflow-x:hidden;max-height:calc(100dvh - 126px);padding:13px;background:rgba(255,250,235,.99);border:1px solid rgba(255,255,255,.98);border-radius:22px;box-shadow:0 20px 55px rgba(28,48,13,.24);backdrop-filter:blur(22px);-webkit-backdrop-filter:blur(22px);white-space:normal;overscroll-behavior:",
+      ".header-contact{margin-left:auto;gap:0}",
+      ".header-contact .phone{font-size:clamp(10px,1.35vw,13px)}",
+      ".header-contact .phone small{display:none}",
+      ".header-contact .round-action{display:none}",
+      ".header-inner{padding:9px 12px;margin-top:10px;border-radius:18px}",
+      ".mobile-menu-toggle{min-height:42px;padding:9px 12px;font-size:12px}",
+      ".header-contact .phone{font-size:clamp(10px,2.7vw,12px)}",
+      ".mobile-menu-toggle{padding-inline:10px;gap:7px}",
+      ".header-contact .phone{font-size:10px}",
+      ".mega-card,.mega-links a,.nav-services-chevron,.mobile-menu-lines i{transition:none!important}",
+      ".service-grid{grid-template-columns:repeat(6,minmax(0,1fr));align-items:stretch}",
+      ".service{min-width:0;padding:0 10px;transition:transform .24s ease}",
+      ".service:hover{transform:translateY(-4px)}",
+      ".service img{width:100%;height:auto;aspect-ratio:2/1;object-fit:cover;border-radius:15px;margin-bottom:14px}",
+      ".service h3{font-size:clamp(13px,1vw,17px);line-height:1.24;margin:0;color:#2d4d19;font-weight:850}",
+      "@media(min-width:801px) and (max-width:1240px){.service-grid{grid-template-columns:repeat(3,minmax(0,1fr));row-gap:16px}.service:nth-child(3n){border-right:0}.service:nth-child(n+4){padding-top:14px;border-top:1px solid #d8d0b8}}",
+      "@media(max-width:800px){.service-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;padding:14px}.service{border:0;padding:8px}.service:last-child{grid-column:auto}.service img{height:auto;aspect-ratio:2/1}.service h3{font-size:14px}}",
+      "@media(max-width:520px){.service img{height:auto;aspect-ratio:2/1}.service h3{font-size:13px}}",
+      "@media(prefers-reduced-motion:reduce){.nav>a,.nav-services-toggle,.nav-services-hamburger i,.service{transition:none!important}.nav>a:hover::after,.nav-services-toggle:hover::after{animation:none!important}}",
+      "const header=document.querySelector('.site-header');",
+      "const mobileButton=document.querySelector('.mobile-menu-toggle');"
+    ],
+    "ids": [
+      "primary-nav",
+      "services-mega",
+      "top",
+      "services",
+      "advantages",
+      "about",
+      "process",
+      "reviews",
+      "contacts"
+    ]
+  },
+  "reference_browser": {
+    "url": "https://plastservis58.ru/",
+    "header_initial": {
+      "callback": {
+        "cls": "button button-yellow header-cta",
+        "height": 52,
+        "position": "relative",
+        "right": 60,
+        "tag": "BUTTON",
+        "text": "Вызвать мастера",
+        "top": 16,
+        "transform": "none",
+        "width": 186,
+        "z": "auto"
+      },
+      "header": {
+        "cls": "site-header",
+        "height": 84,
+        "position": "fixed",
+        "right": 15,
+        "tag": "HEADER",
+        "text": "Услуги\nО компании\nПрайс-лист\nПортфолио\nКонтакты\n+7 (8412) 645-599\nВызвать мастера",
+        "top": 0,
+        "transform": "matrix(1, 0, 0, 1, 0, 0)",
+        "width": 1403,
+        "z": "1200"
+      },
+      "inner": {
+        "cls": "header-inner",
+        "height": 84,
+        "position": "static",
+        "right": 15,
+        "tag": "DIV",
+        "text": "Услуги\nО компании\nПрайс-лист\nПортфолио\nКонтакты\n+7 (8412) 645-599\nВызвать мастера",
+        "top": 0,
+        "transform": "none",
+        "width": 1403,
+        "z": "auto"
+      },
+      "nav": {
+        "cls": "main-nav",
+        "height": 43,
+        "position": "static",
+        "right": 503,
+        "tag": "NAV",
+        "text": "Услуги\nО компании\nПрайс-лист\nПортфолио\nКонтакты",
+        "top": 21,
+        "transform": "none",
+        "width": 590,
+        "z": "auto"
+      },
+      "phone": {
+        "cls": "header-phone",
+        "height": 40,
+        "position": "static",
+        "right": 262,
+        "tag": "BUTTON",
+        "text": "+7 (8412) 645-599",
+        "top": 22,
+        "transform": "none",
+        "width": 219,
+        "z": "auto"
+      }
+    },
+    "drawer_open": {
+      "backdrop": {
+        "cls": "drawer-backdrop is-visible",
+        "display": "block",
+        "height": 846,
+        "opacity": "1",
+        "position": "fixed",
+        "right": 15,
+        "tag": "DIV",
+        "text": "",
+        "top": 0,
+        "transform": "none",
+        "visibility": "visible",
+        "width": 1403,
+        "z": "2000"
+      },
+      "drawer": {
+        "cls": "contact-drawer is-open",
+        "display": "flex",
+        "height": 846,
+        "opacity": "1",
+        "position": "fixed",
+        "right": 15,
+        "tag": "ASIDE",
+        "text": "ПЛАСТСЕРВИС-58 · ПЕНЗА\nМЫ РЯДОМ\nСвяжитесь с нами\n\nПодскажем по ремонту окон и поможем выбрать удобное решение.\n\nПОЗВОНИТЬ\nОсновной номер\n+7 (8412) 645-599\nДополнительный номер\n+7 (987) 517-35-99\nНАПИСАТЬ\nTelegram\nMAX\nНаш адрес\nг. Пенза, ул. Собинова, 3а, офис 20\nОткрыть в Яндекс Картах\nЗаказать обратный звонок\n\nВыберите удобный способ связи — мы будем рады помочь.",
+        "top": 0,
+        "transform": "matrix(1, 0, 0, 1, 0, 0)",
+        "visibility": "visible",
+        "width": 470,
+        "z": "2001"
+      },
+      "drawerText": "ПЛАСТСЕРВИС-58 · ПЕНЗА\nМЫ РЯДОМ\nСвяжитесь с нами\n\nПодскажем по ремонту окон и поможем выбрать удобное решение.\n\nПОЗВОНИТЬ\nОсновной номер\n+7 (8412) 645-599\nДополнительный номер\n+7 (987) 517-35-99\nНАПИСАТЬ\nTelegram\nMAX\nНаш адрес\nг. Пенза, ул. Собинова, 3а, офис 20\nОткрыть в Яндекс Картах\nЗаказать обратный звонок\n\nВыберите удобный способ связи — мы будем рады помочь.",
+      "iframe": [
+        {
+          "src": "",
+          "title": "Яндекс Карты — Пенза, улица Собинова, 3А"
+        }
+      ],
+      "map": [
+        ""
+      ],
+      "sections": [
+        {
+          "cls": "drawer-hero contact-drawer-hero",
+          "display": "block",
+          "height": 194,
+          "opacity": "1",
+          "position": "relative",
+          "right": 15,
+          "tag": "DIV",
+          "text": "ПЛАСТСЕРВИС-58 · ПЕНЗА\nМЫ РЯДОМ\nСвяжитесь с нами\n\nПодскажем по ремонту окон и поможем выбрать удобное решение.",
+          "top": 0,
+          "transform": "none",
+          "visibility": "visible",
+          "width": 470,
+          "z": "auto"
+        },
+        {
+          "cls": "drawer-content contact-drawer-content",
+          "display": "block",
+          "height": 652,
+          "opacity": "1",
+          "position": "static",
+          "right": 15,
+          "tag": "DIV",
+          "text": "ПОЗВОНИТЬ\nОсновной номер\n+7 (8412) 645-599\nДополнительный номер\n+7 (987) 517-35-99\nНАПИСАТЬ\nTelegram\nMAX\nНаш адрес\nг. Пенза, ул. Собинова, 3а, офис 20\nОткрыть в Яндекс Картах\nЗаказать обратный звонок\n\nВыберите удобный способ связи — мы будем рады помочь.",
+          "top": 194,
+          "transform": "none",
+          "visibility": "visible",
+          "width": 470,
+          "z": "auto"
+        }
+      ],
+      "social": [
+        {
+          "href": "tel:+78412645599",
+          "icon": null,
+          "text": "Основной номер\n+7 (8412) 645-599"
+        },
+        {
+          "href": "tel:+79875173599",
+          "icon": null,
+          "text": "Дополнительный номер\n+7 (987) 517-35-99"
+        },
+        {
+          "href": "https://wa.me/79270959596",
+          "icon": "https://plastservis58.ru/assets/social-whatsapp.svg?v=20261124-social-01",
+          "text": ""
+        },
+        {
+          "href": "https://t.me/79270959596",
+          "icon": "https://plastservis58.ru/assets/social-telegram.svg?v=20261124-social-01",
+          "text": "Telegram"
+        },
+        {
+          "href": "https://max.ru/u/f9LHodD0cOL80jyng7z29pgZ5Mz6Lvr1e8_LhL8t7faL7OK6EuYu-PPaMYM",
+          "icon": "https://plastservis58.ru/assets/social-max.svg?v=20261124-social-01",
+          "text": "MAX"
+        },
+        {
+          "href": "https://yandex.ru/maps/?ll=44.90961%2C53.220668&z=17&pt=44.90961%2C53.220668%2Cpm2rdm&text=%D0%9F%D0%B5%D0%BD%D0%B7%D0%B0%2C%20%D1%83%D0%BB%D0%B8%D1%86%D0%B0%20%D0%A1%D0%BE%D0%B1%D0%B8%D0%BD%D0%BE%D0%B2%D0%B0%2C%203%D0%B0",
+          "icon": null,
+          "text": "Открыть в Яндекс Картах"
+        }
+      ]
+    },
+    "sticky_top": {
+      "header": {
+        "cls": "site-header",
+        "height": 83.7,
+        "margin": "0px",
+        "minHeight": "0px",
+        "padding": "0px",
+        "position": "fixed",
+        "transform": "matrix(1, 0, 0, 1, 0, 0)"
+      },
+      "inner": {
+        "cls": "header-inner",
+        "height": 83.7,
+        "margin": "0px",
+        "minHeight": "0px",
+        "padding": "0px 45.376px",
+        "position": "static",
+        "transform": "none"
+      },
+      "scrollY": 0
+    },
+    "sticky_down": {
+      "header": {
+        "cls": "site-header is-hidden",
+        "height": 83.7,
+        "margin": "0px",
+        "minHeight": "0px",
+        "padding": "0px",
+        "position": "fixed",
+        "transform": "matrix(1, 0, 0, 1, 0, -95.6562)"
+      },
+      "inner": {
+        "cls": "header-inner",
+        "height": 83.7,
+        "margin": "0px",
+        "minHeight": "0px",
+        "padding": "0px 45.376px",
+        "position": "static",
+        "transform": "none"
+      },
+      "scrollY": 700
+    },
+    "sticky_up": {
+      "header": {
+        "cls": "site-header is-compact",
+        "height": 66.6,
+        "margin": "0px",
+        "minHeight": "0px",
+        "padding": "0px",
+        "position": "fixed",
+        "transform": "matrix(1, 0, 0, 1, 0, 0)"
+      },
+      "inner": {
+        "cls": "header-inner",
+        "height": 66.6,
+        "margin": "0px",
+        "minHeight": "0px",
+        "padding": "0px 45.376px",
+        "position": "static",
+        "transform": "none"
+      },
+      "scrollY": 320
+    },
+    "floating": [
+      {
+        "bottom": 130,
+        "cls": "floating-social-menu",
+        "height": 175,
+        "href": null,
+        "position": "static",
+        "right": 45,
+        "tag": "DIV",
+        "text": "",
+        "width": 175
+      },
+      {
+        "bottom": 72,
+        "cls": "floating-phone-button",
+        "height": 62,
+        "href": null,
+        "position": "relative",
+        "right": 45,
+        "tag": "BUTTON",
+        "text": "Открыть социальные сети",
+        "width": 62
+      },
+      {
+        "bottom": 11,
+        "cls": "floating-top-button",
+        "height": 43,
+        "href": null,
+        "position": "static",
+        "right": 54,
+        "tag": "BUTTON",
+        "text": "Наверх",
+        "width": 43
+      }
+    ],
+    "callback_modal": {
+      "dialogs": [
+        {
+          "cls": "contact-drawer",
+          "display": "flex",
+          "height": 846,
+          "opacity": "1",
+          "position": "fixed",
+          "text": "",
+          "visibility": "hidden",
+          "width": 470
+        },
+        {
+          "cls": "mobile-drawer",
+          "display": "flex",
+          "height": 846,
+          "opacity": "1",
+          "position": "fixed",
+          "text": "",
+          "visibility": "hidden",
+          "width": 420
+        }
+      ],
+      "forms": [
+        {
+          "action": "https://plastservis58.ru/form-handler.php",
+          "cls": "callback-form",
+          "fields": [
+            {
+              "name": "portfolio_item",
+              "placeholder": "",
+              "required": false,
+              "text": "",
+              "type": "hidden"
+            },
+            {
+              "name": "form_name",
+              "placeholder": "",
+              "required": false,
+              "text": "",
+              "type": "hidden"
+            },
+            {
+              "name": "website",
+              "placeholder": "",
+              "required": false,
+              "text": "",
+              "type": "text"
+            },
+            {
+              "name": "name",
+              "placeholder": "Как к вам обращаться",
+              "required": true,
+              "text": "",
+              "type": "text"
+            },
+            {
+              "name": "phone",
+              "placeholder": "+7 (___) ___-__-__",
+              "required": true,
+              "text": "",
+              "type": "tel"
+            },
+            {
+              "name": "personal_data_consent",
+              "placeholder": "",
+              "required": true,
+              "text": "",
+              "type": "checkbox"
+            },
+            {
+              "name": "",
+              "placeholder": null,
+              "required": null,
+              "text": "Отправить заявку",
+              "type": "submit"
+            }
+          ],
+          "method": "post"
+        }
+      ]
+    }
+  },
+  "official_brand_assets": {
+    "max": {
+      "url": "https://st.max.ru/brandbook/max-full-colored-w.zip",
+      "status_code": 200,
+      "content_type": "application/zip",
+      "bytes": 203400,
+      "archive_files": [
+        "Max full colored w.pdf",
+        "__MACOSX/._Max full colored w.pdf",
+        "Max full colored w.png",
+        "__MACOSX/._Max full colored w.png",
+        "Max full colored w.svg",
+        "__MACOSX/._Max full colored w.svg"
+      ],
+      "svg_files": [
+        "Max full colored w.svg",
+        "__MACOSX/._Max full colored w.svg"
+      ],
+      "selected_svg": "Max full colored w.svg",
+      "svg_preview": "<svg width=\"236\" height=\"75\" viewBox=\"0 0 236 75\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M206.53 57.4684H196.545L209.221 37.0358L198.007 17.5298H207.991L215.444 30.9731H216.906L224.742 17.5298H234.495L223.28 36.5006L235.956 57.4684H225.66L217.137 42.3397H215.676L206.538 57.4684H206.53Z\" fill=\"white\"/>\n<path d=\"M102.442 57.4684H93.9907V17.5298H107.738L116.955 44.9516H118.186L127.787 17.5298H141.23V57.4684H132.779V27.818H131.549L121.101 57.4684H113.649L103.664 27.818H102.434V57.4"
+    },
+    "whatsapp": {
+      "url": "https://www.meta.com/brand/resources/whatsapp/whatsapp-brand/",
+      "status_code": 200,
+      "bytes": 116646,
+      "title": "WhatsApp brand assets and guidelines | Meta | WhatsApp | Brand Resource Center",
+      "links": [
+        {
+          "href": "https://www.meta.com/brand/resources/whatsapp/whatsapp-brand/",
+          "label": "WhatsApp brand assets and guidelines"
+        },
+        {
+          "href": "https://www.meta.com/brand/resources/",
+          "label": "Brand Resource Center home"
+        },
+        {
+          "href": "https://www.meta.com/brand/resources/meta/company-brand/",
+          "label": "Meta"
+        },
+        {
+          "href": "https://www.meta.com/brand/resources/facebook/logo/",
+          "label": "Facebook"
+        },
+        {
+          "href": "https://www.meta.com/brand/resources/instagram/instagram-brand/",
+          "label": "Instagram"
+        },
+        {
+          "href": "https://www.meta.com/brand/resources/whatsapp/whatsapp-brand/",
+          "label": "WhatsApp"
+        },
+        {
+          "href": "https://www.meta.com/brand/resources/threads/",
+          "label": "Threads"
+        },
+        {
+          "href": "https://scontent-fra3-1.xx.fbcdn.net/v/t39.8562-6/746629803_1051972883983037_89334403037226259_n.zip/WhatsApp-Brand-Resource-Center.zip?sdl=1&amp;_nc_cat=108&amp;_nc_map=urlgen_bucketless&amp;ccb=1-7&amp;_nc_sid=fcf380&amp;_nc_ohc=Jo0YmURtNxgQ7kNvwG3g0Gt&amp;_nc_oc=AdokXnafNJ_oPxkK9eBw5idXjqQ2Q0w9HmEikex84koMT_0jFZ9F85nILWF0gGe5MbM&amp;_nc_zt=14&amp;_nc_ht=scontent-fra3-1.xx&amp;_nc_gid=zpvKrq9W3kiPEk8aex3E_Q&amp;_nc_ss=7b30f&amp;oh=00_AQUfpGw6Al4Mk5-ECflSluYnrAxTfSuIon554h93NdPwQw&amp;oe=6B13A035",
+          "label": ""
+        },
+        {
+          "href": "https://www.meta.com/brand/resources/facebookcompany/our-trademarks/",
+          "label": "here"
+        },
+        {
+          "href": "https://www.facebook.com/brand/resources/facebookcompany/our-trademarks",
+          "label": "Our trademarks"
+        }
+      ],
+      "scripts": [
+        "https://static.xx.fbcdn.net/rsrc.php/v4/y8/r/Icmg9HrVYjU.js"
+      ],
+      "forms": 0
+    }
+  },
+  "yandex_map_probe": {
+    "url": "https://yandex.ru/map-widget/v1/?ll=37.6176%2C55.7558&z=9&lang=ru_RU",
+    "status": 200,
+    "final_url": "https://yandex.ru/map-widget/v1/?ll=37.6176%2C55.7558&z=9&lang=ru_RU",
+    "content_type": "text/html; charset=utf-8",
+    "bytes": 202385
+  }
+}

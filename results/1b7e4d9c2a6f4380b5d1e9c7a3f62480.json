@@ -1,0 +1,40 @@
+{
+  "schema": "chat-cloud-result/v2",
+  "job_id": "1b7e4d9c2a6f4380b5d1e9c7a3f62480",
+  "stream_id": "stream_22036b923f",
+  "stream_name": "ОТ ФУНДАМЕНТА ДА КРОВЛИ",
+  "repository": "dbnzzdbnz/servis-remstroi",
+  "branch": "main",
+  "status": "completed",
+  "local_sandbox_job_id": "213802c97b09495a8b2501c294da0419",
+  "duration_seconds": 8.218,
+  "started_at": "2026-11-30T14:20:56Z",
+  "finished_at": "2026-11-30T14:20:56Z",
+  "source_sha": "b9c8170cdfa53b7f2ffe10a8d025eeee6c4a13c2",
+  "input_files": [],
+  "output_files": [
+    {
+      "name": "homepage_css_update_report.json",
+      "path": "artifacts/1b7e4d9c2a6f4380b5d1e9c7a3f62480/homepage_css_update_report.json",
+      "size": 149,
+      "sha256": "fc99c0274daefb032d88e1f317349fb7002cb3154e629ac37176a3477dc49385"
+    },
+    {
+      "name": "index_before.html",
+      "path": "artifacts/1b7e4d9c2a6f4380b5d1e9c7a3f62480/index_before.html",
+      "size": 15807,
+      "sha256": "228a87deaadb697320c022af2ce8d15596f3a5bf7bd878832d08b89bf2ec1cea"
+    }
+  ],
+  "output_warnings": [],
+  "report": {
+    "status": "ok",
+    "exit_code": 0,
+    "stdout": "{\r\n  \"status\": \"failed\",\r\n  \"target\": \"index.html\",\r\n  \"changes\": [],\r\n  \"error_type\": \"PatternError\",\r\n  \"error\": \"bad escape \\\\A at position 34\"\r\n}\r\n",
+    "stderr": "",
+    "duration_sec": 1.789,
+    "files": [],
+    "files_skipped": [],
+    "job": "213802c97b09495a8b2501c294da0419"
+  }
+}

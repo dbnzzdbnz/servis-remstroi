@@ -1,0 +1,27 @@
+{
+  "schema": "chat-cloud-result/v2",
+  "job_id": "c59284eaf13d45f5a682c2d7aabb1c0d",
+  "stream_id": "stream_22036b923f",
+  "stream_name": "ОТ ФУНДАМЕНТА ДА КРОВЛИ",
+  "repository": "dbnzzdbnz/servis-remstroi",
+  "branch": "main",
+  "status": "completed",
+  "local_sandbox_job_id": "8803ef8520fe4abda304b0e150a9e74a",
+  "duration_seconds": 2.56,
+  "started_at": "2026-11-30T21:52:00Z",
+  "finished_at": "2026-11-30T21:52:00Z",
+  "source_sha": "6edbcfd43def72e50c8261eead41773d1cb39c68",
+  "input_files": [],
+  "output_files": [],
+  "output_warnings": [],
+  "report": {
+    "status": "ok",
+    "exit_code": 0,
+    "stdout": "{\"env_matching_keys\": [\"CLOUD_AGENT_JOB_ID\", \"CLOUD_AGENT_INPUT_DIR\", \"CLOUD_AGENT_OUTPUT_DIR\", \"CLOUD_AGENT_STREAM_ID\", \"CLOUD_AGENT_STREAM_NAME\", \"CLOUD_AGENT_AGENT_ID\", \"CLOUD_AGENT_AGENT_NAME\", \"CLOUD_AGENT_AGENT_ROLE\", \"CLOUD_AGENT_REPOSITORY\", \"CLOUD_AGENT_BRANCH\", \"CLOUD_AGENT_BROWSER_PROFILE_DIR\", \"CLOUD_AGENT_SITE_URL\", \"CLOUD_AGENT_PROJECT_DOMAIN\", \"CLOUD_AGENT_BROWSER_DOWNLOAD_DIR\"], \"http\": {\"type\": \"<class 'function'>\", \"repr\": \"<function http at 0x000001F74E856700>\", \"doc\": \"HTTP/HTTPS request without an API key.\\n\\nIn AppContainer mode Stage 12F2-C permits read-only GET/HEAD requests only;\\nPOST bodies, cookies and authorization headers are denied by the host gateway.\\nLegacy mode keeps its previous behavior.\\n\"}, \"http_signature\": \"(url, method='GET', data=None, headers=None, timeout=30)\", \"site\": {\"type\": \"<class 'function'>\", \"dir\": [], \"doc\": \"Адрес сайта проекта без завершающего «/», например \\\"https://site.ru\\\". Ключ не раскрывает.\"}, \"php\": {\"type\": \"<class 'function'>\", \"dir\": [], \"doc\": \"Отправить PHP-файл обработчику сайта (handler.php). Ключ подставляется сам.\\n\\nfilename — относительный путь сайта, например «Translate.php» или «assets/app.php».\\ncode     — обычное содержимое PHP-файла.\\nrun=False — сохранить файл через аутентифицированный Site Files API; допустим корень\\n            и обычные папки сайта, кроме защищённых ключей/секретов/служебных файлов.\\nrun=True — отдельное выполнение PHP. В AppContainer оно остаётся ограничено _sandbox/\\n           и требует отдельно включённого PHP gateway.\\nraw=True — code уже готовый скрипт с FILE_PATH/FILE_CONTENT, отправить как есть;\\n          в AppContainer broker-режиме запрещено.\\nВозвращает dict: status (HTTP), ok, text (ответ), json (если ответ — JSON).\\n\"}, \"files\": {\"type\": \"<class 'sbx._SiteFiles'>\", \"dir\": [\"copy\", \"delete\", \"list\", \"mkdir\", \"move\", \"ping\", \"read_bytes\", \"read_text\", \"rmdir\", \"stat\", \"write\"], \"doc\": \"Authenticated website-root file API using the handler assigned to this job.\\n\\nIn AppContainer broker mode the key remains in the trusted host process. In\\nfull_access mode sbx reads the ephemeral per-chat config selected by DeepSeekChat.\\n\"}, \"files_v2\": {\"type\": \"<class 'sbx._SiteFilesV2'>\", \"dir\": [\"backup_list\", \"backup_restore\", \"capabilities\", \"db_backup_delete\", \"db_backup_list\", \"db_backup_restore\", \"db_backup_restore_group\", \"db_execute\", \"db_export_create\", \"db_export_to_file\", \"db_ping\", \"db_query\", \"db_schema\", \"exists\", \"hash\", \"list_all\", \"read_to_file\", \"restore_site_file_backup\", \"site_file_backups\", \"stat\", \"upload_abort\", \"upload_status\", \"walk_all\", \"write_file\", \"zip_create\", \"zip_extract\", \"zip_list\", \"zip_test\"], \"doc\": \"Additive API-v2 helpers; legacy sbx.files keeps its old method signatures.\"}, \"screenshot\": {\"type\": \"<class 'function'>\", \"dir\": [], \"doc\": \"Снимок страницы чистым headless Chrome (без ваших кук и входа в админку).\\nФайл временно создаётся в рабочей папке задачи; обработчик переносит его в DEEPSEEKCHAT_OUTPUT_DIR на Рабочем столе. В локальную SANDBOX_DIR результаты не записываются.\"}, \"capabilities\": {\"handler_version\": \"2.4.1\", \"api_version\": 2, \"php_version\": \"8.5.13\", \"sapi\": \"apache2handler\", \"extensions\": {\"pdo_drivers\": [\"dblib\", \"firebird\", \"mysql\", \"odbc\", \"pgsql\", \"sqlite\"], \"zip\": true, \"curl\": true, \"mbstring\": true, \"mysqli\": true}, \"features\": {\"pagination\": true, \"recursive_inventory\": true, \"inventory_snapshots\": true, \"sha256\": true, \"resumable_upload\": true, \"backup_list_restore\": true, \"zip_create\": true, \"zip_list_test_extract\": true, \"database\": false, \"database_export\": false, \"database_table_backups\": false, \"database_write\": false, \"database_group_restore\": false, \"database_idempotency\": false}, \"limits\": {\"list_page_max\": 1000, \"walk_page_max\": 500, \"read_write_chunk_bytes\": 1048576, \"upload_chunk_bytes\": 1048576, \"walk_scan_max_entries\": 500000, \"upload_session_max_age_seconds\": 86400, \"inventory_snapshot_max_age_seconds\": 3600}}}\r\n",
+    "stderr": "",
+    "duration_sec": 0.755,
+    "files": [],
+    "files_skipped": [],
+    "job": "8803ef8520fe4abda304b0e150a9e74a"
+  }
+}

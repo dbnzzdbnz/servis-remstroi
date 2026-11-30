@@ -1,0 +1,34 @@
+{
+  "schema": "chat-cloud-result/v2",
+  "job_id": "9f2d6c4a8b1e4370a5d9c2f6e1b83574",
+  "stream_id": "stream_22036b923f",
+  "stream_name": "ОТ ФУНДАМЕНТА ДА КРОВЛИ",
+  "repository": "dbnzzdbnz/servis-remstroi",
+  "branch": "main",
+  "status": "completed",
+  "local_sandbox_job_id": "c6546b18e3a740399dab2754aac40d0f",
+  "duration_seconds": 7.322,
+  "started_at": "2026-11-30T16:43:22Z",
+  "finished_at": "2026-11-30T16:43:22Z",
+  "source_sha": "27e472d5c331624b7316c9831d8180a63e65569c",
+  "input_files": [],
+  "output_files": [
+    {
+      "name": "site_api_inspection.json",
+      "path": "artifacts/9f2d6c4a8b1e4370a5d9c2f6e1b83574/site_api_inspection.json",
+      "size": 2725,
+      "sha256": "cf22f02391ed389b96ad4b4bf1182c75e4fc6d35e52d1f73f3a6ed096dfc88c2"
+    }
+  ],
+  "output_warnings": [],
+  "report": {
+    "status": "ok",
+    "exit_code": 0,
+    "stdout": "{\r\n  \"job_id\": \"9f2d6c4a8b1e4370a5d9c2f6e1b83574\",\r\n  \"capabilities\": {\r\n    \"handler_version\": \"2.4.1\",\r\n    \"api_version\": 2,\r\n    \"php_version\": \"8.5.13\",\r\n    \"sapi\": \"apache2handler\",\r\n    \"extensions\": {\r\n      \"pdo_drivers\": [\r\n        \"dblib\",\r\n        \"firebird\",\r\n        \"mysql\",\r\n        \"odbc\",\r\n        \"pgsql\",\r\n        \"sqlite\"\r\n      ],\r\n      \"zip\": true,\r\n      \"curl\": true,\r\n      \"mbstring\": true,\r\n      \"mysqli\": true\r\n    },\r\n    \"features\": {\r\n      \"pagination\": true,\r\n      \"recursive_inventory\": true,\r\n      \"inventory_snapshots\": true,\r\n      \"sha256\": true,\r\n      \"resumable_upload\": true,\r\n      \"backup_list_restore\": true,\r\n      \"zip_create\": true,\r\n      \"zip_list_test_extract\": true,\r\n      \"database\": false,\r\n      \"database_export\": false,\r\n      \"database_table_backups\": false,\r\n      \"database_write\": false,\r\n      \"database_group_restore\": false,\r\n      \"database_idempotency\": false\r\n    },\r\n    \"limits\": {\r\n      \"list_page_max\": 1000,\r\n      \"walk_page_max\": 500,\r\n      \"read_write_chunk_bytes\": 1048576,\r\n      \"upload_chunk_bytes\": 1048576,\r\n      \"walk_scan_max_entries\": 500000,\r\n      \"upload_session_max_age_seconds\": 86400,\r\n      \"inventory_snapshot_max_age_seconds\": 3600\r\n    }\r\n  },\r\n  \"signatures\": {\r\n    \"stat\": \"(path)\",\r\n    \"hash\": \"(path)\",\r\n    \"read_to_file\": \"(path, destination, chunk_size=1048576)\",\r\n    \"list_all\": \"(path='', limit=1000)\",\r\n    \"walk_all\": \"(path='', limit=500, max_depth=64, max_entries=500000, include_hidden=True)\",\r\n    \"exists\": \"(path)\"\r\n  },\r\n  \"files\": {\r\n    \"index.html\": {\r\n      \"stat\": {\r\n        \"path\": \"index.html\",\r\n        \"type\": \"file\",\r\n        \"size\": 17147,\r\n        \"modified\": 1796050804,\r\n        \"permissions\": \"644\"\r\n      },\r\n      \"hash\": {\r\n        \"path\": \"index.html\",\r\n        \"size\": 17147,\r\n        \"sha256\": \"e1f0e942f8ef776143b7a57861f0b1665f83afef48ee3f5afb76d991781ac78a\"\r\n      }\r\n    },\r\n    \"servis-logo-6.png\": {\r\n      \"stat\": {\r\n        \"path\": \"servis-logo-6.png\",\r\n        \"type\": \"file\",\r\n        \"size\": 1581220,\r\n        \"modified\": 1796051916,\r\n        \"permissions\": \"644\"\r\n      },\r\n      \"hash\": {\r\n        \"path\": \"servis-logo-6.png\",\r\n        \"size\": 1581220,\r\n        \"sha256\": \"a0dcdc626aa6d7d6fcfe964e04b66bf91c54bc2240c84a2995f69df8f798d021\"\r\n      }\r\n    },\r\n    \"servis-hero-house.png\": {\r\n      \"stat\": {\r\n        \"path\": \"servis-hero-house.png\",\r\n        \"type\": \"file\",\r\n        \"size\": 3415998,\r\n        \"modified\": 1796051672,\r\n        \"permissions\": \"644\"\r\n      },\r\n      \"hash\": {\r\n        \"path\": \"servis-hero-house.png\",\r\n        \"size\": 3415998,\r\n        \"sha256\": \"ab528dbe74e4f62357affb476d755fde8654d46fe40305af15c497a0f0864c7b\"\r\n      }\r\n    }\r\n  }\r\n}\r\n",
+    "stderr": "",
+    "duration_sec": 1.837,
+    "files": [],
+    "files_skipped": [],
+    "job": "c6546b18e3a740399dab2754aac40d0f"
+  }
+}

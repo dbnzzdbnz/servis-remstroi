@@ -1,0 +1,45 @@
+{
+  "status": "ok",
+  "source": {
+    "name": "photolist-foundation-roof.png",
+    "size": 2266464,
+    "sha256": "b2146f650112b1c4d7954189024cddba14813eaac3f20f05acaba4fd0653df4d",
+    "dimensions": [
+      1024,
+      1024
+    ]
+  },
+  "outputs": [
+    {
+      "name": "service-foundation.png",
+      "size": 1387590,
+      "sha256": "ce9720acc4342d7114e01144d8257ef7e9b7f98377b4e8fdb80692ef75d8e992",
+      "dimensions": [
+        1024,
+        512
+      ],
+      "source_y": [
+        0,
+        512
+      ]
+    },
+    {
+      "name": "service-roof.png",
+      "size": 1289745,
+      "sha256": "acadef6e35aee6889d70a92425f90452d644de0c01dfa526b1ddb77a594f46bd",
+      "dimensions": [
+        1024,
+        512
+      ],
+      "source_y": [
+        512,
+        1024
+      ]
+    }
+  ],
+  "preview": {
+    "name": "foundation-roof-preview.png",
+    "size": 281781,
+    "sha256": "4b40a1a684ea37664dc38c3d83cb6519f5e24478f40002555bd7942e332b9e4a"
+  }
+}

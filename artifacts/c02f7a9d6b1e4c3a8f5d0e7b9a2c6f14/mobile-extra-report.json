@@ -1,0 +1,20 @@
+{
+  "job_id": "c02f7a9d6b1e4c3a8f5d0e7b9a2c6f14",
+  "map_after_wait": {
+    "complete": true,
+    "height": 188,
+    "src": "https://yandex.ru/map-widget/v1/?ll=37.6176%2C55.7558&z=9&lang=ru_RU",
+    "width": 348
+  },
+  "mobile_modal": {
+    "columns": "370px",
+    "docWidth": 390,
+    "formWidth": 370,
+    "height": 773.75,
+    "viewport": 390,
+    "visible": true,
+    "visualHeight": 155,
+    "width": 370
+  },
+  "status": "completed"
+}

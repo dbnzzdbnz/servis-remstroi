@@ -1,0 +1,28 @@
+{
+  "status": "completed",
+  "source": {
+    "size": 1053059,
+    "sha256": "0e9aa2346dfb30ac49d81af79a2cb03a265a1191b722964b920a8e821bd65a47",
+    "width": 1584,
+    "height": 672,
+    "channels": 3
+  },
+  "candidate": {
+    "name": "servis-logo-6-transparent.png",
+    "size": 1252936,
+    "sha256": "48c85489d559bb20985c051b378a26a208fdca546a2fb29d56e29d9f00409e99",
+    "width": 1584,
+    "height": 601,
+    "channels": 4,
+    "alpha_zero_pixels": 698236,
+    "transparent_fraction": 0.7335
+  },
+  "preview": {
+    "name": "servis-logo-6-transparent-preview.png",
+    "size": 2976,
+    "sha256": "6f258cf0215e8fd780cf2b6931f876a953d71a94624e14482791fc83430467ed",
+    "width": 720,
+    "height": 310
+  },
+  "method": "edge-connected light neutral checkerboard removal; saturated logo colors and dark text preserved"
+}

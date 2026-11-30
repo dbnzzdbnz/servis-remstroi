@@ -1,0 +1,45 @@
+{
+  "status": "ok",
+  "source": {
+    "name": "photolist-exterior-interior.png",
+    "size": 2153531,
+    "sha256": "ebfe8fbd571c35935a42a8a6b81bbfbf1d06942b83656e02991f9ff886fdda30",
+    "dimensions": [
+      1024,
+      1024
+    ]
+  },
+  "outputs": [
+    {
+      "name": "service-exterior.png",
+      "size": 1433082,
+      "sha256": "7d6e0cc4ce0dcd569fc7cf20aaac0b3221ffa7ed2be39a263254484f394bb86e",
+      "dimensions": [
+        1024,
+        512
+      ],
+      "source_y": [
+        0,
+        512
+      ]
+    },
+    {
+      "name": "service-interior.png",
+      "size": 1345620,
+      "sha256": "dc49f5c2c3c20a1ae11c46d9eb303f99b71241db89ae6c03940f37a3a3f1eb85",
+      "dimensions": [
+        1024,
+        512
+      ],
+      "source_y": [
+        512,
+        1024
+      ]
+    }
+  ],
+  "preview": {
+    "name": "exterior-interior-preview.png",
+    "size": 291193,
+    "sha256": "4357f4ebf4c97a9b5db0c976681718f4716a55493922413c2b98bdef9c0968fb"
+  }
+}

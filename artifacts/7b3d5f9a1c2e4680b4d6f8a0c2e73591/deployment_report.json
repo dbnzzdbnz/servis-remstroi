@@ -1,0 +1,59 @@
+{
+  "job_id": "7b3d5f9a1c2e4680b4d6f8a0c2e73591",
+  "status": "blocked_or_partial",
+  "asset_checks": [
+    {
+      "name": "service-foundation.png",
+      "remote_sha256": "ce9720acc4342d7114e01144d8257ef7e9b7f98377b4e8fdb80692ef75d8e992",
+      "expected_sha256": "ce9720acc4342d7114e01144d8257ef7e9b7f98377b4e8fdb80692ef75d8e992"
+    },
+    {
+      "name": "service-roof.png",
+      "remote_sha256": "acadef6e35aee6889d70a92425f90452d644de0c01dfa526b1ddb77a594f46bd",
+      "expected_sha256": "acadef6e35aee6889d70a92425f90452d644de0c01dfa526b1ddb77a594f46bd"
+    },
+    {
+      "name": "service-exterior.png",
+      "remote_sha256": "7d6e0cc4ce0dcd569fc7cf20aaac0b3221ffa7ed2be39a263254484f394bb86e",
+      "expected_sha256": "7d6e0cc4ce0dcd569fc7cf20aaac0b3221ffa7ed2be39a263254484f394bb86e"
+    },
+    {
+      "name": "service-interior.png",
+      "remote_sha256": "dc49f5c2c3c20a1ae11c46d9eb303f99b71241db89ae6c03940f37a3a3f1eb85",
+      "expected_sha256": "dc49f5c2c3c20a1ae11c46d9eb303f99b71241db89ae6c03940f37a3a3f1eb85"
+    },
+    {
+      "name": "service-renovation.png",
+      "remote_sha256": "eb7318228da89b4d0c3080501c08b1a3036120f9364e8d846e391163c56e0c2e",
+      "expected_sha256": "eb7318228da89b4d0c3080501c08b1a3036120f9364e8d846e391163c56e0c2e"
+    },
+    {
+      "name": "service-terrace.png",
+      "remote_sha256": "367733d9ce4a4d72bcf29228facbddc6d5ab9b264ecd9f004555bbc5fa36263d",
+      "expected_sha256": "367733d9ce4a4d72bcf29228facbddc6d5ab9b264ecd9f004555bbc5fa36263d"
+    }
+  ],
+  "index_write": null,
+  "index_before": {
+    "size": 37991,
+    "sha256": "c2146f436524f3aba9d757fe88b5ced124e61cfbe3a6dc47a5c7b99f70130c28",
+    "read_result": {
+      "path": "C:\\Users\\dbnzd\\OneDrive\\Рабочий стол\\CloudAgent_4\\jobs\\streams\\stream_22036b923f\\7b3d5f9a1c2e4680b4d6f8a0c2e73591\\output\\index-before.html",
+      "bytes": 37991,
+      "sha256": "c2146f436524f3aba9d757fe88b5ced124e61cfbe3a6dc47a5c7b99f70130c28",
+      "resumed": false
+    }
+  },
+  "html_structure": {
+    "service_cards": 6,
+    "mega_categories": 6,
+    "mega_photo_refs": 6,
+    "old_numbers": 0,
+    "old_plus_controls": 0,
+    "old_service_chevrons": 3,
+    "mobile_menu_button": 1,
+    "new_hamburger": 1
+  },
+  "error": "HTML structure assertion failed",
+  "traceback": "Traceback (most recent call last):\n  File \"C:\\Users\\dbnzd\\AppData\\Local\\Temp\\sandbox_088_e0tg\\task.py\", line 174, in <module>\n    if checks!={\"service_cards\":6,\"mega_categories\":6,\"mega_photo_refs\":6,\"old_numbers\":0,\"old_plus_controls\":0,\"old_service_chevrons\":0,\"mobile_menu_button\":1,\"new_hamburger\":1}:raise RuntimeError(\"HTML structure assertion failed\")\n                                                                                                                                                                                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: HTML structure assertion failed\n"
+}

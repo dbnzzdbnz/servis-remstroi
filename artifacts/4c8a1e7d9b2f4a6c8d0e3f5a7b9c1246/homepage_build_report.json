@@ -1,0 +1,83 @@
+{
+  "job_id": "4c8a1e7d9b2f4a6c8d0e3f5a7b9c1246",
+  "status": "completed",
+  "created_files": [
+    {
+      "path": "index.html",
+      "size": 15807,
+      "sha256": "228a87deaadb697320c022af2ce8d15596f3a5bf7bd878832d08b89bf2ec1cea"
+    },
+    {
+      "path": "servis-logo-6.png",
+      "size": 206570,
+      "sha256": "9a92d8773681f3ba2a5a0d1524659e7e4f8bf3113294256848343d00e0a51d46"
+    },
+    {
+      "path": "servis-hero-house.png",
+      "size": 889508,
+      "sha256": "7112f72ae4765981ae62567d6d67186c0f5a672b62c37e6de7be2048351ef8a1"
+    },
+    {
+      "path": "servis-foundation.png",
+      "size": 29021,
+      "sha256": "11771e2919469e24b56d94f7fcf5ba2012bff4ea7aba66cbfcf4f728bfec2102"
+    },
+    {
+      "path": "servis-logs.png",
+      "size": 32489,
+      "sha256": "2eebc2375e23a49d9f69489bbf36fdcbde5d521629ed911950c759ec9ed0a402"
+    },
+    {
+      "path": "servis-insulation.png",
+      "size": 33259,
+      "sha256": "3d1a6b092a51bdc968fe75a00eac6fa50f4d6db8ed209282772070155b9bec47"
+    },
+    {
+      "path": "servis-roof.png",
+      "size": 32920,
+      "sha256": "ca296ac83536a31743fefccc157743c2f944b2cb7de831b871d81f3c4b0ac002"
+    },
+    {
+      "path": "servis-terrace.png",
+      "size": 33856,
+      "sha256": "46ffcf74b33cefde44e4506b52ce32097a273d1df0c50238c9bb38f083680743"
+    },
+    {
+      "path": "servis-about-house.png",
+      "size": 214055,
+      "sha256": "79d60c1313df485ca34ece3f5d9fb704f1f83fb528ea492c559a9e4c5630f802"
+    },
+    {
+      "path": "servis-review-couple.png",
+      "size": 15753,
+      "sha256": "5e18f8e396e7d031b6acdda5d01a988638cccd6e1e63f9605d5b878868e33f52"
+    },
+    {
+      "path": "servis-cta-house.png",
+      "size": 40095,
+      "sha256": "eece60e28b50321a6dae1ff75800dbe95de119dc929e99e052cd80bd9f6f13b3"
+    },
+    {
+      "path": "servis-footer-wood.png",
+      "size": 440103,
+      "sha256": "92c2ae6f8ea5f307be14776b56157de9aeea21643c9e1846917095771066f48a"
+    }
+  ],
+  "source_dimensions": {
+    "logo": [
+      1536,
+      1024
+    ],
+    "guide": [
+      1024,
+      1536
+    ]
+  },
+  "html_validation": {
+    "local_image_refs": 10,
+    "missing": [],
+    "section_count": 5,
+    "div_open_close_equal": true,
+    "status": "passed"
+  }
+}

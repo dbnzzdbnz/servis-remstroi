@@ -1,0 +1,7 @@
+{
+  "job_id": "ea72b5c4d18f4930a6e7c2d9f1b84560",
+  "status": "blocked_or_partial",
+  "writes": [],
+  "error": "bytearray index out of range",
+  "traceback": "Traceback (most recent call last):\n  File \"C:\\Users\\dbnzd\\AppData\\Local\\Temp\\sandbox_y1x0mzpi\\task.py\", line 132, in <module>\n    rgba[di+3]=alpha[(top+y)*w+left+x]\n    ~~~~^^^^^^\nIndexError: bytearray index out of range\n"
+}

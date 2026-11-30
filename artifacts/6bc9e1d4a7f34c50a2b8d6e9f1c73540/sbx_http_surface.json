@@ -1,0 +1,46 @@
+{
+  "http": {
+    "type": "<class 'function'>",
+    "attributes": [],
+    "callables": {}
+  },
+  "site": {
+    "type": "<class 'function'>",
+    "attributes": [],
+    "callables": {}
+  },
+  "php": {
+    "type": "<class 'function'>",
+    "attributes": [],
+    "callables": {}
+  },
+  "files": {
+    "type": "<class 'sbx._SiteFiles'>",
+    "attributes": [
+      "copy",
+      "delete",
+      "list",
+      "mkdir",
+      "move",
+      "ping",
+      "read_bytes",
+      "read_text",
+      "rmdir",
+      "stat",
+      "write"
+    ],
+    "callables": {
+      "copy": "(path, destination, create_parents=True)",
+      "delete": "(path)",
+      "list": "(path='', limit=200)",
+      "mkdir": "(path, parents=True)",
+      "move": "(path, destination, create_parents=True)",
+      "ping": "()",
+      "read_bytes": "(path, offset=0, limit=98304)",
+      "read_text": "(path, offset=0, limit=98304, encoding='utf-8', errors='strict')",
+      "rmdir": "(path)",
+      "stat": "(path)",
+      "write": "(path, content, create_parents=True)"
+    }
+  }
+}

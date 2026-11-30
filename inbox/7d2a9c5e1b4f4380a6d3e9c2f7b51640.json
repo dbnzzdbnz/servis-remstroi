@@ -1,0 +1,10 @@
+{
+  "schema": "chat-cloud-job/v2",
+  "job_id": "7d2a9c5e1b4f4380a6d3e9c2f7b51640",
+  "stream_id": "stream_22036b923f",
+  "operation": "python",
+  "filename": "inspect_sbx_transport_details.py",
+  "timeout_seconds": 1800,
+  "input_files": [],
+  "python_code": "import os,json,inspect,traceback\nimport sbx\nreport={}\nfor name,fn in [(\"http\",sbx.http),(\"site\",sbx.site),(\"php\",sbx.php)]:\n try:report[name]={\"signature\":str(inspect.signature(fn)),\"source_file\":inspect.getsourcefile(fn),\"source\":inspect.getsource(fn)}\n except Exception as e:report[name]={\"error\":repr(e)}\nfrom pathlib import Path\np=Path(os.environ[\"CLOUD_AGENT_OUTPUT_DIR\"])/\"sbx_transport_details.json\"\np.write_text(json.dumps(report,ensure_ascii=False,indent=2,default=str),encoding=\"utf-8\")\nprint(json.dumps(report,ensure_ascii=False,indent=2,default=str))\n"
+}

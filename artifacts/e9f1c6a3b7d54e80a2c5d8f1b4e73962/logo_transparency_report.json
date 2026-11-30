@@ -1,0 +1,15 @@
+{
+  "status": "failed",
+  "target": "generated logo deployment",
+  "root_search": {
+    "root_name": "CloudAgent_4",
+    "temp_root": "Temp"
+  },
+  "search": {
+    "directories_checked": 3,
+    "folders_walked": 913,
+    "verified_matches": 0
+  },
+  "error_type": "RuntimeError",
+  "error": "Generated image is no longer present in local Cloud Agent output/temp folders; nothing was changed on website"
+}

@@ -1,0 +1,43 @@
+{
+  "job_id": "a5c1e9d7b3f24680a4c6e8f2b1d73594",
+  "status": "completed",
+  "changes": [
+    "В шапке MAX заменён на официальный квадратный знак без надписи.",
+    "В правой панели оставлены только одинаковые по размеру иконки WhatsApp и MAX.",
+    "Удалён текстовый блок SERVIS-REMSTROI в hero.",
+    "Знак ромба заменён на тематическую пиктограмму геометки и рулетки."
+  ],
+  "before": {
+    "bytes": 72750,
+    "sha256": "d9d3cc50612a3f2f34ca637d98e38033d5ae8d4f265318a68480534633aeff38",
+    "read": "{'path': 'C:\\\\Users\\\\dbnzd\\\\OneDrive\\\\Рабочий стол\\\\CloudAgent_4\\\\jobs\\\\streams\\\\stream_22036b923f\\\\a5c1e9d7b3f24680a4c6e8f2b1d73594\\\\output\\\\index_before.html', 'bytes': 72750, 'sha256': 'd9d3cc50612a3f2f34ca637d98e38033d5ae8d4f265318a68480534633aeff38', 'resumed': False}"
+  },
+  "max_asset": {
+    "source": "https://st.max.ru/brandbook/max-colored.zip",
+    "file": "Max colored.svg",
+    "symbol_only": true,
+    "sha256": "5caa61a4b0731d0d89421b4fb24f41433025e5aea59155a14cf3a3fada6c9174"
+  },
+  "checks": {
+    "max_header_icon_only": true,
+    "drawer_has_both_icon_only": true,
+    "hero_paragraph_removed": true,
+    "free_visit_icon_changed": true,
+    "existing_contact_drawer_kept": true,
+    "existing_callback_form_kept": true,
+    "existing_floating_buttons_kept": true,
+    "wave_reference_added": true
+  },
+  "asset_writes": {
+    "max": "{'upload_id': '4df36adf574a0437f0cd292ba7c161ae', 'path': 'social-max.svg', 'bytes': 73787, 'sha256': 'f3336151ae8a34c652a152102e821b075d2c94a5062d035246f69330bbcf0efb', 'backup': {'schema': 'cloud-agent-site-file-backup/v1', 'remote_path': 'social-max.svg', 'backup_path': 'C:\\\\Users\\\\dbnzd\\\\OneDrive\\\\Рабочий стол\\\\CloudAgent_4\\\\backups\\\\site_files\\\\20261130T210416373784Z-b67ad4\\\\social-max.svg.bak', 'created_at': '2026-11-30T21:04:16.915096+00:00', 'size_bytes': 74361, 'sha256': 'd4b2e0b0e0f5c2f20420c25c8ed4afef0170958dd66489681ea8e4ad6514e783'}, 'committed': True}",
+    "wave": "{'upload_id': '75d93bfc8af0cee37c9b734dc0399f81', 'path': 'hero-wave.svg', 'bytes': 438, 'sha256': '3ed39369adc2f34810148175f6b9a3b800680bead48c68600ff79103c9f1befd', 'backup': None, 'committed': True}"
+  },
+  "page_write": "{'upload_id': '815a37146016fcb7e5d60dd0d05118c6', 'path': 'index.html', 'bytes': 75520, 'sha256': 'b8eb5c11340ca30960fb9ea17a6a218a035c04bba2d16e125eb3d4935ef8e46c', 'backup': {'schema': 'cloud-agent-site-file-backup/v1', 'remote_path': 'index.html', 'backup_path': 'C:\\\\Users\\\\dbnzd\\\\OneDrive\\\\Рабочий стол\\\\CloudAgent_4\\\\backups\\\\site_files\\\\20261130T210417979205Z-869f5b\\\\index.html.bak', 'created_at': '2026-11-30T21:04:18.579407+00:00', 'size_bytes': 72750, 'sha256': 'd9d3cc50612a3f2f34ca637d98e38033d5ae8d4f265318a68480534633aeff38'}, 'committed': True}",
+  "readback": {
+    "bytes": 75520,
+    "sha256": "b8eb5c11340ca30960fb9ea17a6a218a035c04bba2d16e125eb3d4935ef8e46c",
+    "matches_staged": true,
+    "details": "{'path': 'C:\\\\Users\\\\dbnzd\\\\OneDrive\\\\Рабочий стол\\\\CloudAgent_4\\\\jobs\\\\streams\\\\stream_22036b923f\\\\a5c1e9d7b3f24680a4c6e8f2b1d73594\\\\output\\\\index_readback.html', 'bytes': 75520, 'sha256': 'b8eb5c11340ca30960fb9ea17a6a218a035c04bba2d16e125eb3d4935ef8e46c', 'resumed': False}"
+  },
+  "backups": "[{'schema': 'cloud-agent-site-file-backup/v1', 'remote_path': 'index.html', 'backup_path': 'C:\\\\Users\\\\dbnzd\\\\OneDrive\\\\Рабочий стол\\\\CloudAgent_4\\\\backups\\\\site_files\\\\20261130T210417979205Z-869f5b\\\\index.html.bak', 'created_at': '2026-11-30T21:04:18.579407+00:00', 'size_bytes': 72750, 'sha256': 'd9d3cc50612a3f2f34ca637d98e38033d5ae8d4f265318a68480534633aeff38', 'verified': True}, {'schema': 'cloud-agent-site-file-backup/v1', 'remote_path': 'social-max.svg', 'backup_path': 'C:\\\\Users\\\\dbnzd\\\\OneDrive\\\\Рабочий стол\\\\CloudAgent_4\\\\backups\\\\site_files\\\\20261130T210416373784Z-b67ad4\\\\social-max.svg.bak', 'created_at': '2026-11-30T21:04:16.915096+00:00', 'size_bytes': 74361, 'sha256': 'd4b2e0b0e0f5c2f20420c25c8ed4afef0170958dd66489681ea8e4ad6514e783', 'verified': True}, {'schema': 'cloud-agent-site-file-backup/v1', 'remote_path': 'sitemap.xml', 'backup_path': 'C:\\\\Users\\\\dbnzd\\\\OneDrive\\\\Рабочий стол\\\\CloudAgent_4\\\\backups\\\\site_files\\\\20261130T210345172422Z-dd44f5\\\\sitemap.xml.bak', 'created_at': '2026-11-30T21:03:45.614030+00:00', 'size_bytes': 946, 'sha256': 'd7ff4bc8afd9521f65c2e74e9829bc0894422228904c272f4bdfabc9bf479eec', 'verified': True}, {'schema': 'cloud-agent-site-file-backu"
+}

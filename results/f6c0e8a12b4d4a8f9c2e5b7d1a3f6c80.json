@@ -1,0 +1,27 @@
+{
+  "schema": "chat-cloud-result/v2",
+  "job_id": "f6c0e8a12b4d4a8f9c2e5b7d1a3f6c80",
+  "stream_id": "stream_22036b923f",
+  "stream_name": "ОТ ФУНДАМЕНТА ДА КРОВЛИ",
+  "repository": "dbnzzdbnz/servis-remstroi",
+  "branch": "main",
+  "status": "completed",
+  "local_sandbox_job_id": "d8122438cf8941fea2962b47701ea274",
+  "duration_seconds": 24.79,
+  "started_at": "2026-11-30T21:58:05Z",
+  "finished_at": "2026-11-30T21:58:05Z",
+  "source_sha": "6414a3d307365adec854b5cb0a022ae5aea5a990",
+  "input_files": [],
+  "output_files": [],
+  "output_warnings": [],
+  "report": {
+    "status": "ok",
+    "exit_code": 0,
+    "stdout": "{\"status\": \"written\", \"before_sha256\": \"25571b7c11545c0a0b6740a4e13363af2d3ad1dd5a89ce23ce66b69f6b83c030\", \"after_sha256\": \"865a370372579546d5e79d7f76169e473556c7cb79a9acd5ade73df35e194a72\", \"prepared_sha256\": \"865a370372579546d5e79d7f76169e473556c7cb79a9acd5ade73df35e194a72\", \"readback_match\": true, \"bytes_before\": 85795, \"bytes_after\": 103482, \"footer_markup\": true, \"svg_step_icon_count\": 4, \"sticky_glass_explicit\": true, \"footer_assets\": [{\"path\": \"footer-wave.svg\", \"type\": \"file\", \"size\": 374, \"modified\": 1796075862, \"permissions\": \"644\"}, {\"path\": \"footer-pattern.svg\", \"type\": \"file\", \"size\": 460, \"modified\": 1796075863, \"permissions\": \"644\"}], \"backups\": [{\"schema\": \"cloud-agent-site-file-backup/v1\", \"remote_path\": \"index.html\", \"backup_path\": \"C:\\\\Users\\\\dbnzd\\\\OneDrive\\\\Рабочий стол\\\\CloudAgent_4\\\\backups\\\\site_files\\\\20261130T215743614506Z-10ba44\\\\index.html.bak\", \"created_at\": \"2026-11-30T21:57:44.207333+00:00\", \"size_bytes\": 85795, \"sha256\": \"25571b7c11545c0a0b6740a4e13363af2d3ad1dd5a89ce23ce66b69f6b83c030\", \"verified\": true}, {\"schema\": \"cloud-agent-site-file-backup/v1\", \"remote_path\": \"sitemap.xml\", \"backup_path\": \"C:\\\\Users\\\\dbnzd\\\\OneDrive\\\\Рабочий стол\\\\CloudAgent_4\\\\backups\\\\site_files\\\\20261130T215724199001Z-3f09a1\\\\sitemap.xml.bak\", \"created_at\": \"2026-11-30T21:57:24.699218+00:00\", \"size_bytes\": 1714, \"sha256\": \"a0f6e9ea957579c1f45d725658da3dd122056f36093fe7a16a6e70cc48c2bd35\", \"verified\": true}, {\"schema\": \"cloud-agent-site-file-backup/v1\", \"remote_path\": \"site-page-router.php\", \"backup_path\": \"C:\\\\Users\\\\dbnzd\\\\OneDrive\\\\Рабочий стол\\\\CloudAgent_4\\\\backups\\\\site_files\\\\20261130T215642323512Z-fe5eef\\\\site-page-router.php.bak\", \"created_at\": \"2026-11-30T21:56:43.071553+00:00\", \"size_bytes\": 242040, \"sha256\": \"e17b723cf8fbdf2cdc218928fb74de15b7149f9e19d558ba096190fb61debfcf\", \"verified\": true}, {\"schema\": \"cloud-agent-site-file-backup/v1\", \"remote_path\": \"sitemap.xml\", \"backup_path\": \"C:\\\\Users\\\\dbnzd\\\\OneDrive\\\\Рабочий стол\\\\CloudAgent_4\\\\backups\\\\site_files\\\\20261130T215424104127Z-b7f0b9\\\\sitemap.xml.bak\", \"created_at\": \"2026-11-30T21:54:24.474376+00:00\", \"size_bytes\": 1600, \"sha256\": \"cc35d819fd5307c3be46e6f3561cb12b6ea8419effa147533756bc0b5d21937f\", \"verified\": true}, {\"schema\": \"cloud-agent-site-file-backup/v1\", \"remote_path\": \"site-page-router.php\", \"backup_path\": \"C:\\\\Users\\\\dbnzd\\\\OneDrive\\\\Рабочий стол\\\\CloudAgent_4\\\\backups\\\\site_files\\\\20261130T215404161766Z-aac59f\\\\site-page-router.php.bak\", \"created_at\": \"2026-11-30T21:54:05.148329+00:00\", \"size_bytes\": 226697, \"sha256\": \"d5e8a02061856086aa3af921fddd6dcba8985e641e47019042f2dc4cb7b68b93\", \"verified\": true}], \"browser_qa\": {\"desktop\": {\"bg\": \"rgba(255, 255, 255, 0.62)\", \"blur\": \"blur(20px) saturate(1.55)\", \"footerCols\": \"351.516px 225.203px 274.625px 302.094px\", \"overflow\": false, \"scrollY\": 1190, \"steps\": 4, \"sticky\": true}, \"mobile\": {\"docWidth\": 497, \"footerCols\": \"219.5px 219.5px\", \"overflow\": false, \"splitCols\": \"461px\", \"stepsCols\": \"203.5px 203.5px\", \"wave\": \"url(\\\"https://servis-remstroi.ru/footer-wave.svg\\\")\", \"width\": 512}}}\r\n",
+    "stderr": "",
+    "duration_sec": 24.474,
+    "files": [],
+    "files_skipped": [],
+    "job": "d8122438cf8941fea2962b47701ea274"
+  }
+}

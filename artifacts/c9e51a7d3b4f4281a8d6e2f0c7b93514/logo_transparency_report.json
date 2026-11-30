@@ -1,0 +1,6 @@
+{
+  "status": "failed",
+  "target": "servis-logo-6.png",
+  "error_type": "RuntimeError",
+  "error": "Generated Crazyrouter image not uniquely found in this Cloud Agent jobs folder (matches=0, verified=0); no website file changed"
+}

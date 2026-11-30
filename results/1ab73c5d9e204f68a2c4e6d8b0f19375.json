@@ -1,0 +1,27 @@
+{
+  "schema": "chat-cloud-result/v2",
+  "job_id": "1ab73c5d9e204f68a2c4e6d8b0f19375",
+  "stream_id": "stream_22036b923f",
+  "stream_name": "ОТ ФУНДАМЕНТА ДА КРОВЛИ",
+  "repository": "dbnzzdbnz/servis-remstroi",
+  "branch": "main",
+  "status": "completed",
+  "local_sandbox_job_id": "d216c155eb0f4bcdb443ad7a75c37c49",
+  "duration_seconds": 0.931,
+  "started_at": "2026-11-30T22:13:44Z",
+  "finished_at": "2026-11-30T22:13:44Z",
+  "source_sha": "1f1872fa45dbe288f865a76cff8bcab45105c328",
+  "input_files": [],
+  "output_files": [],
+  "output_warnings": [],
+  "report": {
+    "status": "ok",
+    "exit_code": 0,
+    "stdout": "{\"matching_env\": {\"CLOUD_AGENT_JOB_ID\": \"1ab73c5d9e204f68a2c4e6d8b0f19375\", \"CLOUD_AGENT_INPUT_DIR\": \"C:\\\\Users\\\\dbnzd\\\\OneDrive\\\\Рабочий стол\\\\CloudAgent_4\\\\jobs\\\\streams\\\\stream_22036b923f\\\\1ab73c5d9e204f68a2c4e6d8b0f19375\\\\input\", \"CLOUD_AGENT_OUTPUT_DIR\": \"C:\\\\Users\\\\dbnzd\\\\OneDrive\\\\Рабочий стол\\\\CloudAgent_4\\\\jobs\\\\streams\\\\stream_22036b923f\\\\1ab73c5d9e204f68a2c4e6d8b0f19375\\\\output\", \"CLOUD_AGENT_STREAM_ID\": \"stream_22036b923f\", \"CLOUD_AGENT_STREAM_NAME\": \"ОТ ФУНДАМЕНТА ДА КРОВЛИ\", \"CLOUD_AGENT_AGENT_ID\": \"\", \"CLOUD_AGENT_AGENT_NAME\": \"\", \"CLOUD_AGENT_AGENT_ROLE\": \"\", \"CLOUD_AGENT_REPOSITORY\": \"dbnzzdbnz/servis-remstroi\", \"CLOUD_AGENT_BRANCH\": \"main\", \"CLOUD_AGENT_BROWSER_PROFILE_DIR\": \"C:\\\\Users\\\\dbnzd\\\\OneDrive\\\\Рабочий стол\\\\CloudAgent_4\\\\sandbox\\\\browser_profiles\\\\stream_22036b923f\", \"CLOUD_AGENT_SITE_URL\": \"https://servis-remstroi.ru/\", \"CLOUD_AGENT_PROJECT_DOMAIN\": \"servis-remstroi.ru\", \"CLOUD_AGENT_BROWSER_DOWNLOAD_DIR\": \"C:\\\\Users\\\\dbnzd\\\\OneDrive\\\\Рабочий стол\\\\CloudAgent_4\\\\jobs\\\\streams\\\\stream_22036b923f\\\\1ab73c5d9e204f68a2c4e6d8b0f19375\\\\output\\\\downloads\"}, \"modules\": [\"sbx\", \"files_v2\", \"http\"], \"http_doc\": \"HTTP/HTTPS request without an API key.\\n\\nIn AppContainer mode Stage 12F2-C permits read-only GET/HEAD requests only;\\nPOST bodies, cookies and authorization headers are denied by the host gateway.\\nLegacy mode keeps its previous behavior.\\n\", \"agent_vars\": {\"CLOUD_AGENT_AGENT_ID\": \"\", \"CLOUD_AGENT_AGENT_NAME\": \"\", \"CLOUD_AGENT_AGENT_ROLE\": \"\"}}\r\n",
+    "stderr": "",
+    "duration_sec": 0.624,
+    "files": [],
+    "files_skipped": [],
+    "job": "d216c155eb0f4bcdb443ad7a75c37c49"
+  }
+}

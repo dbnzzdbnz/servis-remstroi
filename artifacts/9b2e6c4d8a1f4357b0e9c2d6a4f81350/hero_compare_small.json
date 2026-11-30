@@ -1,0 +1,18 @@
+{
+  "status": "completed",
+  "original": {
+    "width": 754,
+    "height": 435
+  },
+  "generated": {
+    "width": 1536,
+    "height": 1024
+  },
+  "preview": {
+    "name": "hero_compare_small.png",
+    "width": 800,
+    "height": 267,
+    "size": 596085,
+    "sha256": "7e4a8006ce1f0eb196bb6bd9e3d07441866312b4b2bb961128db8a9c34d4d380"
+  }
+}

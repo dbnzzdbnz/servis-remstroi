@@ -1,0 +1,16 @@
+{
+  "schema": "chat-cloud-job/v4",
+  "job_id": "2e9a6f1c4b8d4730a5c7e2f1d9b64380",
+  "stream_id": "stream_22036b923f",
+  "agent_id": "crazyrouter-image",
+  "installation_id": "c1b259ba6db84b399bc4d0287a77b6c8",
+  "operation": "agent",
+  "timeout_seconds": 1800,
+  "parameters": {
+    "operation": "generate",
+    "model": "gpt-image-2.5-sunburst",
+    "prompt": "Create ONE square 1024x1024 image that is a clean photographic diptych with EXACTLY TWO separate wide landscape architectural photographs stacked vertically, each occupying exactly 50% of the square canvas. Upper half: premium photorealistic exterior-finishing photograph of a beautiful detached wooden country home after professional facade renovation: neat warm ivory/light-sage horizontal exterior cladding, carefully finished timber trim, clean window reveals and corners, attractive facade detailing, tasteful natural stone base, bright sunny sky, leafy garden, lush green lawn and flower beds, warm daylight, authentic Russian suburban house atmosphere, professional real-estate architectural photography. The scene must clearly communicate quality exterior house finishing, facade cladding and insulation finishing; show the full facade at a flattering three-quarter angle. Lower half: a separate premium photorealistic interior-finishing photograph of a freshly completed warm modern country-house living room: smooth freshly painted soft-white walls, beautiful natural oak floor, refined timber ceiling or timber accent wall, tasteful comfortable sofa, coffee table, large windows with abundant natural sunlight, a few plants, warm beige and green accents, immaculate clean finish, elegant but realistic lived-in proportions, professional interior architectural photography. Both photographs must be vivid, inviting, bright, sunlit, authentic and highly photorealistic, with natural colours and crisp true-to-life material details. Keep scenes clearly distinct, full-width and independently crop-able; place a perfectly straight horizontal transition exactly at the middle of the square canvas. NO white gap, NO border, NO frame, NO collage decorations, NO graphic design, NO website, NO interface, NO cards, NO icons, NO text, NO labels, NO logos, NO watermark, NO people, NO distorted architecture, NO CGI or illustration.",
+    "n": 1,
+    "size": "1024x1024"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "schema": "chat-cloud-result/v2",
+  "job_id": "f3e5a7c9b1d24680a4c6e8f2b1d73594",
+  "stream_id": "stream_22036b923f",
+  "stream_name": "ОТ ФУНДАМЕНТА ДА КРОВЛИ",
+  "repository": "dbnzzdbnz/servis-remstroi",
+  "branch": "main",
+  "status": "failed",
+  "error": "ChunkedEncodingError: ('Connection broken: IncompleteRead(511842 bytes read, 921240 more expected)', IncompleteRead(511842 bytes read, 921240 more expected))",
+  "duration_seconds": 35.533,
+  "finished_at": "2026-11-30T18:13:42Z",
+  "source_sha": "d36531bfa8ed9fd72b9b1fc93a8d29fb1c60eb00",
+  "output_files": [],
+  "output_warnings": []
+}

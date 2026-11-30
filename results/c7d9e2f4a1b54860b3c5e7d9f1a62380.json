@@ -1,0 +1,40 @@
+{
+  "schema": "chat-cloud-result/v2",
+  "job_id": "c7d9e2f4a1b54860b3c5e7d9f1a62380",
+  "stream_id": "stream_22036b923f",
+  "stream_name": "ОТ ФУНДАМЕНТА ДА КРОВЛИ",
+  "repository": "dbnzzdbnz/servis-remstroi",
+  "branch": "main",
+  "status": "completed",
+  "local_sandbox_job_id": "3012a7af51414f719b5dd78834e403f3",
+  "duration_seconds": 17.123,
+  "started_at": "2026-11-30T21:39:19Z",
+  "finished_at": "2026-11-30T21:39:19Z",
+  "source_sha": "7f70e55985342afec4d041103cbc99950db15f8e",
+  "input_files": [],
+  "output_files": [
+    {
+      "name": "benefits-mobile-scrolled.png",
+      "path": "artifacts/c7d9e2f4a1b54860b3c5e7d9f1a62380/benefits-mobile-scrolled.png",
+      "size": 234371,
+      "sha256": "a4cd1d1e312cf6e654e2c99db2e96d54604bae819596b2a1c4e57cb414331b10"
+    },
+    {
+      "name": "mobile_qa.json",
+      "path": "artifacts/c7d9e2f4a1b54860b3c5e7d9f1a62380/mobile_qa.json",
+      "size": 474,
+      "sha256": "c23f8e512bbcf43eb18c5315ca2ae124dead24ea7ff69b3a49cae296bf62b00e"
+    }
+  ],
+  "output_warnings": [],
+  "report": {
+    "status": "ok",
+    "exit_code": 0,
+    "stdout": "{\r\n  \"viewport\": {\r\n    \"clientWidth\": 497,\r\n    \"dpr\": 1,\r\n    \"innerHeight\": 690,\r\n    \"innerWidth\": 512,\r\n    \"scrollWidth\": 497\r\n  },\r\n  \"benefits\": {\r\n    \"cardCount\": 4,\r\n    \"clientWidth\": 497,\r\n    \"gridColumns\": \"461px\",\r\n    \"height\": 911.71875,\r\n    \"marginTop\": \"24px\",\r\n    \"scrollWidth\": 497,\r\n    \"top\": 0.28125\r\n  },\r\n  \"mobile_photo\": {\r\n    \"loaded\": true,\r\n    \"naturalWidth\": 1536,\r\n    \"src\": \"servis-hero-house-hq.png\"\r\n  },\r\n  \"status\": \"completed\"\r\n}\r\n",
+    "stderr": "",
+    "duration_sec": 10.19,
+    "files": [],
+    "files_skipped": [],
+    "job": "3012a7af51414f719b5dd78834e403f3"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "job_id": "f19a7c3d5e2b4680a4c6e8f1b3d73590",
+  "status": "error",
+  "changes": [
+    "В модальном окне установлена другая тематическая фотография деревянного дома; кадрирование настроено на дом и фасад.",
+    "Блок преимуществ полностью перестроен: четыре карточки, собственные SVG-иконки, новый заголовок, эмблема качества и декоративный архитектурный фон.",
+    "Добавлен отступ между блоком услуг и преимуществами.",
+    "Эффект матового стекла шапки унифицирован для обычного и липкого состояния; цвет и размытие больше не переключаются."
+  ],
+  "warnings": [],
+  "before": {
+    "bytes": 75520,
+    "sha256": "b8eb5c11340ca30960fb9ea17a6a218a035c04bba2d16e125eb3d4935ef8e46c",
+    "read": "{'path': 'C:\\\\Users\\\\dbnzd\\\\OneDrive\\\\Рабочий стол\\\\CloudAgent_4\\\\jobs\\\\streams\\\\stream_22036b923f\\\\f19a7c3d5e2b4680a4c6e8f1b3d73590\\\\output\\\\index_before.html', 'bytes': 75520, 'sha256': 'b8eb5c11340ca30960fb9ea17a6a218a035c04bba2d16e125eb3d4935ef8e46c', 'resumed': False}"
+  },
+  "checks_before_write": {
+    "modal photo changed": true,
+    "benefits title": true,
+    "four benefit cards": true,
+    "four inline icons": true,
+    "quality picture referenced": true,
+    "background ornament referenced": true,
+    "benefits gap": false,
+    "consistent glass background": true,
+    "consistent blur": true,
+    "callback modal preserved": true,
+    "header sticky preserved": true
+  },
+  "error": "RuntimeError(\"Предпубликационная проверка не пройдена: ['benefits gap']\")",
+  "traceback": "Traceback (most recent call last):\n  File \"C:\\Users\\dbnzd\\AppData\\Local\\Temp\\sandbox_hs_byn27\\task.py\", line 280, in <module>\n    raise RuntimeError(\"Предпубликационная проверка не пройдена: \"+repr([k for k,v in checks.items() if not v]))\nRuntimeError: Предпубликационная проверка не пройдена: ['benefits gap']\n"
+}

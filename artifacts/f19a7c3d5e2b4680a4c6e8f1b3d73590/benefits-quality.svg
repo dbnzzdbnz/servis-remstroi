@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="360" viewBox="0 0 360 360">
+<defs>
+ <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff0b8"/><stop offset=".48" stop-color="#d8b15c"/><stop offset="1" stop-color="#f8dfa0"/></linearGradient>
+ <linearGradient id="green" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1b5535"/><stop offset="1" stop-color="#0b2f1e"/></linearGradient>
+ <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%"><feDropShadow dx="0" dy="10" stdDeviation="9" flood-color="#061b10" flood-opacity=".38"/></filter>
+</defs>
+<g filter="url(#shadow)">
+ <path d="M104 245 L132 319 L180 293 L228 319 L256 245" fill="url(#gold)" stroke="#f8e6b3" stroke-width="3" stroke-linejoin="round"/>
+ <path d="M132 250 L152 302 L180 286 L208 302 L228 250" fill="#17462d" opacity=".92"/>
+ <circle cx="180" cy="158" r="132" fill="url(#gold)" stroke="#fff1c8" stroke-width="3"/>
+ <circle cx="180" cy="158" r="120" fill="url(#green)" stroke="#885f24" stroke-width="2"/>
+ <circle cx="180" cy="158" r="110" fill="none" stroke="#f2d48a" stroke-width="1.5" stroke-dasharray="2.5 6" opacity=".82"/>
+ <g fill="#f3d790">
+  <path d="M180 36l5 11 12 1-9 8 3 12-11-6-11 6 3-12-9-8 12-1z"/>
+  <path d="M70 154l4 8 9 1-7 6 2 9-8-4-8 4 2-9-7-6 9-1z"/>
+  <path d="M290 154l4 8 9 1-7 6 2 9-8-4-8 4 2-9-7-6 9-1z"/>
+ </g>
+ <text x="180" y="106" text-anchor="middle" fill="#fff0bf" font-family="Arial,sans-serif" font-size="24" font-weight="800" letter-spacing="1.2">КАЧЕСТВО</text>
+ <text x="180" y="135" text-anchor="middle" fill="#f5d992" font-family="Arial,sans-serif" font-size="16" font-weight="700" letter-spacing="1.6">КОТОРОМУ</text>
+ <text x="180" y="161" text-anchor="middle" fill="#fff0bf" font-family="Arial,sans-serif" font-size="22" font-weight="800" letter-spacing="1">ДОВЕРЯЮТ</text>
+ <path d="M128 192h104" stroke="#d8b15c" stroke-width="1.4" opacity=".9"/>
+ <path d="M144 232v-22l36-27 36 27v22h-72z" fill="none" stroke="#f5dda0" stroke-width="4" stroke-linejoin="round"/>
+ <path d="M154 231v-31l26-19 26 19v31" fill="none" stroke="#f5dda0" stroke-width="3" stroke-linejoin="round"/>
+ <path d="M170 231v-25h20v25" fill="none" stroke="#f5dda0" stroke-width="3"/>
+ <path d="M111 83l-14 8 14 8M249 83l14 8-14 8" fill="none" stroke="#f5dda0" stroke-width="2" opacity=".75"/>
+</g>
+</svg>

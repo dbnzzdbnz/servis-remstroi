@@ -1,0 +1,46 @@
+{
+  "schema": "chat-cloud-result/v2",
+  "job_id": "b83d5f9a1c2e4680a4d6f8b1e3c72950",
+  "stream_id": "stream_22036b923f",
+  "stream_name": "ОТ ФУНДАМЕНТА ДА КРОВЛИ",
+  "repository": "dbnzzdbnz/servis-remstroi",
+  "branch": "main",
+  "status": "completed",
+  "local_sandbox_job_id": "34ab72394ca8451b96be8a6241864b62",
+  "duration_seconds": 333.667,
+  "started_at": "2026-11-30T18:31:08Z",
+  "finished_at": "2026-11-30T18:31:08Z",
+  "source_sha": "bd09ad697c7a52cdc07c5a0a5ebb4fc163c8f780",
+  "input_files": [],
+  "output_files": [
+    {
+      "name": "final_visual_verification.json",
+      "path": "artifacts/b83d5f9a1c2e4680a4d6f8b1e3c72950/final_visual_verification.json",
+      "size": 5053,
+      "sha256": "09771b97cb235417fdf8e31959c5702c0853c56a931262dc1c6b76e13c287a0a"
+    },
+    {
+      "name": "service-menu-desktop-final.png",
+      "path": "artifacts/b83d5f9a1c2e4680a4d6f8b1e3c72950/service-menu-desktop-final.png",
+      "size": 605258,
+      "sha256": "d6285ad65fa6ce9e583b2663eaa9d51419b21e72f7221f37dcae6a877b1f7efa"
+    },
+    {
+      "name": "service-menu-mobile-final.png",
+      "path": "artifacts/b83d5f9a1c2e4680a4d6f8b1e3c72950/service-menu-mobile-final.png",
+      "size": 139142,
+      "sha256": "a2a1c1ecca20290095d20dae4ac09bd24ee0972f86f93cf9ecba4e66913b5b75"
+    }
+  ],
+  "output_warnings": [],
+  "report": {
+    "status": "ok",
+    "exit_code": 0,
+    "stdout": "{\r\n  \"job_id\": \"b83d5f9a1c2e4680a4d6f8b1e3c72950\",\r\n  \"site\": \"https://servis-remstroi.ru/\",\r\n  \"http_root\": {\r\n    \"status\": 200,\r\n    \"length\": 43464,\r\n    \"contains_six_cards\": true,\r\n    \"contains_six_photo_icons\": true\r\n  },\r\n  \"http_images\": [\r\n    {\r\n      \"name\": \"service-foundation.png\",\r\n      \"status\": 200,\r\n      \"content_type\": \"image/png\",\r\n      \"size\": 1387590,\r\n      \"sha256\": \"ce9720acc4342d7114e01144d8257ef7e9b7f98377b4e8fdb80692ef75d8e992\"\r\n    },\r\n    {\r\n      \"name\": \"service-roof.png\",\r\n      \"status\": 200,\r\n      \"content_type\": \"image/png\",\r\n      \"size\": 1289745,\r\n      \"sha256\": \"acadef6e35aee6889d70a92425f90452d644de0c01dfa526b1ddb77a594f46bd\"\r\n    },\r\n    {\r\n      \"name\": \"service-exterior.png\",\r\n      \"status\": 200,\r\n      \"content_type\": \"image/png\",\r\n      \"size\": 1433082,\r\n      \"sha256\": \"7d6e0cc4ce0dcd569fc7cf20aaac0b3221ffa7ed2be39a263254484f394bb86e\"\r\n    },\r\n    {\r\n      \"name\": \"service-interior.png\",\r\n      \"status\": 200,\r\n      \"content_type\": \"image/png\",\r\n      \"size\": 1345620,\r\n      \"sha256\": \"dc49f5c2c3c20a1ae11c46d9eb303f99b71241db89ae6c03940f37a3a3f1eb85\"\r\n    },\r\n    {\r\n      \"name\": \"service-renovation.png\",\r\n      \"status\": 200,\r\n      \"content_type\": \"image/png\",\r\n      \"size\": 1429956,\r\n      \"sha256\": \"eb7318228da89b4d0c3080501c08b1a3036120f9364e8d846e391163c56e0c2e\"\r\n    },\r\n    {\r\n      \"name\": \"service-terrace.png\",\r\n      \"status\": 200,\r\n      \"content_type\": \"image/png\",\r\n      \"size\": 1479760,\r\n      \"sha256\": \"367733d9ce4a4d72bcf29228facbddc6d5ab9b264ecd9f004555bbc5fa36263d\"\r\n    }\r\n  ],\r\n  \"desktop\": {\r\n    \"categories\": 6,\r\n    \"childFont\": \"12.5px\",\r\n    \"linksColumns\": \"180.5px 180.5px\",\r\n    \"linksPadding\": \"18px\",\r\n    \"megaOpen\": true,\r\n    \"navLinks\": [\r\n      {\r\n        \"background\": \"rgba(255, 255, 255, 0.7)\",\r\n        \"borderRadius\": \"999px\",\r\n        \"text\": \"Преимущества\"\r\n      },\r\n      {\r\n        \"background\": \"rgba(255, 255, 255, 0.7)\",\r\n        \"borderRadius\": \"999px\",\r\n        \"text\": \"Этапы\"\r\n      },\r\n      {\r\n        \"background\": \"rgba(255, 255, 255, 0.7)\",\r\n        \"borderRadius\": \"999px\",\r\n        \"text\": \"Наши работы\"\r\n      },\r\n      {\r\n        \"background\": \"rgba(255, 255, 255, 0.7)\",\r\n        \"borderRadius\": \"999px\",\r\n        \"text\": \"Отзывы\"\r\n      },\r\n      {\r\n        \"background\": \"rgba(255, 255, 255, 0.7)\",\r\n        \"borderRadius\": \"999px\",\r\n        \"text\": \"Контакты\"\r\n      }\r\n    ],\r\n    \"numbers\": 0,\r\n    \"parentFont\": \"15.5px\",\r\n    \"photoIcons\": [\r\n      {\r\n        \"height\": 512,\r\n        \"src\": \"service-foundation.png\",\r\n        \"width\": 1024\r\n      },\r\n      {\r\n        \"height\": 512,\r\n        \"src\": \"service-roof.png\",\r\n        \"width\": 1024\r\n      },\r\n      {\r\n        \"height\": 512,\r\n        \"src\": \"service-exterior.png\",\r\n        \"width\": 1024\r\n      },\r\n      {\r\n        \"height\": 512,\r\n        \"src\": \"service-interior.png\",\r\n        \"width\": 1024\r\n      },\r\n      {\r\n        \"height\": 512,\r\n        \"src\": \"service-renovation.png\",\r\n        \"width\": 1024\r\n      },\r\n      {\r\n        \"height\": 512,\r\n        \"src\": \"service-terrace.png\",\r\n        \"width\": 1024\r\n      }\r\n    ],\r\n    \"plusControls\": 0,\r\n    \"serviceCards\": 6,\r\n    \"serviceImages\": [\r\n      {\r\n        \"height\": 512,\r\n        \"src\": \"service-foundation.png\",\r\n        \"width\": 1024\r\n      },\r\n      {\r\n        \"height\": 512,\r\n        \"src\": \"service-roof.png\",\r\n        \"width\": 1024\r\n      },\r\n      {\r\n        \"height\": 512,\r\n        \"src\": \"service-exterior.png\",\r\n        \"width\": 1024\r\n      },\r\n      {\r\n        \"height\": 512,\r\n        \"src\": \"service-interior.png\",\r\n        \"width\": 1024\r\n      },\r\n      {\r\n        \"height\": 512,\r\n        \"src\": \"service-renovation.png\",\r\n        \"width\": 1024\r\n      },\r\n      {\r\n        \"height\": 512,\r\n        \"src\": \"service-terrace.png\",\r\n        \"width\": 1024\r\n      }\r\n    ],\r\n    \"servicesButtonBackground\": \"linear-gradient(112deg, rgb(255, 233, 109) 0%, rgb(255, 210, 26) 58%, rgb(255, 191, 0) 100%)\",\r\n    \"viewport\": 1418\r\n  },\r\n  \"mobile\": {\r\n    \"categories\": 6,\r\n    \"clientWidth\": 390,\r\n    \"firstGroupLinks\": 8,\r\n    \"firstGroupOpen\": true,\r\n    \"menuOpen\": true,\r\n    \"mobileLinksColumns\": \"308px\",\r\n    \"mobileToggleDisplay\": \"flex\",\r\n    \"navButtons\": [\r\n      {\r\n        \"height\": 44,\r\n        \"text\": \"Преимущества\",\r\n        \"width\": 360\r\n      },\r\n      {\r\n        \"height\": 44,\r\n        \"text\": \"Этапы\",\r\n        \"width\": 360\r\n      },\r\n      {\r\n        \"height\": 44,\r\n        \"text\": \"Наши работы\",\r\n        \"width\": 360\r\n      },\r\n      {\r\n        \"height\": 44,\r\n        \"text\": \"Отзывы\",\r\n        \"width\": 360\r\n      },\r\n      {\r\n        \"height\": 44,\r\n        \"text\": \"Контакты\",\r\n        \"width\": 360\r\n      }\r\n    ],\r\n    \"navDisplay\": \"flex\",\r\n    \"photoIcons\": [\r\n      1024,\r\n      1024,\r\n      1024,\r\n      1024,\r\n      1024,\r\n      1024\r\n    ],\r\n    \"scrollWidth\": 390,\r\n    \"serviceCards\": 6,\r\n    \"viewport\": 390\r\n  },\r\n  \"browser_test\": {\r\n    \"status\": \"passed\"\r\n  }\r\n}\r\n",
+    "stderr": "There was an error managing chromedriver (error decoding response body for url (https://googlechromelabs.github.io/chrome-for-testing/known-good-versions-with-downloads.json): request or response body error: operation timed out); using driver found in the cache\r\n",
+    "duration_sec": 325.75,
+    "files": [],
+    "files_skipped": [],
+    "job": "34ab72394ca8451b96be8a6241864b62"
+  }
+}

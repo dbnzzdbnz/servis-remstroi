@@ -1,0 +1,65 @@
+{
+  "schema": "chat-cloud-result/v2",
+  "job_id": "d7a2e9c4f1b84350a6d8c2e5f7b91346",
+  "stream_id": "stream_22036b923f",
+  "stream_name": "ОТ ФУНДАМЕНТА ДА КРОВЛИ",
+  "repository": "dbnzzdbnz/servis-remstroi",
+  "branch": "main",
+  "status": "completed",
+  "local_sandbox_job_id": "d8e33deeec9b47df96b34d825a3d8543",
+  "duration_seconds": 19.345,
+  "started_at": "2026-11-30T15:00:13Z",
+  "finished_at": "2026-11-30T15:00:13Z",
+  "source_sha": "485208cd3a24dc5c31eccf1320946b4e36d48728",
+  "input_files": [
+    {
+      "name": "logo-transparent-candidate.png",
+      "size": 1252936,
+      "sha256": "48c85489d559bb20985c051b378a26a208fdca546a2fb29d56e29d9f00409e99",
+      "repository_path": "uploads/d7a2e9c4f1b84350a6d8c2e5f7b91346/logo-transparent-candidate.png"
+    }
+  ],
+  "output_files": [
+    {
+      "name": "index_before.html",
+      "path": "artifacts/d7a2e9c4f1b84350a6d8c2e5f7b91346/index_before.html",
+      "size": 17123,
+      "sha256": "1782c87ccb4a10f3afad9590413d26ca9e2324c52d3b12ac0fa43f51b82edb8d"
+    },
+    {
+      "name": "index_updated.html",
+      "path": "artifacts/d7a2e9c4f1b84350a6d8c2e5f7b91346/index_updated.html",
+      "size": 17147,
+      "sha256": "e1f0e942f8ef776143b7a57861f0b1665f83afef48ee3f5afb76d991781ac78a"
+    },
+    {
+      "name": "index_verify.html",
+      "path": "artifacts/d7a2e9c4f1b84350a6d8c2e5f7b91346/index_verify.html",
+      "size": 17147,
+      "sha256": "e1f0e942f8ef776143b7a57861f0b1665f83afef48ee3f5afb76d991781ac78a"
+    },
+    {
+      "name": "logo_server_verify.png",
+      "path": "artifacts/d7a2e9c4f1b84350a6d8c2e5f7b91346/logo_server_verify.png",
+      "size": 1252936,
+      "sha256": "48c85489d559bb20985c051b378a26a208fdca546a2fb29d56e29d9f00409e99"
+    },
+    {
+      "name": "transparent_logo_deploy_report.json",
+      "path": "artifacts/d7a2e9c4f1b84350a6d8c2e5f7b91346/transparent_logo_deploy_report.json",
+      "size": 2429,
+      "sha256": "8bbf2c0f02264940b539f67b21033b4854c45f8880dd51beb2bbad468894eb36"
+    }
+  ],
+  "output_warnings": [],
+  "report": {
+    "status": "ok",
+    "exit_code": 0,
+    "stdout": "{\r\n  \"status\": \"completed\",\r\n  \"operation\": \"deploy transparent generated logo to header and footer\",\r\n  \"logo\": {\r\n    \"path\": \"servis-logo-6-transparent.png\",\r\n    \"width\": 1584,\r\n    \"height\": 601,\r\n    \"color_type\": \"RGBA\",\r\n    \"size\": 1252936,\r\n    \"sha256\": \"48c85489d559bb20985c051b378a26a208fdca546a2fb29d56e29d9f00409e99\",\r\n    \"write\": {\r\n      \"upload_id\": \"f875b6e9d81f8ca75ba00f1f6136f081\",\r\n      \"path\": \"servis-logo-6-transparent.png\",\r\n      \"bytes\": 1252936,\r\n      \"sha256\": \"48c85489d559bb20985c051b378a26a208fdca546a2fb29d56e29d9f00409e99\",\r\n      \"backup\": null,\r\n      \"committed\": true\r\n    },\r\n    \"readback_verified\": true\r\n  },\r\n  \"page\": {\r\n    \"path\": \"index.html\",\r\n    \"size\": 17147,\r\n    \"sha256\": \"e1f0e942f8ef776143b7a57861f0b1665f83afef48ee3f5afb76d991781ac78a\",\r\n    \"references_to_transparent_logo\": 2,\r\n    \"write\": {\r\n      \"upload_id\": \"43b2b1dd3e1c3f95dab370b2e5dcf6a4\",\r\n      \"path\": \"index.html\",\r\n      \"bytes\": 17147,\r\n      \"sha256\": \"e1f0e942f8ef776143b7a57861f0b1665f83afef48ee3f5afb76d991781ac78a\",\r\n      \"backup\": {\r\n        \"schema\": \"cloud-agent-site-file-backup/v1\",\r\n        \"remote_path\": \"index.html\",\r\n        \"backup_path\": \"C:\\\\Users\\\\dbnzd\\\\OneDrive\\\\Рабочий стол\\\\CloudAgent_4\\\\backups\\\\site_files\\\\20261130T150003444960Z-e7b53d\\\\index.html.bak\",\r\n        \"created_at\": \"2026-11-30T15:00:04.077333+00:00\",\r\n        \"size_bytes\": 17123,\r\n        \"sha256\": \"1782c87ccb4a10f3afad9590413d26ca9e2324c52d3b12ac0fa43f51b82edb8d\"\r\n      },\r\n      \"committed\": true\r\n    },\r\n    \"readback_verified\": true\r\n  },\r\n  \"index_backup\": {\r\n    \"schema\": \"cloud-agent-site-file-backup/v1\",\r\n    \"remote_path\": \"index.html\",\r\n    \"backup_path\": \"C:\\\\Users\\\\dbnzd\\\\OneDrive\\\\Рабочий стол\\\\CloudAgent_4\\\\backups\\\\site_files\\\\20261130T150003444960Z-e7b53d\\\\index.html.bak\",\r\n    \"created_at\": \"2026-11-30T15:00:04.077333+00:00\",\r\n    \"size_bytes\": 17123,\r\n    \"sha256\": \"1782c87ccb4a10f3afad9590413d26ca9e2324c52d3b12ac0fa43f51b82edb8d\"\r\n  },\r\n  \"old_logo_preserved\": {\r\n    \"path\": \"servis-logo-6.png\",\r\n    \"sha256\": \"9a92d8773681f3ba2a5a0d1524659e7e4f8bf3113294256848343d00e0a51d46\"\r\n  },\r\n  \"live_check\": {\r\n    \"page_status\": 200,\r\n    \"page_html_uses_new_logo\": true,\r\n    \"image_status\": 200,\r\n    \"image_content_type\": \"image/png\",\r\n    \"image_bytes\": 1252936,\r\n    \"image_sha256\": \"48c85489d559bb20985c051b378a26a208fdca546a2fb29d56e29d9f00409e99\"\r\n  }\r\n}\r\n",
+    "stderr": "",
+    "duration_sec": 8.764,
+    "files": [],
+    "files_skipped": [],
+    "job": "d8e33deeec9b47df96b34d825a3d8543"
+  }
+}

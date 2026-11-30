@@ -1,0 +1,59 @@
+{
+  "schema": "chat-cloud-result/v2",
+  "job_id": "e8f1b3c5d7a94026a1c6e8f2b4d73950",
+  "stream_id": "stream_22036b923f",
+  "stream_name": "ОТ ФУНДАМЕНТА ДА КРОВЛИ",
+  "repository": "dbnzzdbnz/servis-remstroi",
+  "branch": "main",
+  "status": "completed",
+  "local_sandbox_job_id": "4b3a1c7c7dfb40169bbde69be1338653",
+  "duration_seconds": 16.302,
+  "started_at": "2026-11-30T18:00:41Z",
+  "finished_at": "2026-11-30T18:00:41Z",
+  "source_sha": "c623caa3a8649b7ebf85c8f42eed06063e5f4a0e",
+  "input_files": [
+    {
+      "name": "photolist-renovation-terrace.png",
+      "size": 2343887,
+      "sha256": "6e3cdd3ef3469494a9045475635d1300f4b06c9c962c66a2c8de0363a50f7aa1",
+      "repository_path": "uploads/e8f1b3c5d7a94026a1c6e8f2b4d73950/photolist-renovation-terrace.png"
+    }
+  ],
+  "output_files": [
+    {
+      "name": "extraction-report.json",
+      "path": "artifacts/e8f1b3c5d7a94026a1c6e8f2b4d73950/extraction-report.json",
+      "size": 1005,
+      "sha256": "adb8370159307bdc1d5004c5f403e4745648ca222a73e22d476527a7e54b0d1f"
+    },
+    {
+      "name": "renovation-terrace-preview.png",
+      "path": "artifacts/e8f1b3c5d7a94026a1c6e8f2b4d73950/renovation-terrace-preview.png",
+      "size": 296058,
+      "sha256": "c70b51da4a32d9fbb5f755c835c57ad9b17b11d62c0a783c726f5c21f8d65917"
+    },
+    {
+      "name": "service-renovation.png",
+      "path": "artifacts/e8f1b3c5d7a94026a1c6e8f2b4d73950/service-renovation.png",
+      "size": 1429956,
+      "sha256": "eb7318228da89b4d0c3080501c08b1a3036120f9364e8d846e391163c56e0c2e"
+    },
+    {
+      "name": "service-terrace.png",
+      "path": "artifacts/e8f1b3c5d7a94026a1c6e8f2b4d73950/service-terrace.png",
+      "size": 1479760,
+      "sha256": "367733d9ce4a4d72bcf29228facbddc6d5ab9b264ecd9f004555bbc5fa36263d"
+    }
+  ],
+  "output_warnings": [],
+  "report": {
+    "status": "ok",
+    "exit_code": 0,
+    "stdout": "{\r\n  \"status\": \"ok\",\r\n  \"source\": {\r\n    \"name\": \"photolist-renovation-terrace.png\",\r\n    \"size\": 2343887,\r\n    \"sha256\": \"6e3cdd3ef3469494a9045475635d1300f4b06c9c962c66a2c8de0363a50f7aa1\",\r\n    \"dimensions\": [\r\n      1024,\r\n      1024\r\n    ]\r\n  },\r\n  \"outputs\": [\r\n    {\r\n      \"name\": \"service-renovation.png\",\r\n      \"size\": 1429956,\r\n      \"sha256\": \"eb7318228da89b4d0c3080501c08b1a3036120f9364e8d846e391163c56e0c2e\",\r\n      \"dimensions\": [\r\n        1024,\r\n        512\r\n      ],\r\n      \"source_y\": [\r\n        0,\r\n        512\r\n      ]\r\n    },\r\n    {\r\n      \"name\": \"service-terrace.png\",\r\n      \"size\": 1479760,\r\n      \"sha256\": \"367733d9ce4a4d72bcf29228facbddc6d5ab9b264ecd9f004555bbc5fa36263d\",\r\n      \"dimensions\": [\r\n        1024,\r\n        512\r\n      ],\r\n      \"source_y\": [\r\n        512,\r\n        1024\r\n      ]\r\n    }\r\n  ],\r\n  \"preview\": {\r\n    \"name\": \"renovation-terrace-preview.png\",\r\n    \"size\": 296058,\r\n    \"sha256\": \"c70b51da4a32d9fbb5f755c835c57ad9b17b11d62c0a783c726f5c21f8d65917\"\r\n  }\r\n}\r\n",
+    "stderr": "",
+    "duration_sec": 5.246,
+    "files": [],
+    "files_skipped": [],
+    "job": "4b3a1c7c7dfb40169bbde69be1338653"
+  }
+}

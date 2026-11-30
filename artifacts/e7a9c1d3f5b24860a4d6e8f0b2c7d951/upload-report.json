@@ -1,0 +1,60 @@
+{
+  "job_id": "e7a9c1d3f5b24860a4d6e8f0b2c7d951",
+  "status": "published",
+  "target": "service-renovation.png",
+  "capabilities": {
+    "handler_version": "2.4.1",
+    "api_version": 2,
+    "php_version": "8.5.13",
+    "sapi": "apache2handler",
+    "extensions": {
+      "pdo_drivers": [
+        "dblib",
+        "firebird",
+        "mysql",
+        "odbc",
+        "pgsql",
+        "sqlite"
+      ],
+      "zip": true,
+      "curl": true,
+      "mbstring": true,
+      "mysqli": true
+    },
+    "features": {
+      "pagination": true,
+      "recursive_inventory": true,
+      "inventory_snapshots": true,
+      "sha256": true,
+      "resumable_upload": true,
+      "backup_list_restore": true,
+      "zip_create": true,
+      "zip_list_test_extract": true,
+      "database": false,
+      "database_export": false,
+      "database_table_backups": false,
+      "database_write": false,
+      "database_group_restore": false,
+      "database_idempotency": false
+    },
+    "limits": {
+      "list_page_max": 1000,
+      "walk_page_max": 500,
+      "read_write_chunk_bytes": 1048576,
+      "upload_chunk_bytes": 1048576,
+      "walk_scan_max_entries": 500000,
+      "upload_session_max_age_seconds": 86400,
+      "inventory_snapshot_max_age_seconds": 3600
+    }
+  },
+  "target_exists": false,
+  "write_result": {
+    "upload_id": "51a997c146b2a00a43d62d94246a72d9",
+    "path": "service-renovation.png",
+    "bytes": 1429956,
+    "sha256": "eb7318228da89b4d0c3080501c08b1a3036120f9364e8d846e391163c56e0c2e",
+    "backup": null,
+    "committed": true
+  },
+  "remote_sha256": "eb7318228da89b4d0c3080501c08b1a3036120f9364e8d846e391163c56e0c2e"
+}

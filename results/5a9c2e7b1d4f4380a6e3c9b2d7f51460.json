@@ -1,0 +1,34 @@
+{
+  "schema": "chat-cloud-result/v2",
+  "job_id": "5a9c2e7b1d4f4380a6e3c9b2d7f51460",
+  "stream_id": "stream_22036b923f",
+  "stream_name": "ОТ ФУНДАМЕНТА ДА КРОВЛИ",
+  "repository": "dbnzzdbnz/servis-remstroi",
+  "branch": "main",
+  "status": "completed",
+  "local_sandbox_job_id": "5c9c4396c86c4b61ae04bf5d50261c16",
+  "duration_seconds": 6.173,
+  "started_at": "2026-11-30T17:43:39Z",
+  "finished_at": "2026-11-30T17:43:39Z",
+  "source_sha": "26207fb2df05c067bf12131966cebb14e96c31d4",
+  "input_files": [],
+  "output_files": [
+    {
+      "name": "local_sdk_capabilities.json",
+      "path": "artifacts/5a9c2e7b1d4f4380a6e3c9b2d7f51460/local_sdk_capabilities.json",
+      "size": 3890,
+      "sha256": "51cb39fc297c85f59c95548770b8ff87c4081910f76582abdd20690ac68f0e63"
+    }
+  ],
+  "output_warnings": [],
+  "report": {
+    "status": "ok",
+    "exit_code": 0,
+    "stdout": "{\r\n  \"job_id\": \"5a9c2e7b1d4f4380a6e3c9b2d7f51460\",\r\n  \"sbx_module_file\": \"C:\\\\Users\\\\dbnzd\\\\OneDrive\\\\Рабочий стол\\\\CloudAgent_4\\\\sandbox\\\\sbx.py\",\r\n  \"sbx_exports\": [\r\n    \"BASE\",\r\n    \"MAX_TEXT\",\r\n    \"SbxError\",\r\n    \"SbxFileNotFoundError\",\r\n    \"base64\",\r\n    \"files\",\r\n    \"files_v2\",\r\n    \"http\",\r\n    \"json\",\r\n    \"list_local_file_backups\",\r\n    \"os\",\r\n    \"pathlib\",\r\n    \"php\",\r\n    \"restore_local_file_backup\",\r\n    \"screenshot\",\r\n    \"site\",\r\n    \"time\",\r\n    \"urllib\",\r\n    \"write_local_file\"\r\n  ],\r\n  \"sdk_methods\": {\r\n    \"files_v2\": [\r\n      \"backup_list\",\r\n      \"backup_restore\",\r\n      \"capabilities\",\r\n      \"db_backup_delete\",\r\n      \"db_backup_list\",\r\n      \"db_backup_restore\",\r\n      \"db_backup_restore_group\",\r\n      \"db_execute\",\r\n      \"db_export_create\",\r\n      \"db_export_to_file\",\r\n      \"db_ping\",\r\n      \"db_query\",\r\n      \"db_schema\",\r\n      \"exists\",\r\n      \"hash\",\r\n      \"list_all\",\r\n      \"read_to_file\",\r\n      \"restore_site_file_backup\",\r\n      \"site_file_backups\",\r\n      \"stat\",\r\n      \"upload_abort\",\r\n      \"upload_status\",\r\n      \"walk_all\",\r\n      \"write_file\",\r\n      \"zip_create\",\r\n      \"zip_extract\",\r\n      \"zip_list\",\r\n      \"zip_test\"\r\n    ],\r\n    \"files\": [\r\n      \"copy\",\r\n      \"delete\",\r\n      \"list\",\r\n      \"mkdir\",\r\n      \"move\",\r\n      \"ping\",\r\n      \"read_bytes\",\r\n      \"read_text\",\r\n      \"rmdir\",\r\n      \"stat\",\r\n      \"write\"\r\n    ]\r\n  },\r\n  \"selected_signatures\": {\r\n    \"files_v2\": {\r\n      \"backup_list\": \"(limit=100, cursor=0)\",\r\n      \"backup_restore\": \"(backup_id, destination, expected_target_sha256=None)\",\r\n      \"capabilities\": \"()\",\r\n      \"db_backup_delete\": \"(backup_id)\",\r\n      \"db_backup_list\": \"(limit=50, cursor=0)\",\r\n      \"db_backup_restore\": \"(backup_id)\",\r\n      \"db_backup_restore_group\": \"(backup_ids)\",\r\n      \"db_export_to_file\": \"(destination, export_id=None)\",\r\n      \"read_to_file\": \"(path, destination, chunk_size=1048576)\",\r\n      \"restore_site_file_backup\": \"(backup_path, chunk_size=1048576)\",\r\n      \"site_file_backups\": \"(limit=100)\",\r\n      \"write_file\": \"(path, source, overwrite=False, upload_id=None, chunk_size=1048576)\"\r\n    },\r\n    \"files\": {}\r\n  },\r\n  \"capabilities\": {\r\n    \"handler_version\": \"2.4.1\",\r\n    \"api_version\": 2,\r\n    \"php_version\": \"8.5.13\",\r\n    \"sapi\": \"apache2handler\",\r\n    \"extensions\": {\r\n      \"pdo_drivers\": [\r\n        \"dblib\",\r\n        \"firebird\",\r\n        \"mysql\",\r\n        \"odbc\",\r\n        \"pgsql\",\r\n        \"sqlite\"\r\n      ],\r\n      \"zip\": true,\r\n      \"curl\": true,\r\n      \"mbstring\": true,\r\n      \"mysqli\": true\r\n    },\r\n    \"features\": {\r\n      \"pagination\": true,\r\n      \"recursive_inventory\": true,\r\n      \"inventory_snapshots\": true,\r\n      \"sha256\": true,\r\n      \"resumable_upload\": true,\r\n      \"backup_list_restore\": true,\r\n      \"zip_create\": true,\r\n      \"zip_list_test_extract\": true,\r\n      \"database\": false,\r\n      \"database_export\": false,\r\n      \"database_table_backups\": false,\r\n      \"database_write\": false,\r\n      \"database_group_restore\": false,\r\n      \"database_idempotency\": false\r\n    },\r\n    \"limits\": {\r\n      \"list_page_max\": 1000,\r\n      \"walk_page_max\": 500,\r\n      \"read_write_chunk_bytes\": 1048576,\r\n      \"upload_chunk_bytes\": 1048576,\r\n      \"walk_scan_max_entries\": 500000,\r\n      \"upload_session_max_age_seconds\": 86400,\r\n      \"inventory_snapshot_max_age_seconds\": 3600\r\n    }\r\n  },\r\n  \"environment_names\": [\r\n    \"APPDATA\",\r\n    \"LOCALAPPDATA\",\r\n    \"TEMP\",\r\n    \"CLOUD_AGENT_JOB_ID\",\r\n    \"CLOUD_AGENT_INPUT_DIR\",\r\n    \"CLOUD_AGENT_OUTPUT_DIR\",\r\n    \"CLOUD_AGENT_STREAM_ID\",\r\n    \"CLOUD_AGENT_STREAM_NAME\",\r\n    \"CLOUD_AGENT_AGENT_ID\",\r\n    \"CLOUD_AGENT_AGENT_NAME\",\r\n    \"CLOUD_AGENT_AGENT_ROLE\",\r\n    \"CLOUD_AGENT_REPOSITORY\",\r\n    \"CLOUD_AGENT_BRANCH\",\r\n    \"CLOUD_AGENT_BROWSER_PROFILE_DIR\",\r\n    \"CLOUD_AGENT_SITE_URL\",\r\n    \"CLOUD_AGENT_PROJECT_DOMAIN\",\r\n    \"CLOUD_AGENT_BROWSER_DOWNLOAD_DIR\"\r\n  ]\r\n}\r\n",
+    "stderr": "",
+    "duration_sec": 0.779,
+    "files": [],
+    "files_skipped": [],
+    "job": "5c9c4396c86c4b61ae04bf5d50261c16"
+  }
+}

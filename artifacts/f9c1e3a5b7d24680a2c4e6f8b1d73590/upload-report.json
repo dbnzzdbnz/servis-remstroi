@@ -1,0 +1,60 @@
+{
+  "job_id": "f9c1e3a5b7d24680a2c4e6f8b1d73590",
+  "status": "published",
+  "target": "service-terrace.png",
+  "capabilities": {
+    "handler_version": "2.4.1",
+    "api_version": 2,
+    "php_version": "8.5.13",
+    "sapi": "apache2handler",
+    "extensions": {
+      "pdo_drivers": [
+        "dblib",
+        "firebird",
+        "mysql",
+        "odbc",
+        "pgsql",
+        "sqlite"
+      ],
+      "zip": true,
+      "curl": true,
+      "mbstring": true,
+      "mysqli": true
+    },
+    "features": {
+      "pagination": true,
+      "recursive_inventory": true,
+      "inventory_snapshots": true,
+      "sha256": true,
+      "resumable_upload": true,
+      "backup_list_restore": true,
+      "zip_create": true,
+      "zip_list_test_extract": true,
+      "database": false,
+      "database_export": false,
+      "database_table_backups": false,
+      "database_write": false,
+      "database_group_restore": false,
+      "database_idempotency": false
+    },
+    "limits": {
+      "list_page_max": 1000,
+      "walk_page_max": 500,
+      "read_write_chunk_bytes": 1048576,
+      "upload_chunk_bytes": 1048576,
+      "walk_scan_max_entries": 500000,
+      "upload_session_max_age_seconds": 86400,
+      "inventory_snapshot_max_age_seconds": 3600
+    }
+  },
+  "target_exists": false,
+  "write_result": {
+    "upload_id": "1ce5337cd13ff156b6b584aff48a4eed",
+    "path": "service-terrace.png",
+    "bytes": 1479760,
+    "sha256": "367733d9ce4a4d72bcf29228facbddc6d5ab9b264ecd9f004555bbc5fa36263d",
+    "backup": null,
+    "committed": true
+  },
+  "remote_sha256": "367733d9ce4a4d72bcf29228facbddc6d5ab9b264ecd9f004555bbc5fa36263d"
+}

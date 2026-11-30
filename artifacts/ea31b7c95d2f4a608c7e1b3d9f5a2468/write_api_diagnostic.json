@@ -1,0 +1,109 @@
+{
+  "status": "completed",
+  "capabilities": {
+    "ok": true,
+    "value": {
+      "handler_version": "2.4.1",
+      "api_version": 2,
+      "php_version": "8.5.13",
+      "sapi": "apache2handler",
+      "extensions": {
+        "pdo_drivers": [
+          "dblib",
+          "firebird",
+          "mysql",
+          "odbc",
+          "pgsql",
+          "sqlite"
+        ],
+        "zip": true,
+        "curl": true,
+        "mbstring": true,
+        "mysqli": true
+      },
+      "features": {
+        "pagination": true,
+        "recursive_inventory": true,
+        "inventory_snapshots": true,
+        "sha256": true,
+        "resumable_upload": true,
+        "backup_list_restore": true,
+        "zip_create": true,
+        "zip_list_test_extract": true,
+        "database": false,
+        "database_export": false,
+        "database_table_backups": false,
+        "database_write": false,
+        "database_group_restore": false,
+        "database_idempotency": false
+      },
+      "limits": {
+        "list_page_max": 1000,
+        "walk_page_max": 500,
+        "read_write_chunk_bytes": 1048576,
+        "upload_chunk_bytes": 1048576,
+        "walk_scan_max_entries": 500000,
+        "upload_session_max_age_seconds": 86400,
+        "inventory_snapshot_max_age_seconds": 3600
+      }
+    }
+  },
+  "index_exists": {
+    "ok": true,
+    "value": false
+  },
+  "assets_keep_exists": {
+    "ok": false,
+    "error_type": "SbxError",
+    "error": "Файловая операция отклонена. Проверьте путь, права доступа и защиту секретных файлов."
+  },
+  "assets_list": {
+    "ok": false,
+    "error_type": "SbxError",
+    "error": "Файловая операция отклонена. Проверьте путь, права доступа и защиту секретных файлов."
+  },
+  "root_list": {
+    "ok": true,
+    "value": [
+      {
+        "name": "cloud-agent",
+        "path": "cloud-agent",
+        "type": "directory",
+        "size": null,
+        "modified": 1796038640
+      },
+      {
+        "name": "config",
+        "path": "config",
+        "type": "directory",
+        "size": null,
+        "modified": 1796039480
+      },
+      {
+        "name": "Варианты логотипов Servis-Remstroi.png",
+        "path": "Варианты логотипов Servis-Remstroi.png",
+        "type": "file",
+        "size": 1422100,
+        "modified": 1796038711
+      },
+      {
+        "name": "ДревДом_ уют и надежность деревянного дома.png",
+        "path": "ДревДом_ уют и надежность деревянного дома.png",
+        "type": "file",
+        "size": 2647621,
+        "modified": 1796038715
+      }
+    ]
+  },
+  "index_stat": {
+    "ok": false,
+    "error_type": "SbxFileNotFoundError",
+    "error": "Запрошенный файл или путь не найден."
+  },
+  "signatures": {
+    "write_file": "(path, source, overwrite=False, upload_id=None, chunk_size=1048576)",
+    "exists": "(path)",
+    "list_all": "(path='', limit=1000)",
+    "stat": "(path)"
+  }
+}

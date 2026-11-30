@@ -1,0 +1,60 @@
+{
+  "job_id": "f3a5c7e9b1d24680a4c6e8f2b1d73594",
+  "status": "published",
+  "target": "service-exterior.png",
+  "capabilities": {
+    "handler_version": "2.4.1",
+    "api_version": 2,
+    "php_version": "8.5.13",
+    "sapi": "apache2handler",
+    "extensions": {
+      "pdo_drivers": [
+        "dblib",
+        "firebird",
+        "mysql",
+        "odbc",
+        "pgsql",
+        "sqlite"
+      ],
+      "zip": true,
+      "curl": true,
+      "mbstring": true,
+      "mysqli": true
+    },
+    "features": {
+      "pagination": true,
+      "recursive_inventory": true,
+      "inventory_snapshots": true,
+      "sha256": true,
+      "resumable_upload": true,
+      "backup_list_restore": true,
+      "zip_create": true,
+      "zip_list_test_extract": true,
+      "database": false,
+      "database_export": false,
+      "database_table_backups": false,
+      "database_write": false,
+      "database_group_restore": false,
+      "database_idempotency": false
+    },
+    "limits": {
+      "list_page_max": 1000,
+      "walk_page_max": 500,
+      "read_write_chunk_bytes": 1048576,
+      "upload_chunk_bytes": 1048576,
+      "walk_scan_max_entries": 500000,
+      "upload_session_max_age_seconds": 86400,
+      "inventory_snapshot_max_age_seconds": 3600
+    }
+  },
+  "target_exists": false,
+  "write_result": {
+    "upload_id": "72310e6f503676495f830f8d30cacd81",
+    "path": "service-exterior.png",
+    "bytes": 1433082,
+    "sha256": "7d6e0cc4ce0dcd569fc7cf20aaac0b3221ffa7ed2be39a263254484f394bb86e",
+    "backup": null,
+    "committed": true
+  },
+  "remote_sha256": "7d6e0cc4ce0dcd569fc7cf20aaac0b3221ffa7ed2be39a263254484f394bb86e"
+}

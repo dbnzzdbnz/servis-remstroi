@@ -1,0 +1,34 @@
+{
+  "schema": "chat-cloud-result/v2",
+  "job_id": "f1a8c3d5e7b94a20b6c2d9e4f3a58710",
+  "stream_id": "stream_22036b923f",
+  "stream_name": "ОТ ФУНДАМЕНТА ДА КРОВЛИ",
+  "repository": "dbnzzdbnz/servis-remstroi",
+  "branch": "main",
+  "status": "completed",
+  "local_sandbox_job_id": "f5a2744b15d9407a9328b42b212815a2",
+  "duration_seconds": 8.759,
+  "started_at": "2026-11-30T14:52:52Z",
+  "finished_at": "2026-11-30T14:52:52Z",
+  "source_sha": "2d1de69cc39a9243a42b8984605c2065503efc5f",
+  "input_files": [],
+  "output_files": [
+    {
+      "name": "homepage_live_final_check.json",
+      "path": "artifacts/f1a8c3d5e7b94a20b6c2d9e4f3a58710/homepage_live_final_check.json",
+      "size": 860,
+      "sha256": "952e00ff2107285368b946def396e582bfe5c871ee298ca3eaa6184477969003"
+    }
+  ],
+  "output_warnings": [],
+  "report": {
+    "status": "ok",
+    "exit_code": 0,
+    "stdout": "{\r\n  \"status\": \"completed\",\r\n  \"page\": {\r\n    \"status_code\": 200,\r\n    \"content_type\": \"text/html; charset=utf-8\",\r\n    \"bytes\": 17123,\r\n    \"has_glass_header\": true,\r\n    \"has_hero_glow\": true,\r\n    \"has_new_hero_reference\": true,\r\n    \"has_free_visit_and_measure\": true,\r\n    \"has_consultation\": true,\r\n    \"has_five_service_images\": true,\r\n    \"expected_http_success\": true\r\n  },\r\n  \"images\": [\r\n    {\r\n      \"path\": \"servis-hero-house-hq.png\",\r\n      \"status_code\": 200,\r\n      \"content_type\": \"image/png\",\r\n      \"bytes\": 3415998,\r\n      \"sha256\": \"ab528dbe74e4f62357affb476d755fde8654d46fe40305af15c497a0f0864c7b\"\r\n    },\r\n    {\r\n      \"path\": \"servis-hero-house.png\",\r\n      \"status_code\": 200,\r\n      \"content_type\": \"image/png\",\r\n      \"bytes\": 889508,\r\n      \"sha256\": \"7112f72ae4765981ae62567d6d67186c0f5a672b62c37e6de7be2048351ef8a1\"\r\n    }\r\n  ]\r\n}\r\n",
+    "stderr": "",
+    "duration_sec": 2.544,
+    "files": [],
+    "files_skipped": [],
+    "job": "f5a2744b15d9407a9328b42b212815a2"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "status": "completed",
+  "images": [
+    {
+      "name": "current-site-logo.png",
+      "size": 206570,
+      "sha256": "9a92d8773681f3ba2a5a0d1524659e7e4f8bf3113294256848343d00e0a51d46",
+      "width": 725,
+      "height": 240,
+      "channels": 3
+    },
+    {
+      "name": "crazyrouter-logo.png",
+      "size": 1053059,
+      "sha256": "0e9aa2346dfb30ac49d81af79a2cb03a265a1191b722964b920a8e821bd65a47",
+      "width": 1584,
+      "height": 672,
+      "channels": 3
+    }
+  ],
+  "preview": {
+    "name": "logo_comparison.png",
+    "width": 1312,
+    "height": 260,
+    "size": 336025,
+    "sha256": "92f40f521ab92b1f9e930c6a37a1c40a605b2026f7da9858efcd01d8030a0f9a"
+  }
+}

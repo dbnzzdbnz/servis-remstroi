@@ -1,0 +1,52 @@
+{
+  "schema": "chat-cloud-result/v2",
+  "job_id": "6e2a9b4c1d7f4380a5e3c9b2d6f17485",
+  "stream_id": "stream_22036b923f",
+  "stream_name": "ОТ ФУНДАМЕНТА ДА КРОВЛИ",
+  "repository": "dbnzzdbnz/servis-remstroi",
+  "branch": "main",
+  "status": "completed",
+  "local_sandbox_job_id": "cf14f75cec89400a86e1d23db6ca6d2e",
+  "duration_seconds": 16.298,
+  "started_at": "2026-11-30T14:23:01Z",
+  "finished_at": "2026-11-30T14:23:01Z",
+  "source_sha": "e1410a093313c307e86a1fc958d29816c65b6070",
+  "input_files": [],
+  "output_files": [
+    {
+      "name": "homepage_css_update_report.json",
+      "path": "artifacts/6e2a9b4c1d7f4380a5e3c9b2d6f17485/homepage_css_update_report.json",
+      "size": 1223,
+      "sha256": "b9c00a2e03e54af1cbdb24b05944cbb6334db5220ebc6e9e65acf94892554f12"
+    },
+    {
+      "name": "index_before.html",
+      "path": "artifacts/6e2a9b4c1d7f4380a5e3c9b2d6f17485/index_before.html",
+      "size": 15807,
+      "sha256": "228a87deaadb697320c022af2ce8d15596f3a5bf7bd878832d08b89bf2ec1cea"
+    },
+    {
+      "name": "index_updated.html",
+      "path": "artifacts/6e2a9b4c1d7f4380a5e3c9b2d6f17485/index_updated.html",
+      "size": 17117,
+      "sha256": "c2703bfc3ade83ff1ab8e1b0de057175b0c749f3e044f0e1ebad206034222f65"
+    },
+    {
+      "name": "index_verify.html",
+      "path": "artifacts/6e2a9b4c1d7f4380a5e3c9b2d6f17485/index_verify.html",
+      "size": 17117,
+      "sha256": "c2703bfc3ade83ff1ab8e1b0de057175b0c749f3e044f0e1ebad206034222f65"
+    }
+  ],
+  "output_warnings": [],
+  "report": {
+    "status": "ok",
+    "exit_code": 0,
+    "stdout": "{\r\n  \"status\": \"completed\",\r\n  \"target\": \"index.html\",\r\n  \"planned_changes\": [\r\n    \"translucent blurred glass header\",\r\n    \"strong white glow around hero text without solid backdrop\",\r\n    \"paint-brush yellow quality callout\",\r\n    \"mobile glass/badge tuning\",\r\n    \"free visit label: замер\"\r\n  ],\r\n  \"source_sha256\": \"228a87deaadb697320c022af2ce8d15596f3a5bf7bd878832d08b89bf2ec1cea\",\r\n  \"write_result\": {\r\n    \"upload_id\": \"b349ec88eef564ef83cee3d17be63f27\",\r\n    \"path\": \"index.html\",\r\n    \"bytes\": 17117,\r\n    \"sha256\": \"c2703bfc3ade83ff1ab8e1b0de057175b0c749f3e044f0e1ebad206034222f65\",\r\n    \"backup\": {\r\n      \"schema\": \"cloud-agent-site-file-backup/v1\",\r\n      \"remote_path\": \"index.html\",\r\n      \"backup_path\": \"C:\\\\Users\\\\dbnzd\\\\OneDrive\\\\Рабочий стол\\\\CloudAgent_4\\\\backups\\\\site_files\\\\20261130T142252146917Z-874280\\\\index.html.bak\",\r\n      \"created_at\": \"2026-11-30T14:22:53.099968+00:00\",\r\n      \"size_bytes\": 15807,\r\n      \"sha256\": \"228a87deaadb697320c022af2ce8d15596f3a5bf7bd878832d08b89bf2ec1cea\"\r\n    },\r\n    \"committed\": true\r\n  },\r\n  \"after\": {\r\n    \"size\": 17117,\r\n    \"sha256\": \"c2703bfc3ade83ff1ab8e1b0de057175b0c749f3e044f0e1ebad206034222f65\",\r\n    \"readback_matches\": true\r\n  }\r\n}\r\n",
+    "stderr": "",
+    "duration_sec": 10.079,
+    "files": [],
+    "files_skipped": [],
+    "job": "cf14f75cec89400a86e1d23db6ca6d2e"
+  }
+}

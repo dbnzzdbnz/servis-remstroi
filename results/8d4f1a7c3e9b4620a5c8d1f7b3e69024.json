@@ -1,0 +1,47 @@
+{
+  "schema": "chat-cloud-result/v2",
+  "job_id": "8d4f1a7c3e9b4620a5c8d1f7b3e69024",
+  "stream_id": "stream_22036b923f",
+  "stream_name": "ОТ ФУНДАМЕНТА ДА КРОВЛИ",
+  "repository": "dbnzzdbnz/servis-remstroi",
+  "branch": "main",
+  "status": "completed",
+  "local_sandbox_job_id": "3c3848b7932d410e9513c1058598c8ab",
+  "duration_seconds": 20.424,
+  "started_at": "2026-11-30T15:12:39Z",
+  "finished_at": "2026-11-30T15:12:39Z",
+  "source_sha": "3f9ae455eb6866ab9c4cf5cd1a6eb11119147e7e",
+  "input_files": [
+    {
+      "name": "servis-hero-house.png",
+      "size": 3415998,
+      "sha256": "ab528dbe74e4f62357affb476d755fde8654d46fe40305af15c497a0f0864c7b",
+      "repository_path": "uploads/8d4f1a7c3e9b4620a5c8d1f7b3e69024/servis-hero-house.png"
+    },
+    {
+      "name": "servis-logo-6.png",
+      "size": 1053059,
+      "sha256": "0e9aa2346dfb30ac49d81af79a2cb03a265a1191b722964b920a8e821bd65a47",
+      "repository_path": "uploads/8d4f1a7c3e9b4620a5c8d1f7b3e69024/servis-logo-6.png"
+    }
+  ],
+  "output_files": [
+    {
+      "name": "deployment_report.json",
+      "path": "artifacts/8d4f1a7c3e9b4620a5c8d1f7b3e69024/deployment_report.json",
+      "size": 1461,
+      "sha256": "9783977b5331f78e8a371a97f3c6203b0ce67ca312d53db806480c1c752e6e75"
+    }
+  ],
+  "output_warnings": [],
+  "report": {
+    "status": "ok",
+    "exit_code": 0,
+    "stdout": "{\r\n  \"job_id\": \"8d4f1a7c3e9b4620a5c8d1f7b3e69024\",\r\n  \"status\": \"blocked_or_partial\",\r\n  \"writes\": [],\r\n  \"warnings\": [],\r\n  \"input_files\": {\r\n    \"servis-hero-house.png\": {\r\n      \"size\": 3415998,\r\n      \"sha256\": \"ab528dbe74e4f62357affb476d755fde8654d46fe40305af15c497a0f0864c7b\"\r\n    },\r\n    \"servis-logo-6.png\": {\r\n      \"size\": 1053059,\r\n      \"sha256\": \"0e9aa2346dfb30ac49d81af79a2cb03a265a1191b722964b920a8e821bd65a47\"\r\n    }\r\n  },\r\n  \"hero_image\": {\r\n    \"dimensions\": [\r\n      1536,\r\n      1024\r\n    ],\r\n    \"png\": {\r\n      \"bit_depth\": 8,\r\n      \"color_type\": 2,\r\n      \"interlace\": 0\r\n    }\r\n  },\r\n  \"error\": \"У логотипа нет прозрачного фона и углы не похожи на однородный белый фон; безопасное удаление фона не подтверждено.\",\r\n  \"traceback\": \"Traceback (most recent call last):\\n  File \\\"C:\\\\Users\\\\dbnzd\\\\AppData\\\\Local\\\\Temp\\\\sandbox_7n3u812g\\\\task.py\\\", line 229, in <module>\\n    raise RuntimeError(\\\"У логотипа нет прозрачного фона и углы не похожи на однородный белый фон; безопасное удаление фона не подтверждено.\\\")\\nRuntimeError: У логотипа нет прозрачного фона и углы не похожи на однородный белый фон; безопасное удаление фона не подтверждено.\\n\"\r\n}\r\n",
+    "stderr": "",
+    "duration_sec": 11.473,
+    "files": [],
+    "files_skipped": [],
+    "job": "3c3848b7932d410e9513c1058598c8ab"
+  }
+}

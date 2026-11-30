@@ -1,0 +1,34 @@
+{
+  "schema": "chat-cloud-result/v2",
+  "job_id": "f4c2a8d7e1b34f609c5a2d8e7b1f4360",
+  "stream_id": "stream_22036b923f",
+  "stream_name": "ОТ ФУНДАМЕНТА ДА КРОВЛИ",
+  "repository": "dbnzzdbnz/servis-remstroi",
+  "branch": "main",
+  "status": "completed",
+  "local_sandbox_job_id": "b3abc0abcb3b41cf93de021ce9d68096",
+  "duration_seconds": 16.399,
+  "started_at": "2026-11-30T16:49:19Z",
+  "finished_at": "2026-11-30T16:49:19Z",
+  "source_sha": "37755eb6cb16b37e32efc9978392fba09f6a3142",
+  "input_files": [],
+  "output_files": [
+    {
+      "name": "mobile_viewport_test.json",
+      "path": "artifacts/f4c2a8d7e1b34f609c5a2d8e7b1f4360/mobile_viewport_test.json",
+      "size": 759,
+      "sha256": "f5d71a655e8fdb1ea25df4f10fe846a84d6ab7685d26e2de49db4c53be7ec1c6"
+    }
+  ],
+  "output_warnings": [],
+  "report": {
+    "status": "ok",
+    "exit_code": 0,
+    "stdout": "{\r\n  \"job_id\": \"f4c2a8d7e1b34f609c5a2d8e7b1f4360\",\r\n  \"site\": \"https://servis-remstroi.ru/\",\r\n  \"http\": {\r\n    \"status\": 200,\r\n    \"content_type\": \"text/html; charset=utf-8\",\r\n    \"menu_present\": true\r\n  },\r\n  \"desktop\": {\r\n    \"groups\": 6,\r\n    \"items\": 47,\r\n    \"megaOpen\": true,\r\n    \"nav\": \"flex\",\r\n    \"viewport\": 1418\r\n  },\r\n  \"mobile_before\": {\r\n    \"clientWidth\": 390,\r\n    \"nav\": \"none\",\r\n    \"scrollWidth\": 390,\r\n    \"toggle\": \"flex\",\r\n    \"viewport\": 390\r\n  },\r\n  \"mobile_open\": {\r\n    \"clientWidth\": 390,\r\n    \"expandedCards\": 1,\r\n    \"headerWidth\": 390,\r\n    \"mega\": true,\r\n    \"nav\": \"flex\",\r\n    \"scrollWidth\": 390,\r\n    \"viewport\": 390,\r\n    \"visibleServiceLinks\": 47,\r\n    \"no_horizontal_overflow\": true\r\n  },\r\n  \"browser_status\": \"passed\"\r\n}\r\n",
+    "stderr": "",
+    "duration_sec": 10.274,
+    "files": [],
+    "files_skipped": [],
+    "job": "b3abc0abcb3b41cf93de021ce9d68096"
+  }
+}

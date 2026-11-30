@@ -1,0 +1,43 @@
+{
+  "job_id": "4f8a2c6e1d9b43a7b5c0e8d2f6a19430",
+  "status": "searching",
+  "matches": [],
+  "roots": [
+    "C:\\Users\\dbnzd\\OneDrive\\Рабочий стол\\CloudAgent_4\\jobs\\streams\\stream_22036b923f\\4f8a2c6e1d9b43a7b5c0e8d2f6a19430\\input",
+    "C:\\Users\\dbnzd\\OneDrive\\Рабочий стол\\CloudAgent_4\\jobs\\streams\\stream_22036b923f\\4f8a2c6e1d9b43a7b5c0e8d2f6a19430\\output",
+    "C:\\Users\\dbnzd\\AppData\\Local\\Temp",
+    "C:\\Users\\dbnzd\\AppData\\Local",
+    "C:\\Users\\dbnzd\\AppData\\Roaming",
+    "C:\\Users\\dbnzd",
+    "C:\\Users\\dbnzd\\Downloads",
+    "C:\\Users\\dbnzd\\OneDrive\\Рабочий стол\\CloudAgent_4\\jobs\\streams\\stream_22036b923f\\4f8a2c6e1d9b43a7b5c0e8d2f6a19430",
+    "C:\\Users\\dbnzd\\OneDrive\\Рабочий стол\\CloudAgent_4\\jobs\\streams\\stream_22036b923f",
+    "C:\\Users\\dbnzd\\OneDrive\\Рабочий стол\\CloudAgent_4\\jobs\\streams",
+    "C:\\Users\\dbnzd\\OneDrive\\Рабочий стол\\CloudAgent_4\\jobs",
+    "C:\\Users\\dbnzd\\OneDrive\\Рабочий стол\\CloudAgent_4",
+    "C:\\Users\\dbnzd\\OneDrive\\Рабочий стол"
+  ],
+  "environment_names": [
+    "APPDATA",
+    "LOCALAPPDATA",
+    "TEMP",
+    "CLOUD_AGENT_JOB_ID",
+    "CLOUD_AGENT_INPUT_DIR",
+    "CLOUD_AGENT_OUTPUT_DIR",
+    "CLOUD_AGENT_STREAM_ID",
+    "CLOUD_AGENT_STREAM_NAME",
+    "CLOUD_AGENT_AGENT_ID",
+    "CLOUD_AGENT_AGENT_NAME",
+    "CLOUD_AGENT_AGENT_ROLE",
+    "CLOUD_AGENT_REPOSITORY",
+    "CLOUD_AGENT_BRANCH",
+    "CLOUD_AGENT_BROWSER_PROFILE_DIR",
+    "CLOUD_AGENT_SITE_URL",
+    "CLOUD_AGENT_PROJECT_DOMAIN",
+    "CLOUD_AGENT_BROWSER_DOWNLOAD_DIR"
+  ],
+  "scan_stats": {
+    "directories": 97281,
+    "files": 355693
+  }
+}

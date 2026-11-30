@@ -1,0 +1,24 @@
+{
+  "viewport": {
+    "clientWidth": 497,
+    "dpr": 1,
+    "innerHeight": 690,
+    "innerWidth": 512,
+    "scrollWidth": 497
+  },
+  "benefits": {
+    "cardCount": 4,
+    "clientWidth": 497,
+    "gridColumns": "461px",
+    "height": 911.71875,
+    "marginTop": "24px",
+    "scrollWidth": 497,
+    "top": 0.28125
+  },
+  "mobile_photo": {
+    "loaded": true,
+    "naturalWidth": 1536,
+    "src": "servis-hero-house-hq.png"
+  },
+  "status": "completed"
+}

@@ -1,0 +1,34 @@
+{
+  "schema": "chat-cloud-result/v2",
+  "job_id": "d3b7c9e1f5a24b608a2d4c6e9f1b7350",
+  "stream_id": "stream_22036b923f",
+  "stream_name": "ОТ ФУНДАМЕНТА ДА КРОВЛИ",
+  "repository": "dbnzzdbnz/servis-remstroi",
+  "branch": "main",
+  "status": "completed",
+  "local_sandbox_job_id": "a22886152bfb48f982101ec7d27789fc",
+  "duration_seconds": 6.679,
+  "started_at": "2026-11-30T14:29:16Z",
+  "finished_at": "2026-11-30T14:29:16Z",
+  "source_sha": "60e4ea2020309d0ce3d976f7caa3e0a0f8547025",
+  "input_files": [],
+  "output_files": [
+    {
+      "name": "homepage_live_check.json",
+      "path": "artifacts/d3b7c9e1f5a24b608a2d4c6e9f1b7350/homepage_live_check.json",
+      "size": 1194,
+      "sha256": "503b6329eb6825e7f9dd3671ca39c19c75db45a41c5cba62ade40097e001c4ff"
+    }
+  ],
+  "output_warnings": [],
+  "report": {
+    "status": "ok",
+    "exit_code": 0,
+    "stdout": "{\r\n  \"status\": \"completed\",\r\n  \"server_files\": [\r\n    {\r\n      \"path\": \"index.html\",\r\n      \"size\": 17117,\r\n      \"sha256\": \"c2703bfc3ade83ff1ab8e1b0de057175b0c749f3e044f0e1ebad206034222f65\",\r\n      \"expected_sha256\": \"c2703bfc3ade83ff1ab8e1b0de057175b0c749f3e044f0e1ebad206034222f65\",\r\n      \"matches_expected\": true\r\n    },\r\n    {\r\n      \"path\": \"servis-logo-6.png\",\r\n      \"size\": 206570,\r\n      \"sha256\": \"9a92d8773681f3ba2a5a0d1524659e7e4f8bf3113294256848343d00e0a51d46\",\r\n      \"expected_sha256\": \"9a92d8773681f3ba2a5a0d1524659e7e4f8bf3113294256848343d00e0a51d46\",\r\n      \"matches_expected\": true\r\n    },\r\n    {\r\n      \"path\": \"servis-hero-house.png\",\r\n      \"size\": 889508,\r\n      \"sha256\": \"7112f72ae4765981ae62567d6d67186c0f5a672b62c37e6de7be2048351ef8a1\",\r\n      \"expected_sha256\": \"7112f72ae4765981ae62567d6d67186c0f5a672b62c37e6de7be2048351ef8a1\",\r\n      \"matches_expected\": true\r\n    }\r\n  ],\r\n  \"http_check\": {\r\n    \"url_configured\": true,\r\n    \"status_code\": 200,\r\n    \"content_type\": \"text/html; charset=utf-8\",\r\n    \"url_host\": \"servis-remstroi.ru\",\r\n    \"has_glass_header\": true,\r\n    \"has_hero_glow\": true,\r\n    \"has_consultation\": true,\r\n    \"has_five_services\": true\r\n  }\r\n}\r\n",
+    "stderr": "",
+    "duration_sec": 2.765,
+    "files": [],
+    "files_skipped": [],
+    "job": "a22886152bfb48f982101ec7d27789fc"
+  }
+}

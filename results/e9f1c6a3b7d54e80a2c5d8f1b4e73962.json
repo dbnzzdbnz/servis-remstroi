@@ -1,0 +1,34 @@
+{
+  "schema": "chat-cloud-result/v2",
+  "job_id": "e9f1c6a3b7d54e80a2c5d8f1b4e73962",
+  "stream_id": "stream_22036b923f",
+  "stream_name": "ОТ ФУНДАМЕНТА ДА КРОВЛИ",
+  "repository": "dbnzzdbnz/servis-remstroi",
+  "branch": "main",
+  "status": "completed",
+  "local_sandbox_job_id": "2318460edecc436caa8fada20edcb958",
+  "duration_seconds": 15.209,
+  "started_at": "2026-11-30T14:30:57Z",
+  "finished_at": "2026-11-30T14:30:57Z",
+  "source_sha": "8039c4537d1d49aa8f75790c2ab466c8e615f69f",
+  "input_files": [],
+  "output_files": [
+    {
+      "name": "logo_transparency_report.json",
+      "path": "artifacts/e9f1c6a3b7d54e80a2c5d8f1b4e73962/logo_transparency_report.json",
+      "size": 418,
+      "sha256": "105ee392802d592136e74d3f5e5fc53607d59ecf26f7bf8f29453cf952f98916"
+    }
+  ],
+  "output_warnings": [],
+  "report": {
+    "status": "ok",
+    "exit_code": 0,
+    "stdout": "{\r\n  \"status\": \"failed\",\r\n  \"target\": \"generated logo deployment\",\r\n  \"root_search\": {\r\n    \"root_name\": \"CloudAgent_4\",\r\n    \"temp_root\": \"Temp\"\r\n  },\r\n  \"search\": {\r\n    \"directories_checked\": 3,\r\n    \"folders_walked\": 913,\r\n    \"verified_matches\": 0\r\n  },\r\n  \"error_type\": \"RuntimeError\",\r\n  \"error\": \"Generated image is no longer present in local Cloud Agent output/temp folders; nothing was changed on website\"\r\n}\r\n",
+    "stderr": "",
+    "duration_sec": 8.481,
+    "files": [],
+    "files_skipped": [],
+    "job": "2318460edecc436caa8fada20edcb958"
+  }
+}

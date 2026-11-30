@@ -1,0 +1,53 @@
+{
+  "schema": "chat-cloud-result/v2",
+  "job_id": "87c2e1a4f6d94b0c8a5e2f7d1b3c6490",
+  "stream_id": "stream_22036b923f",
+  "stream_name": "ОТ ФУНДАМЕНТА ДА КРОВЛИ",
+  "repository": "dbnzzdbnz/servis-remstroi",
+  "branch": "main",
+  "status": "completed",
+  "local_sandbox_job_id": "c80e87a98c3142b6972e2e7146e94afe",
+  "duration_seconds": 15.061,
+  "started_at": "2026-11-30T14:48:31Z",
+  "finished_at": "2026-11-30T14:48:31Z",
+  "source_sha": "a770fcbae1e08d94253f9a22291522d45897e49c",
+  "input_files": [
+    {
+      "name": "original-hero.png",
+      "size": 889508,
+      "sha256": "7112f72ae4765981ae62567d6d67186c0f5a672b62c37e6de7be2048351ef8a1",
+      "repository_path": "uploads/87c2e1a4f6d94b0c8a5e2f7d1b3c6490/original-hero.png"
+    },
+    {
+      "name": "generated-hero.png",
+      "size": 3415998,
+      "sha256": "ab528dbe74e4f62357affb476d755fde8654d46fe40305af15c497a0f0864c7b",
+      "repository_path": "uploads/87c2e1a4f6d94b0c8a5e2f7d1b3c6490/generated-hero.png"
+    }
+  ],
+  "output_files": [
+    {
+      "name": "hero_comparison.png",
+      "path": "artifacts/87c2e1a4f6d94b0c8a5e2f7d1b3c6490/hero_comparison.png",
+      "size": 1323915,
+      "sha256": "19adfd6f8ecec4774bf2781de42a44440a5eec96842af6f5c6e26a7bf293c00a"
+    },
+    {
+      "name": "hero_comparison_report.json",
+      "path": "artifacts/87c2e1a4f6d94b0c8a5e2f7d1b3c6490/hero_comparison_report.json",
+      "size": 701,
+      "sha256": "55e5df08a71a124c7ddbe5d556610ff431065cb63a082550a69827247b115c1a"
+    }
+  ],
+  "output_warnings": [],
+  "report": {
+    "status": "ok",
+    "exit_code": 0,
+    "stdout": "{\r\n  \"status\": \"completed\",\r\n  \"images\": [\r\n    {\r\n      \"name\": \"original-hero.png\",\r\n      \"size\": 889508,\r\n      \"sha256\": \"7112f72ae4765981ae62567d6d67186c0f5a672b62c37e6de7be2048351ef8a1\",\r\n      \"width\": 754,\r\n      \"height\": 435,\r\n      \"channels\": 3\r\n    },\r\n    {\r\n      \"name\": \"generated-hero.png\",\r\n      \"size\": 3415998,\r\n      \"sha256\": \"ab528dbe74e4f62357affb476d755fde8654d46fe40305af15c497a0f0864c7b\",\r\n      \"width\": 1536,\r\n      \"height\": 1024,\r\n      \"channels\": 3\r\n    }\r\n  ],\r\n  \"preview\": {\r\n    \"name\": \"hero_comparison.png\",\r\n    \"width\": 1200,\r\n    \"height\": 400,\r\n    \"size\": 1323915,\r\n    \"sha256\": \"19adfd6f8ecec4774bf2781de42a44440a5eec96842af6f5c6e26a7bf293c00a\"\r\n  }\r\n}\r\n",
+    "stderr": "",
+    "duration_sec": 6.519,
+    "files": [],
+    "files_skipped": [],
+    "job": "c80e87a98c3142b6972e2e7146e94afe"
+  }
+}

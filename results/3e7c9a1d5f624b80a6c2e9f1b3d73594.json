@@ -1,0 +1,52 @@
+{
+  "schema": "chat-cloud-result/v2",
+  "job_id": "3e7c9a1d5f624b80a6c2e9f1b3d73594",
+  "stream_id": "stream_22036b923f",
+  "stream_name": "ОТ ФУНДАМЕНТА ДА КРОВЛИ",
+  "repository": "dbnzzdbnz/servis-remstroi",
+  "branch": "main",
+  "status": "completed",
+  "local_sandbox_job_id": "844e2774b3a34806b13438ad422d863a",
+  "duration_seconds": 37.246,
+  "started_at": "2026-11-30T21:05:46Z",
+  "finished_at": "2026-11-30T21:05:46Z",
+  "source_sha": "c509b46a64d9b6b4451807927eb2a76488d52380",
+  "input_files": [],
+  "output_files": [
+    {
+      "name": "browser_qa.json",
+      "path": "artifacts/3e7c9a1d5f624b80a6c2e9f1b3d73594/browser_qa.json",
+      "size": 1243,
+      "sha256": "6f5d1ae2654512426266ed2c3e9ffab37f9f9e38a5b6176b2db2fd1b3b1e58ef"
+    },
+    {
+      "name": "site-desktop.png",
+      "path": "artifacts/3e7c9a1d5f624b80a6c2e9f1b3d73594/site-desktop.png",
+      "size": 1743536,
+      "sha256": "fae433c85add918b9666178f4e7997c7271712c0ee5e3256a0b40d7d40690a8b"
+    },
+    {
+      "name": "site-drawer.png",
+      "path": "artifacts/3e7c9a1d5f624b80a6c2e9f1b3d73594/site-drawer.png",
+      "size": 720716,
+      "sha256": "794fa685a31e33833073e0dadcab69c17c0e8b52b47aaa8291064b4b75d26333"
+    },
+    {
+      "name": "site-mobile.png",
+      "path": "artifacts/3e7c9a1d5f624b80a6c2e9f1b3d73594/site-mobile.png",
+      "size": 488681,
+      "sha256": "0d2147c3e820027d31c7297ae98d939317ef414bcfeac6c940172857203ba7d0"
+    }
+  ],
+  "output_warnings": [],
+  "report": {
+    "status": "ok",
+    "exit_code": 0,
+    "stdout": "{\r\n  \"status\": \"completed\",\r\n  \"url\": \"https://servis-remstroi.ru/\",\r\n  \"checks\": {\r\n    \"title\": \"Servis-Remstroi — ремонт и строительство от фундамента до кровли\",\r\n    \"hero_paragraph_absent\": true,\r\n    \"hero_wave\": \"url(\\\"https://servis-remstroi.ru/hero-wave.svg\\\")\",\r\n    \"max_header\": {\r\n      \"height\": 27,\r\n      \"naturalWidth\": 236,\r\n      \"src\": \"https://servis-remstroi.ru/social-max.svg\",\r\n      \"width\": 27\r\n    },\r\n    \"whatsapp_header\": {\r\n      \"height\": 27,\r\n      \"naturalWidth\": 150,\r\n      \"width\": 27\r\n    },\r\n    \"free_visit_svg\": true,\r\n    \"desktop_overflow\": false,\r\n    \"drawer_icons\": [\r\n      {\r\n        \"height\": 30,\r\n        \"naturalWidth\": 150,\r\n        \"src\": \"social-whatsapp.svg\",\r\n        \"width\": 30\r\n      },\r\n      {\r\n        \"height\": 30,\r\n        \"naturalWidth\": 236,\r\n        \"src\": \"social-max.svg\",\r\n        \"width\": 30\r\n      }\r\n    ],\r\n    \"drawer_text_spans\": [],\r\n    \"map_url\": \"https://yandex.ru/map-widget/v1/?ll=37.6176%2C55.7558&z=9&lang=ru_RU\",\r\n    \"mobile_overflow\": false,\r\n    \"mobile_wave_height\": \"88px\",\r\n    \"mobile_header_icon_sizes\": [\r\n      [\r\n        27,\r\n        27\r\n      ],\r\n      [\r\n        27,\r\n        27\r\n      ]\r\n    ]\r\n  }\r\n}\r\n",
+    "stderr": "",
+    "duration_sec": 27.162,
+    "files": [],
+    "files_skipped": [],
+    "job": "844e2774b3a34806b13438ad422d863a"
+  }
+}

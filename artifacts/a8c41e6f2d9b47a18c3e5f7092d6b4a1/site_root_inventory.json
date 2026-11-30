@@ -1,0 +1,89 @@
+{
+  "job": "readonly_site_root_inventory",
+  "status": "completed",
+  "capabilities": {
+    "handler_version": "2.4.1",
+    "api_version": 2,
+    "php_version": "8.5.13",
+    "sapi": "apache2handler",
+    "extensions": {
+      "pdo_drivers": [
+        "dblib",
+        "firebird",
+        "mysql",
+        "odbc",
+        "pgsql",
+        "sqlite"
+      ],
+      "zip": true,
+      "curl": true,
+      "mbstring": true,
+      "mysqli": true
+    },
+    "features": {
+      "pagination": true,
+      "recursive_inventory": true,
+      "inventory_snapshots": true,
+      "sha256": true,
+      "resumable_upload": true,
+      "backup_list_restore": true,
+      "zip_create": true,
+      "zip_list_test_extract": true,
+      "database": false,
+      "database_export": false,
+      "database_table_backups": false,
+      "database_write": false,
+      "database_group_restore": false,
+      "database_idempotency": false
+    },
+    "limits": {
+      "list_page_max": 1000,
+      "walk_page_max": 500,
+      "read_write_chunk_bytes": 1048576,
+      "upload_chunk_bytes": 1048576,
+      "walk_scan_max_entries": 500000,
+      "upload_session_max_age_seconds": 86400,
+      "inventory_snapshot_max_age_seconds": 3600
+    }
+  },
+  "sdk_methods": {
+    "list_all": "(path='', limit=1000)",
+    "walk_all": "(path='', limit=500, max_depth=64, max_entries=500000, include_hidden=True)",
+    "stat": "(path)",
+    "hash": "(path)",
+    "read_to_file": "(path, destination, chunk_size=1048576)",
+    "exists": "(path)"
+  },
+  "listing_type": "list",
+  "root_entries": [
+    {
+      "path": "cloud-agent",
+      "name": "cloud-agent",
+      "type": "directory",
+      "size": null,
+      "modified": 1796038640
+    },
+    {
+      "path": "config",
+      "name": "config",
+      "type": "directory",
+      "size": null,
+      "modified": 1796039480
+    },
+    {
+      "path": "Варианты логотипов Servis-Remstroi.png",
+      "name": "Варианты логотипов Servis-Remstroi.png",
+      "type": "file",
+      "size": 1422100,
+      "modified": 1796038711
+    },
+    {
+      "path": "ДревДом_ уют и надежность деревянного дома.png",
+      "name": "ДревДом_ уют и надежность деревянного дома.png",
+      "type": "file",
+      "size": 2647621,
+      "modified": 1796038715
+    }
+  ],
+  "entry_count": 4
+}

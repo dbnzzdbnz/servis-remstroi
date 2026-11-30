@@ -1,0 +1,29 @@
+{
+  "job_id": "8d4f1a7c3e9b4620a5c8d1f7b3e69024",
+  "status": "blocked_or_partial",
+  "writes": [],
+  "warnings": [],
+  "input_files": {
+    "servis-hero-house.png": {
+      "size": 3415998,
+      "sha256": "ab528dbe74e4f62357affb476d755fde8654d46fe40305af15c497a0f0864c7b"
+    },
+    "servis-logo-6.png": {
+      "size": 1053059,
+      "sha256": "0e9aa2346dfb30ac49d81af79a2cb03a265a1191b722964b920a8e821bd65a47"
+    }
+  },
+  "hero_image": {
+    "dimensions": [
+      1536,
+      1024
+    ],
+    "png": {
+      "bit_depth": 8,
+      "color_type": 2,
+      "interlace": 0
+    }
+  },
+  "error": "У логотипа нет прозрачного фона и углы не похожи на однородный белый фон; безопасное удаление фона не подтверждено.",
+  "traceback": "Traceback (most recent call last):\n  File \"C:\\Users\\dbnzd\\AppData\\Local\\Temp\\sandbox_7n3u812g\\task.py\", line 229, in <module>\n    raise RuntimeError(\"У логотипа нет прозрачного фона и углы не похожи на однородный белый фон; безопасное удаление фона не подтверждено.\")\nRuntimeError: У логотипа нет прозрачного фона и углы не похожи на однородный белый фон; безопасное удаление фона не подтверждено.\n"
+}

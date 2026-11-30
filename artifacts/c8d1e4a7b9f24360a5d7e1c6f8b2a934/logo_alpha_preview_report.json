@@ -1,0 +1,34 @@
+{
+  "status": "completed",
+  "source_dimensions": [
+    1584,
+    672
+  ],
+  "source_sha256": "0e9aa2346dfb30ac49d81af79a2cb03a265a1191b722964b920a8e821bd65a47",
+  "content_bbox": [
+    0,
+    23,
+    1583,
+    587
+  ],
+  "crop_dimensions": [
+    1584,
+    601
+  ],
+  "opaque_pixels": 253748,
+  "transparent_pixels": 698236,
+  "candidate": {
+    "name": "servis-logo-transparent-candidate.png",
+    "size": 1252936,
+    "sha256": "48c85489d559bb20985c051b378a26a208fdca546a2fb29d56e29d9f00409e99"
+  },
+  "preview": {
+    "name": "servis-logo-transparent-preview-fixed.png",
+    "size": 86200,
+    "sha256": "8af8f86d39215008a57160a806be44fda361329b8e7cb2eb93088f53f064105d",
+    "dimensions": [
+      720,
+      310
+    ]
+  }
+}

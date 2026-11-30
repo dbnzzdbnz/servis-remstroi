@@ -1,0 +1,47 @@
+{
+  "schema": "chat-cloud-result/v2",
+  "job_id": "b5e8c2a49d63417f80a1e6c3f9b72540",
+  "stream_id": "stream_22036b923f",
+  "stream_name": "ОТ ФУНДАМЕНТА ДА КРОВЛИ",
+  "repository": "dbnzzdbnz/servis-remstroi",
+  "branch": "main",
+  "status": "completed",
+  "local_sandbox_job_id": "ed7ce8869a344c819ab76dfeb8a82bdd",
+  "duration_seconds": 14.225,
+  "started_at": "2026-11-30T15:16:47Z",
+  "finished_at": "2026-11-30T15:16:47Z",
+  "source_sha": "d37d1cdcee7e42ac177569870b1b8029caee2b4d",
+  "input_files": [
+    {
+      "name": "servis-logo-6.png",
+      "size": 1053059,
+      "sha256": "0e9aa2346dfb30ac49d81af79a2cb03a265a1191b722964b920a8e821bd65a47",
+      "repository_path": "uploads/b5e8c2a49d63417f80a1e6c3f9b72540/servis-logo-6.png"
+    }
+  ],
+  "output_files": [
+    {
+      "name": "logo_diagnostic.json",
+      "path": "artifacts/b5e8c2a49d63417f80a1e6c3f9b72540/logo_diagnostic.json",
+      "size": 37276,
+      "sha256": "b8df4afaa020c0093df44d7512ed765319dd5b81fcc0fc275b8bacdb0c935f5a"
+    },
+    {
+      "name": "logo_preview.png",
+      "path": "artifacts/b5e8c2a49d63417f80a1e6c3f9b72540/logo_preview.png",
+      "size": 27103,
+      "sha256": "f5d0348f622b5f0ef6fc4b23c12fe7ef963f9ab518e4ef23139647acc72f0f87"
+    }
+  ],
+  "output_warnings": [],
+  "report": {
+    "status": "ok",
+    "exit_code": 0,
+    "stdout": "{\r\n  \"source\": {\r\n    \"size\": 1053059,\r\n    \"sha256\": \"0e9aa2346dfb30ac49d81af79a2cb03a265a1191b722964b920a8e821bd65a47\",\r\n    \"dimensions\": [\r\n      1584,\r\n      672\r\n    ],\r\n    \"png_color_type\": 2\r\n  },\r\n  \"background_method\": \"row-wise median neutral RGB luminance; smooth 9-row median; remove neutral pixels within 13 luminance; feather to 34; keep saturated colors and dark elements\",\r\n  \"row_background_samples\": [\r\n    232.6,\r\n    236.0,\r\n    236.4,\r\n    236.6,\r\n    226.7,\r\n    238.2,\r\n    246.3,\r\n    222.7,\r\n    226.8,\r\n    227.1,\r\n    240.6,\r\n    247.6,\r\n    217.0,\r\n    214.9,\r\n    227.1,\r\n    213.0,\r\n    218.7,\r\n    233.0,\r\n    232.1,\r\n    229.8,\r\n    228.9\r\n  ],\r\n  \"removed_pixels\": 168294,\r\n  \"partial_pixels\": 583821,\r\n  \"kept_pixels\": 312333,\r\n  \"removed_fraction\": 0.1581,\r\n  \"kept_content_bbox\": [\r\n    0,\r\n    23,\r\n    1583,\r\n    588\r\n  ],\r\n  \"kept_content_dimensions\": [\r\n    1584,\r\n    566\r\n  ],\r\n  \"preview\": {\r\n    \"file\": \"logo_preview.png\",\r\n    \"size\": 27103,\r\n    \"sha256\": \"f5d0348f622b5f0ef6fc4b23c12fe7ef963f9ab518e4ef23139647acc72f0f87\",\r\n    \"base64_length\": 36140\r\n  }\r\n}\r\n",
+    "stderr": "",
+    "duration_sec": 6.622,
+    "files": [],
+    "files_skipped": [],
+    "job": "ed7ce8869a344c819ab76dfeb8a82bdd"
+  }
+}

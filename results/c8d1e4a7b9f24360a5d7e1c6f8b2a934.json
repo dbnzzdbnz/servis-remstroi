@@ -1,0 +1,53 @@
+{
+  "schema": "chat-cloud-result/v2",
+  "job_id": "c8d1e4a7b9f24360a5d7e1c6f8b2a934",
+  "stream_id": "stream_22036b923f",
+  "stream_name": "ОТ ФУНДАМЕНТА ДА КРОВЛИ",
+  "repository": "dbnzzdbnz/servis-remstroi",
+  "branch": "main",
+  "status": "completed",
+  "local_sandbox_job_id": "ad24907d26e74bf9b3675e9206b0a576",
+  "duration_seconds": 34.943,
+  "started_at": "2026-11-30T14:58:10Z",
+  "finished_at": "2026-11-30T14:58:10Z",
+  "source_sha": "bba316fb0846d2b8d1e4edef442f3b986ba84aeb",
+  "input_files": [
+    {
+      "name": "generated-logo.png",
+      "size": 1053059,
+      "sha256": "0e9aa2346dfb30ac49d81af79a2cb03a265a1191b722964b920a8e821bd65a47",
+      "repository_path": "uploads/c8d1e4a7b9f24360a5d7e1c6f8b2a934/generated-logo.png"
+    }
+  ],
+  "output_files": [
+    {
+      "name": "logo_alpha_preview_report.json",
+      "path": "artifacts/c8d1e4a7b9f24360a5d7e1c6f8b2a934/logo_alpha_preview_report.json",
+      "size": 760,
+      "sha256": "71164d6afd9a0d3c2fb6924ccb9d39fd5fda18c56812800321210631f05214b4"
+    },
+    {
+      "name": "servis-logo-transparent-candidate.png",
+      "path": "artifacts/c8d1e4a7b9f24360a5d7e1c6f8b2a934/servis-logo-transparent-candidate.png",
+      "size": 1252936,
+      "sha256": "48c85489d559bb20985c051b378a26a208fdca546a2fb29d56e29d9f00409e99"
+    },
+    {
+      "name": "servis-logo-transparent-preview-fixed.png",
+      "path": "artifacts/c8d1e4a7b9f24360a5d7e1c6f8b2a934/servis-logo-transparent-preview-fixed.png",
+      "size": 86200,
+      "sha256": "8af8f86d39215008a57160a806be44fda361329b8e7cb2eb93088f53f064105d"
+    }
+  ],
+  "output_warnings": [],
+  "report": {
+    "status": "ok",
+    "exit_code": 0,
+    "stdout": "{\r\n  \"status\": \"completed\",\r\n  \"source_dimensions\": [\r\n    1584,\r\n    672\r\n  ],\r\n  \"source_sha256\": \"0e9aa2346dfb30ac49d81af79a2cb03a265a1191b722964b920a8e821bd65a47\",\r\n  \"content_bbox\": [\r\n    0,\r\n    23,\r\n    1583,\r\n    587\r\n  ],\r\n  \"crop_dimensions\": [\r\n    1584,\r\n    601\r\n  ],\r\n  \"opaque_pixels\": 253748,\r\n  \"transparent_pixels\": 698236,\r\n  \"candidate\": {\r\n    \"name\": \"servis-logo-transparent-candidate.png\",\r\n    \"size\": 1252936,\r\n    \"sha256\": \"48c85489d559bb20985c051b378a26a208fdca546a2fb29d56e29d9f00409e99\"\r\n  },\r\n  \"preview\": {\r\n    \"name\": \"servis-logo-transparent-preview-fixed.png\",\r\n    \"size\": 86200,\r\n    \"sha256\": \"8af8f86d39215008a57160a806be44fda361329b8e7cb2eb93088f53f064105d\",\r\n    \"dimensions\": [\r\n      720,\r\n      310\r\n    ]\r\n  }\r\n}\r\n",
+    "stderr": "",
+    "duration_sec": 25.591,
+    "files": [],
+    "files_skipped": [],
+    "job": "ad24907d26e74bf9b3675e9206b0a576"
+  }
+}

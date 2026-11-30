@@ -1,0 +1,134 @@
+{
+  "job_id": "9d2f6a4c8b1e4370a5d9c2f6e1b83574",
+  "status": "published",
+  "asset_checks": [
+    {
+      "name": "service-foundation.png",
+      "remote_sha256": "ce9720acc4342d7114e01144d8257ef7e9b7f98377b4e8fdb80692ef75d8e992",
+      "expected_sha256": "ce9720acc4342d7114e01144d8257ef7e9b7f98377b4e8fdb80692ef75d8e992"
+    },
+    {
+      "name": "service-roof.png",
+      "remote_sha256": "acadef6e35aee6889d70a92425f90452d644de0c01dfa526b1ddb77a594f46bd",
+      "expected_sha256": "acadef6e35aee6889d70a92425f90452d644de0c01dfa526b1ddb77a594f46bd"
+    },
+    {
+      "name": "service-exterior.png",
+      "remote_sha256": "7d6e0cc4ce0dcd569fc7cf20aaac0b3221ffa7ed2be39a263254484f394bb86e",
+      "expected_sha256": "7d6e0cc4ce0dcd569fc7cf20aaac0b3221ffa7ed2be39a263254484f394bb86e"
+    },
+    {
+      "name": "service-interior.png",
+      "remote_sha256": "dc49f5c2c3c20a1ae11c46d9eb303f99b71241db89ae6c03940f37a3a3f1eb85",
+      "expected_sha256": "dc49f5c2c3c20a1ae11c46d9eb303f99b71241db89ae6c03940f37a3a3f1eb85"
+    },
+    {
+      "name": "service-renovation.png",
+      "remote_sha256": "eb7318228da89b4d0c3080501c08b1a3036120f9364e8d846e391163c56e0c2e",
+      "expected_sha256": "eb7318228da89b4d0c3080501c08b1a3036120f9364e8d846e391163c56e0c2e"
+    },
+    {
+      "name": "service-terrace.png",
+      "remote_sha256": "367733d9ce4a4d72bcf29228facbddc6d5ab9b264ecd9f004555bbc5fa36263d",
+      "expected_sha256": "367733d9ce4a4d72bcf29228facbddc6d5ab9b264ecd9f004555bbc5fa36263d"
+    }
+  ],
+  "index_before": {
+    "size": 37991,
+    "sha256": "c2146f436524f3aba9d757fe88b5ced124e61cfbe3a6dc47a5c7b99f70130c28",
+    "read_result": {
+      "path": "C:\\Users\\dbnzd\\OneDrive\\Рабочий стол\\CloudAgent_4\\jobs\\streams\\stream_22036b923f\\9d2f6a4c8b1e4370a5d9c2f6e1b83574\\output\\index-before.html",
+      "bytes": 37991,
+      "sha256": "c2146f436524f3aba9d757fe88b5ced124e61cfbe3a6dc47a5c7b99f70130c28",
+      "resumed": false
+    }
+  },
+  "html_structure": {
+    "service_cards": 6,
+    "categories": 6,
+    "photo_icons": 6,
+    "numbers": 0,
+    "plus_controls": 0,
+    "old_chevron_markup": 0,
+    "hamburger": 1
+  },
+  "index_write": {
+    "result": {
+      "upload_id": "53bf8518485c54d6e71cba5ca23204b6",
+      "path": "index.html",
+      "bytes": 43464,
+      "sha256": "22dfe8e20805eff06d69eddbc80c1429e82fa6c6e277a497f53e25bc096cd9cc",
+      "backup": {
+        "schema": "cloud-agent-site-file-backup/v1",
+        "remote_path": "index.html",
+        "backup_path": "C:\\Users\\dbnzd\\OneDrive\\Рабочий стол\\CloudAgent_4\\backups\\site_files\\20261130T182406652919Z-bbbcc6\\index.html.bak",
+        "created_at": "2026-11-30T18:24:07.245051+00:00",
+        "size_bytes": 37991,
+        "sha256": "c2146f436524f3aba9d757fe88b5ced124e61cfbe3a6dc47a5c7b99f70130c28"
+      },
+      "committed": true
+    },
+    "size": 43464,
+    "sha256": "22dfe8e20805eff06d69eddbc80c1429e82fa6c6e277a497f53e25bc096cd9cc",
+    "remote_sha256": "22dfe8e20805eff06d69eddbc80c1429e82fa6c6e277a497f53e25bc096cd9cc"
+  },
+  "index_readback": {
+    "size": 43464,
+    "sha256": "22dfe8e20805eff06d69eddbc80c1429e82fa6c6e277a497f53e25bc096cd9cc",
+    "expected": "22dfe8e20805eff06d69eddbc80c1429e82fa6c6e277a497f53e25bc096cd9cc",
+    "result": {
+      "path": "C:\\Users\\dbnzd\\OneDrive\\Рабочий стол\\CloudAgent_4\\jobs\\streams\\stream_22036b923f\\9d2f6a4c8b1e4370a5d9c2f6e1b83574\\output\\index-readback.html",
+      "bytes": 43464,
+      "sha256": "22dfe8e20805eff06d69eddbc80c1429e82fa6c6e277a497f53e25bc096cd9cc",
+      "resumed": false
+    }
+  },
+  "http_root": {
+    "status": 200,
+    "content_type": "text/html; charset=utf-8"
+  },
+  "http_images": [
+    {
+      "name": "service-foundation.png",
+      "status": 200,
+      "content_type": "image/png",
+      "size": 1387590,
+      "sha256": "ce9720acc4342d7114e01144d8257ef7e9b7f98377b4e8fdb80692ef75d8e992"
+    },
+    {
+      "name": "service-roof.png",
+      "status": 200,
+      "content_type": "image/png",
+      "size": 1289745,
+      "sha256": "acadef6e35aee6889d70a92425f90452d644de0c01dfa526b1ddb77a594f46bd"
+    },
+    {
+      "name": "service-exterior.png",
+      "status": 200,
+      "content_type": "image/png",
+      "size": 1433082,
+      "sha256": "7d6e0cc4ce0dcd569fc7cf20aaac0b3221ffa7ed2be39a263254484f394bb86e"
+    },
+    {
+      "name": "service-interior.png",
+      "status": 200,
+      "content_type": "image/png",
+      "size": 1345620,
+      "sha256": "dc49f5c2c3c20a1ae11c46d9eb303f99b71241db89ae6c03940f37a3a3f1eb85"
+    },
+    {
+      "name": "service-renovation.png",
+      "status": 200,
+      "content_type": "image/png",
+      "size": 1429956,
+      "sha256": "eb7318228da89b4d0c3080501c08b1a3036120f9364e8d846e391163c56e0c2e"
+    },
+    {
+      "name": "service-terrace.png",
+      "status": 200,
+      "content_type": "image/png",
+      "size": 1479760,
+      "sha256": "367733d9ce4a4d72bcf29228facbddc6d5ab9b264ecd9f004555bbc5fa36263d"
+    }
+  ]
+}

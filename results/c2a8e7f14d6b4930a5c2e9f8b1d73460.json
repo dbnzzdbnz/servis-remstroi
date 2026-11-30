@@ -1,0 +1,58 @@
+{
+  "schema": "chat-cloud-result/v2",
+  "job_id": "c2a8e7f14d6b4930a5c2e9f8b1d73460",
+  "stream_id": "stream_22036b923f",
+  "stream_name": "ОТ ФУНДАМЕНТА ДА КРОВЛИ",
+  "repository": "dbnzzdbnz/servis-remstroi",
+  "branch": "main",
+  "status": "completed",
+  "local_sandbox_job_id": "e1cb3e153881426788a473fc7ecac24f",
+  "duration_seconds": 10.71,
+  "started_at": "2026-11-30T21:01:26Z",
+  "finished_at": "2026-11-30T21:01:26Z",
+  "source_sha": "c05521e3dc53daa565db9b0a1325a2684977bd18",
+  "input_files": [],
+  "output_files": [
+    {
+      "name": "hero-wave.svg",
+      "path": "artifacts/c2a8e7f14d6b4930a5c2e9f8b1d73460/hero-wave.svg",
+      "size": 438,
+      "sha256": "3ed39369adc2f34810148175f6b9a3b800680bead48c68600ff79103c9f1befd"
+    },
+    {
+      "name": "implementation_report.json",
+      "path": "artifacts/c2a8e7f14d6b4930a5c2e9f8b1d73460/implementation_report.json",
+      "size": 2595,
+      "sha256": "4b15ccbf6354d99fcf8dd74ec774738b334e5c8ed23333b8f1765813473b7768"
+    },
+    {
+      "name": "index_before.html",
+      "path": "artifacts/c2a8e7f14d6b4930a5c2e9f8b1d73460/index_before.html",
+      "size": 72750,
+      "sha256": "d9d3cc50612a3f2f34ca637d98e38033d5ae8d4f265318a68480534633aeff38"
+    },
+    {
+      "name": "site_capabilities.json",
+      "path": "artifacts/c2a8e7f14d6b4930a5c2e9f8b1d73460/site_capabilities.json",
+      "size": 1088,
+      "sha256": "873642b590e49edb9ee2b142fd765acefe26e9e7ac308058c971a416d66a4665"
+    },
+    {
+      "name": "social-max.svg",
+      "path": "artifacts/c2a8e7f14d6b4930a5c2e9f8b1d73460/social-max.svg",
+      "size": 73787,
+      "sha256": "f3336151ae8a34c652a152102e821b075d2c94a5062d035246f69330bbcf0efb"
+    }
+  ],
+  "output_warnings": [],
+  "report": {
+    "status": "ok",
+    "exit_code": 0,
+    "stdout": "{\r\n  \"job_id\": \"c2a8e7f14d6b4930a5c2e9f8b1d73460\",\r\n  \"status\": \"error\",\r\n  \"changes\": [\r\n    \"В шапке вместо текстового логотипа установлена официальная квадратная иконка MAX.\",\r\n    \"В правой выдвижной панели WhatsApp и MAX отображаются только иконками одинакового размера.\",\r\n    \"Удалён текстовый параграф SERVIS-REMSTROI в шапке с фоновым изображением.\",\r\n    \"Знак возле «Бесплатный выезд и замер» заменён на тематическую пиктограмму геометки и рулетки.\"\r\n  ],\r\n  \"warnings\": [],\r\n  \"inventory_count\": 28,\r\n  \"social_assets_before\": {\r\n    \"social-max.svg\": true,\r\n    \"social-whatsapp.svg\": true,\r\n    \"hero-wave.svg\": false\r\n  },\r\n  \"before\": {\r\n    \"bytes\": 72750,\r\n    \"sha256\": \"d9d3cc50612a3f2f34ca637d98e38033d5ae8d4f265318a68480534633aeff38\",\r\n    \"read\": \"{'path': 'C:\\\\\\\\Users\\\\\\\\dbnzd\\\\\\\\OneDrive\\\\\\\\Рабочий стол\\\\\\\\CloudAgent_4\\\\\\\\jobs\\\\\\\\streams\\\\\\\\stream_22036b923f\\\\\\\\c2a8e7f14d6b4930a5c2e9f8b1d73460\\\\\\\\output\\\\\\\\index_before.html', 'bytes': 72750, 'sha256': 'd9d3cc50612a3f2f34ca637d98e38033d5ae8d4f265318a68480534633aeff38', 'resumed': False}\"\r\n  },\r\n  \"max_asset\": {\r\n    \"source\": \"https://st.max.ru/brandbook/max-colored.zip\",\r\n    \"archive_entry\": \"Max colored.svg\",\r\n    \"viewBox\": \"0 0 100 100\",\r\n    \"square_icon_only\": true,\r\n    \"sha256\": \"5caa61a4b0731d0d89421b4fb24f41433025e5aea59155a14cf3a3fada6c9174\"\r\n  },\r\n  \"validation_before_write\": {\r\n    \"header MAX is official icon\": false,\r\n    \"drawer MAX icon only\": true,\r\n    \"drawer WhatsApp icon only\": true,\r\n    \"drawer labels removed\": true,\r\n    \"hero label removed\": true,\r\n    \"free visit icon thematic\": true,\r\n    \"callback remains\": true,\r\n    \"drawer remains\": true,\r\n    \"floating buttons remain\": false,\r\n    \"wave style\": true\r\n  },\r\n  \"error\": \"RuntimeError(\\\"Проверка содержимого не пройдена: ['header MAX is official icon', 'floating buttons remain']\\\")\",\r\n  \"traceback\": \"Traceback (most recent call last):\\n  File \\\"C:\\\\Users\\\\dbnzd\\\\AppData\\\\Local\\\\Temp\\\\sandbox_c44y8n3t\\\\task.py\\\", line 165, in <module>\\n    raise RuntimeError(\\\"Проверка содержимого не пройдена: \\\"+repr([k for k,v in checks.items() if not v]))\\nRuntimeError: Проверка содержимого не пройдена: ['header MAX is official icon', 'floating buttons remain']\\n\"\r\n}\r\n",
+    "stderr": "",
+    "duration_sec": 4.006,
+    "files": [],
+    "files_skipped": [],
+    "job": "e1cb3e153881426788a473fc7ecac24f"
+  }
+}

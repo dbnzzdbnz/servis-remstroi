@@ -1,0 +1,58 @@
+{
+  "schema": "chat-cloud-result/v2",
+  "job_id": "f19a7c3d5e2b4680a4c6e8f1b3d73590",
+  "stream_id": "stream_22036b923f",
+  "stream_name": "ОТ ФУНДАМЕНТА ДА КРОВЛИ",
+  "repository": "dbnzzdbnz/servis-remstroi",
+  "branch": "main",
+  "status": "completed",
+  "local_sandbox_job_id": "6156b3ecbe4b456ea9a2f3ab83d9ca87",
+  "duration_seconds": 8.552,
+  "started_at": "2026-11-30T21:36:05Z",
+  "finished_at": "2026-11-30T21:36:05Z",
+  "source_sha": "f91d6a4a3dd094d2a2b5d75ef747403922b5b87c",
+  "input_files": [],
+  "output_files": [
+    {
+      "name": "benefits-ornament.svg",
+      "path": "artifacts/f19a7c3d5e2b4680a4c6e8f1b3d73590/benefits-ornament.svg",
+      "size": 1118,
+      "sha256": "9b86c2d7cbf65f268c9f4af21b957bc8f70b7b29993ab2ff7b4440d7b7895e7a"
+    },
+    {
+      "name": "benefits-quality.svg",
+      "path": "artifacts/f19a7c3d5e2b4680a4c6e8f1b3d73590/benefits-quality.svg",
+      "size": 2401,
+      "sha256": "5d240d72884979fea140d0243e5e39c00ba0e116347b7bd9a85f86858cd7df46"
+    },
+    {
+      "name": "implementation_report.json",
+      "path": "artifacts/f19a7c3d5e2b4680a4c6e8f1b3d73590/implementation_report.json",
+      "size": 2364,
+      "sha256": "a5938589ffbbc2f1608a95b478b8fe4676270c1b3c5a5f24dcc93788101082a9"
+    },
+    {
+      "name": "index_before.html",
+      "path": "artifacts/f19a7c3d5e2b4680a4c6e8f1b3d73590/index_before.html",
+      "size": 75520,
+      "sha256": "b8eb5c11340ca30960fb9ea17a6a218a035c04bba2d16e125eb3d4935ef8e46c"
+    },
+    {
+      "name": "site_capabilities.json",
+      "path": "artifacts/f19a7c3d5e2b4680a4c6e8f1b3d73590/site_capabilities.json",
+      "size": 1088,
+      "sha256": "873642b590e49edb9ee2b142fd765acefe26e9e7ac308058c971a416d66a4665"
+    }
+  ],
+  "output_warnings": [],
+  "report": {
+    "status": "ok",
+    "exit_code": 0,
+    "stdout": "{\r\n  \"job_id\": \"f19a7c3d5e2b4680a4c6e8f1b3d73590\",\r\n  \"status\": \"error\",\r\n  \"changes\": [\r\n    \"В модальном окне установлена другая тематическая фотография деревянного дома; кадрирование настроено на дом и фасад.\",\r\n    \"Блок преимуществ полностью перестроен: четыре карточки, собственные SVG-иконки, новый заголовок, эмблема качества и декоративный архитектурный фон.\",\r\n    \"Добавлен отступ между блоком услуг и преимуществами.\",\r\n    \"Эффект матового стекла шапки унифицирован для обычного и липкого состояния; цвет и размытие больше не переключаются.\"\r\n  ],\r\n  \"warnings\": [],\r\n  \"before\": {\r\n    \"bytes\": 75520,\r\n    \"sha256\": \"b8eb5c11340ca30960fb9ea17a6a218a035c04bba2d16e125eb3d4935ef8e46c\",\r\n    \"read\": \"{'path': 'C:\\\\\\\\Users\\\\\\\\dbnzd\\\\\\\\OneDrive\\\\\\\\Рабочий стол\\\\\\\\CloudAgent_4\\\\\\\\jobs\\\\\\\\streams\\\\\\\\stream_22036b923f\\\\\\\\f19a7c3d5e2b4680a4c6e8f1b3d73590\\\\\\\\output\\\\\\\\index_before.html', 'bytes': 75520, 'sha256': 'b8eb5c11340ca30960fb9ea17a6a218a035c04bba2d16e125eb3d4935ef8e46c', 'resumed': False}\"\r\n  },\r\n  \"checks_before_write\": {\r\n    \"modal photo changed\": true,\r\n    \"benefits title\": true,\r\n    \"four benefit cards\": true,\r\n    \"four inline icons\": true,\r\n    \"quality picture referenced\": true,\r\n    \"background ornament referenced\": true,\r\n    \"benefits gap\": false,\r\n    \"consistent glass background\": true,\r\n    \"consistent blur\": true,\r\n    \"callback modal preserved\": true,\r\n    \"header sticky preserved\": true\r\n  },\r\n  \"error\": \"RuntimeError(\\\"Предпубликационная проверка не пройдена: ['benefits gap']\\\")\",\r\n  \"traceback\": \"Traceback (most recent call last):\\n  File \\\"C:\\\\Users\\\\dbnzd\\\\AppData\\\\Local\\\\Temp\\\\sandbox_hs_byn27\\\\task.py\\\", line 280, in <module>\\n    raise RuntimeError(\\\"Предпубликационная проверка не пройдена: \\\"+repr([k for k,v in checks.items() if not v]))\\nRuntimeError: Предпубликационная проверка не пройдена: ['benefits gap']\\n\"\r\n}\r\n",
+    "stderr": "",
+    "duration_sec": 2.701,
+    "files": [],
+    "files_skipped": [],
+    "job": "6156b3ecbe4b456ea9a2f3ab83d9ca87"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "status": "completed",
+  "page": {
+    "status_code": 200,
+    "content_type": "text/html; charset=utf-8",
+    "bytes": 17123,
+    "has_glass_header": true,
+    "has_hero_glow": true,
+    "has_new_hero_reference": true,
+    "has_free_visit_and_measure": true,
+    "has_consultation": true,
+    "has_five_service_images": true,
+    "expected_http_success": true
+  },
+  "images": [
+    {
+      "path": "servis-hero-house-hq.png",
+      "status_code": 200,
+      "content_type": "image/png",
+      "bytes": 3415998,
+      "sha256": "ab528dbe74e4f62357affb476d755fde8654d46fe40305af15c497a0f0864c7b"
+    },
+    {
+      "path": "servis-hero-house.png",
+      "status_code": 200,
+      "content_type": "image/png",
+      "bytes": 889508,
+      "sha256": "7112f72ae4765981ae62567d6d67186c0f5a672b62c37e6de7be2048351ef8a1"
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "schema": "chat-cloud-result/v2",
+  "job_id": "c6d8e0f2a14375a9c1e3b5d7f90426",
+  "stream_id": "stream_22036b923f",
+  "stream_name": "ОТ ФУНДАМЕНТА ДА КРОВЛИ",
+  "repository": "dbnzzdbnz/servis-remstroi",
+  "branch": "main",
+  "status": "completed",
+  "local_sandbox_job_id": "a2c8ab8fee164343aaa2898dfb1c3d1d",
+  "duration_seconds": 16.834,
+  "started_at": "2026-11-30T17:59:31Z",
+  "finished_at": "2026-11-30T17:59:31Z",
+  "source_sha": "20d62a71524d26d4de21119cc0e9fc0ed3f4fc1a",
+  "input_files": [
+    {
+      "name": "photolist-exterior-interior.png",
+      "size": 2153531,
+      "sha256": "ebfe8fbd571c35935a42a8a6b81bbfbf1d06942b83656e02991f9ff886fdda30",
+      "repository_path": "uploads/c6d8e0f2a14375a9c1e3b5d7f90426/photolist-exterior-interior.png"
+    }
+  ],
+  "output_files": [
+    {
+      "name": "exterior-interior-preview.png",
+      "path": "artifacts/c6d8e0f2a14375a9c1e3b5d7f90426/exterior-interior-preview.png",
+      "size": 291193,
+      "sha256": "4357f4ebf4c97a9b5db0c976681718f4716a55493922413c2b98bdef9c0968fb"
+    },
+    {
+      "name": "extraction-report.json",
+      "path": "artifacts/c6d8e0f2a14375a9c1e3b5d7f90426/extraction-report.json",
+      "size": 1002,
+      "sha256": "b20c8578740da2c83bf9cf654e1d3535a858ca7fe9203637a990761642486a0f"
+    },
+    {
+      "name": "service-exterior.png",
+      "path": "artifacts/c6d8e0f2a14375a9c1e3b5d7f90426/service-exterior.png",
+      "size": 1433082,
+      "sha256": "7d6e0cc4ce0dcd569fc7cf20aaac0b3221ffa7ed2be39a263254484f394bb86e"
+    },
+    {
+      "name": "service-interior.png",
+      "path": "artifacts/c6d8e0f2a14375a9c1e3b5d7f90426/service-interior.png",
+      "size": 1345620,
+      "sha256": "dc49f5c2c3c20a1ae11c46d9eb303f99b71241db89ae6c03940f37a3a3f1eb85"
+    }
+  ],
+  "output_warnings": [],
+  "report": {
+    "status": "ok",
+    "exit_code": 0,
+    "stdout": "{\r\n  \"status\": \"ok\",\r\n  \"source\": {\r\n    \"name\": \"photolist-exterior-interior.png\",\r\n    \"size\": 2153531,\r\n    \"sha256\": \"ebfe8fbd571c35935a42a8a6b81bbfbf1d06942b83656e02991f9ff886fdda30\",\r\n    \"dimensions\": [\r\n      1024,\r\n      1024\r\n    ]\r\n  },\r\n  \"outputs\": [\r\n    {\r\n      \"name\": \"service-exterior.png\",\r\n      \"size\": 1433082,\r\n      \"sha256\": \"7d6e0cc4ce0dcd569fc7cf20aaac0b3221ffa7ed2be39a263254484f394bb86e\",\r\n      \"dimensions\": [\r\n        1024,\r\n        512\r\n      ],\r\n      \"source_y\": [\r\n        0,\r\n        512\r\n      ]\r\n    },\r\n    {\r\n      \"name\": \"service-interior.png\",\r\n      \"size\": 1345620,\r\n      \"sha256\": \"dc49f5c2c3c20a1ae11c46d9eb303f99b71241db89ae6c03940f37a3a3f1eb85\",\r\n      \"dimensions\": [\r\n        1024,\r\n        512\r\n      ],\r\n      \"source_y\": [\r\n        512,\r\n        1024\r\n      ]\r\n    }\r\n  ],\r\n  \"preview\": {\r\n    \"name\": \"exterior-interior-preview.png\",\r\n    \"size\": 291193,\r\n    \"sha256\": \"4357f4ebf4c97a9b5db0c976681718f4716a55493922413c2b98bdef9c0968fb\"\r\n  }\r\n}\r\n",
+    "stderr": "",
+    "duration_sec": 4.662,
+    "files": [],
+    "files_skipped": [],
+    "job": "a2c8ab8fee164343aaa2898dfb1c3d1d"
+  }
+}

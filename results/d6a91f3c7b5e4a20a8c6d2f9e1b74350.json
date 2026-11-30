@@ -1,0 +1,34 @@
+{
+  "schema": "chat-cloud-result/v2",
+  "job_id": "d6a91f3c7b5e4a20a8c6d2f9e1b74350",
+  "stream_id": "stream_22036b923f",
+  "stream_name": "ОТ ФУНДАМЕНТА ДА КРОВЛИ",
+  "repository": "dbnzzdbnz/servis-remstroi",
+  "branch": "main",
+  "status": "completed",
+  "local_sandbox_job_id": "df757c0513f34f8292994a5b2c5a55c5",
+  "duration_seconds": 11.849,
+  "started_at": "2026-11-30T12:46:13Z",
+  "finished_at": "2026-11-30T12:46:13Z",
+  "source_sha": "ce02d6081d5327c4af33755806433f12c13b19b9",
+  "input_files": [],
+  "output_files": [
+    {
+      "name": "site_build_report.json",
+      "path": "artifacts/d6a91f3c7b5e4a20a8c6d2f9e1b74350/site_build_report.json",
+      "size": 301,
+      "sha256": "b410e117e973f32a15bc73cf594652d53c4882750b03c26ce9c2b76d3be787ba"
+    }
+  ],
+  "output_warnings": [],
+  "report": {
+    "status": "ok",
+    "exit_code": 0,
+    "stdout": "{\r\n  \"job_id\": \"d6a91f3c7b5e4a20a8c6d2f9e1b74350\",\r\n  \"status\": \"failed\",\r\n  \"created_files\": [],\r\n  \"error_type\": \"SbxError\",\r\n  \"error\": \"Файловая операция отклонена. Проверьте путь, права доступа и защиту секретных файлов.\"\r\n}\r\n",
+    "stderr": "",
+    "duration_sec": 5.427,
+    "files": [],
+    "files_skipped": [],
+    "job": "df757c0513f34f8292994a5b2c5a55c5"
+  }
+}

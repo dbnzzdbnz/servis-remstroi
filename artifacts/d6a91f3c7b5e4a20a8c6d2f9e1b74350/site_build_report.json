@@ -1,0 +1,7 @@
+{
+  "job_id": "d6a91f3c7b5e4a20a8c6d2f9e1b74350",
+  "status": "failed",
+  "created_files": [],
+  "error_type": "SbxError",
+  "error": "Файловая операция отклонена. Проверьте путь, права доступа и защиту секретных файлов."
+}

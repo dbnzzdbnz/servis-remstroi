@@ -1,0 +1,50 @@
+{
+  "status": "completed",
+  "url": "https://servis-remstroi.ru/",
+  "checks": {
+    "title": "Servis-Remstroi — ремонт и строительство от фундамента до кровли",
+    "hero_paragraph_absent": true,
+    "hero_wave": "url(\"https://servis-remstroi.ru/hero-wave.svg\")",
+    "max_header": {
+      "height": 27,
+      "naturalWidth": 236,
+      "src": "https://servis-remstroi.ru/social-max.svg",
+      "width": 27
+    },
+    "whatsapp_header": {
+      "height": 27,
+      "naturalWidth": 150,
+      "width": 27
+    },
+    "free_visit_svg": true,
+    "desktop_overflow": false,
+    "drawer_icons": [
+      {
+        "height": 30,
+        "naturalWidth": 150,
+        "src": "social-whatsapp.svg",
+        "width": 30
+      },
+      {
+        "height": 30,
+        "naturalWidth": 236,
+        "src": "social-max.svg",
+        "width": 30
+      }
+    ],
+    "drawer_text_spans": [],
+    "map_url": "https://yandex.ru/map-widget/v1/?ll=37.6176%2C55.7558&z=9&lang=ru_RU",
+    "mobile_overflow": false,
+    "mobile_wave_height": "88px",
+    "mobile_header_icon_sizes": [
+      [
+        27,
+        27
+      ],
+      [
+        27,
+        27
+      ]
+    ]
+  }
+}

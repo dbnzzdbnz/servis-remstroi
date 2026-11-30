@@ -1,0 +1,464 @@
+{
+  "job_id": "6a1d8f3c5b7e4920a4c6d9f1e3b72580",
+  "status": "hero_published_logo_diagnostic_only",
+  "writes": [
+    {
+      "path": "servis-hero-house.png",
+      "result": {
+        "upload_id": "2aeccc29798f97950bee204846b02d2c",
+        "path": "servis-hero-house.png",
+        "bytes": 3415998,
+        "sha256": "ab528dbe74e4f62357affb476d755fde8654d46fe40305af15c497a0f0864c7b",
+        "backup": {
+          "schema": "cloud-agent-site-file-backup/v1",
+          "remote_path": "servis-hero-house.png",
+          "backup_path": "C:\\Users\\dbnzd\\OneDrive\\Рабочий стол\\CloudAgent_4\\backups\\site_files\\20261130T151428206526Z-cec110\\servis-hero-house.png.bak",
+          "created_at": "2026-11-30T15:14:29.583121+00:00",
+          "size_bytes": 889508,
+          "sha256": "7112f72ae4765981ae62567d6d67186c0f5a672b62c37e6de7be2048351ef8a1"
+        },
+        "committed": true
+      },
+      "new_sha256": "ab528dbe74e4f62357affb476d755fde8654d46fe40305af15c497a0f0864c7b",
+      "expected_sha256": "ab528dbe74e4f62357affb476d755fde8654d46fe40305af15c497a0f0864c7b"
+    }
+  ],
+  "hero": {
+    "size": 3415998,
+    "sha256": "ab528dbe74e4f62357affb476d755fde8654d46fe40305af15c497a0f0864c7b",
+    "dimensions": [
+      1536,
+      1024
+    ],
+    "png": {
+      "bit_depth": 8,
+      "color_type": 2,
+      "interlace": 0
+    },
+    "aspect_ratio": 1.5
+  },
+  "logo": {
+    "size": 1053059,
+    "sha256": "0e9aa2346dfb30ac49d81af79a2cb03a265a1191b722964b920a8e821bd65a47",
+    "dimensions": [
+      1584,
+      672
+    ],
+    "png": {
+      "bit_depth": 8,
+      "color_type": 2,
+      "interlace": 0
+    },
+    "aspect_ratio": 2.35714,
+    "edge_samples": [
+      {
+        "xy": [
+          0,
+          0
+        ],
+        "rgba": [
+          255,
+          255,
+          255,
+          255
+        ]
+      },
+      {
+        "xy": [
+          1583,
+          0
+        ],
+        "rgba": [
+          255,
+          255,
+          255,
+          255
+        ]
+      },
+      {
+        "xy": [
+          0,
+          671
+        ],
+        "rgba": [
+          209,
+          209,
+          209,
+          255
+        ]
+      },
+      {
+        "xy": [
+          1583,
+          671
+        ],
+        "rgba": [
+          208,
+          210,
+          209,
+          255
+        ]
+      },
+      {
+        "xy": [
+          792,
+          0
+        ],
+        "rgba": [
+          229,
+          230,
+          230,
+          255
+        ]
+      },
+      {
+        "xy": [
+          792,
+          671
+        ],
+        "rgba": [
+          204,
+          203,
+          203,
+          255
+        ]
+      },
+      {
+        "xy": [
+          0,
+          336
+        ],
+        "rgba": [
+          1,
+          103,
+          1,
+          255
+        ]
+      },
+      {
+        "xy": [
+          1583,
+          336
+        ],
+        "rgba": [
+          212,
+          212,
+          212,
+          255
+        ]
+      }
+    ],
+    "border_color_bins": [
+      {
+        "rgb_bin": [
+          240,
+          240,
+          240
+        ],
+        "count": 1774
+      },
+      {
+        "rgb_bin": [
+          208,
+          208,
+          208
+        ],
+        "count": 1509
+      },
+      {
+        "rgb_bin": [
+          192,
+          192,
+          192
+        ],
+        "count": 151
+      },
+      {
+        "rgb_bin": [
+          240,
+          192,
+          0
+        ],
+        "count": 140
+      },
+      {
+        "rgb_bin": [
+          224,
+          224,
+          224
+        ],
+        "count": 119
+      },
+      {
+        "rgb_bin": [
+          0,
+          96,
+          0
+        ],
+        "count": 65
+      },
+      {
+        "rgb_bin": [
+          208,
+          208,
+          192
+        ],
+        "count": 50
+      },
+      {
+        "rgb_bin": [
+          0,
+          64,
+          0
+        ],
+        "count": 49
+      },
+      {
+        "rgb_bin": [
+          0,
+          80,
+          0
+        ],
+        "count": 30
+      },
+      {
+        "rgb_bin": [
+          192,
+          208,
+          192
+        ],
+        "count": 26
+      },
+      {
+        "rgb_bin": [
+          208,
+          192,
+          192
+        ],
+        "count": 20
+      },
+      {
+        "rgb_bin": [
+          192,
+          208,
+          208
+        ],
+        "count": 14
+      }
+    ],
+    "sampled_color_bins": [
+      {
+        "rgb_bin": [
+          224,
+          224,
+          224
+        ],
+        "count": 213794
+      },
+      {
+        "rgb_bin": [
+          192,
+          192,
+          192
+        ],
+        "count": 189585
+      },
+      {
+        "rgb_bin": [
+          0,
+          64,
+          0
+        ],
+        "count": 45197
+      },
+      {
+        "rgb_bin": [
+          224,
+          192,
+          0
+        ],
+        "count": 38414
+      },
+      {
+        "rgb_bin": [
+          0,
+          96,
+          0
+        ],
+        "count": 12244
+      },
+      {
+        "rgb_bin": [
+          0,
+          0,
+          0
+        ],
+        "count": 11996
+      },
+      {
+        "rgb_bin": [
+          224,
+          192,
+          32
+        ],
+        "count": 1888
+      },
+      {
+        "rgb_bin": [
+          192,
+          224,
+          192
+        ],
+        "count": 1664
+      },
+      {
+        "rgb_bin": [
+          0,
+          32,
+          0
+        ],
+        "count": 1550
+      },
+      {
+        "rgb_bin": [
+          224,
+          224,
+          192
+        ],
+        "count": 1301
+      },
+      {
+        "rgb_bin": [
+          224,
+          192,
+          96
+        ],
+        "count": 833
+      },
+      {
+        "rgb_bin": [
+          128,
+          128,
+          128
+        ],
+        "count": 798
+      },
+      {
+        "rgb_bin": [
+          224,
+          192,
+          64
+        ],
+        "count": 720
+      },
+      {
+        "rgb_bin": [
+          64,
+          64,
+          64
+        ],
+        "count": 701
+      },
+      {
+        "rgb_bin": [
+          32,
+          32,
+          32
+        ],
+        "count": 686
+      },
+      {
+        "rgb_bin": [
+          160,
+          192,
+          160
+        ],
+        "count": 674
+      },
+      {
+        "rgb_bin": [
+          64,
+          96,
+          64
+        ],
+        "count": 664
+      },
+      {
+        "rgb_bin": [
+          128,
+          160,
+          128
+        ],
+        "count": 663
+      }
+    ],
+    "grayscale_ascii": "@@@@@@@@@@@@@@@@@@@@%%%%%%%%%%@%%%%@%%%%\n@@@@@@@@@@@@@@@@@@@@%%%%%%%%%%*::::::::%\n@@@@@@@@@@@@@@@@@@@@%%%%::::-###########\n@@@@@@@@@@@@@@@@@@@::#####@@@@@@@@@@%###\n@@@@::@@:::@@@@@@@@@@@@@@@@@@@@@@@@@%%@%\n@@@:@@:@@::@@@@:@@@@@@@@@@.:@@@@@@:%%%%%\n@@:@@@@::@--@@@@::::%:::@::@:.%%%:::%%.%\n=:%%##%%::%-=%%%:%*=@-=@@@==.@@@@.@-@:-@\n:@@@##@@%.:%#%%%#####################%@@\n@@@@@@@@%%:#%%%%%%%%@@@@@@@@@%%%%%@%@@@@\n%%%%%%@:###%%%%%%%   @%%%   %%%@@@ @@@@@\n%%%%:::##%%%%%%%%%%%%%%%%%%%%%%@@@@%@@@@\n##:::####%%%%%%%%% @   @ @@   %#%%  @@@@\n:::####@@@@@@@@@@@@#%%%%%%%%@@@@@@@%@@@@\n%%%%%%%%%@@@@@@@@@%%%%%%%%%%%@@@@@@%@@@@\n%%%%%%%%%%%%%%@@@@@%%%%%%%%%%@@@@@@%@@@@"
+  },
+  "capabilities": {
+    "handler_version": "2.4.1",
+    "api_version": 2,
+    "php_version": "8.5.13",
+    "sapi": "apache2handler",
+    "extensions": {
+      "pdo_drivers": [
+        "dblib",
+        "firebird",
+        "mysql",
+        "odbc",
+        "pgsql",
+        "sqlite"
+      ],
+      "zip": true,
+      "curl": true,
+      "mbstring": true,
+      "mysqli": true
+    },
+    "features": {
+      "pagination": true,
+      "recursive_inventory": true,
+      "inventory_snapshots": true,
+      "sha256": true,
+      "resumable_upload": true,
+      "backup_list_restore": true,
+      "zip_create": true,
+      "zip_list_test_extract": true,
+      "database": false,
+      "database_export": false,
+      "database_table_backups": false,
+      "database_write": false,
+      "database_group_restore": false,
+      "database_idempotency": false
+    },
+    "limits": {
+      "list_page_max": 1000,
+      "walk_page_max": 500,
+      "read_write_chunk_bytes": 1048576,
+      "upload_chunk_bytes": 1048576,
+      "walk_scan_max_entries": 500000,
+      "upload_session_max_age_seconds": 86400,
+      "inventory_snapshot_max_age_seconds": 3600
+    }
+  },
+  "write_file_signature": "(path, source, overwrite=False, upload_id=None, chunk_size=1048576)",
+  "old_hero_remote_hash": {
+    "sha256": "7112f72ae4765981ae62567d6d67186c0f5a672b62c37e6de7be2048351ef8a1",
+    "raw": {
+      "path": "servis-hero-house.png",
+      "size": 889508,
+      "sha256": "7112f72ae4765981ae62567d6d67186c0f5a672b62c37e6de7be2048351ef8a1"
+    }
+  },
+  "http_root": {
+    "status": 200,
+    "content_type": "text/html; charset=utf-8",
+    "url": "https://servis-remstroi.ru/"
+  },
+  "http_hero": {
+    "status": 200,
+    "content_type": "image/png",
+    "length": 3415998,
+    "sha256": "ab528dbe74e4f62357affb476d755fde8654d46fe40305af15c497a0f0864c7b",
+    "expected_sha256": "ab528dbe74e4f62357affb476d755fde8654d46fe40305af15c497a0f0864c7b",
+    "url": "https://servis-remstroi.ru/servis-hero-house.png?v=ab528dbe74e4"
+  }
+}

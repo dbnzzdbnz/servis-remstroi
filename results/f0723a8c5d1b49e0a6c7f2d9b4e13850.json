@@ -1,0 +1,47 @@
+{
+  "schema": "chat-cloud-result/v2",
+  "job_id": "f0723a8c5d1b49e0a6c7f2d9b4e13850",
+  "stream_id": "stream_22036b923f",
+  "stream_name": "ОТ ФУНДАМЕНТА ДА КРОВЛИ",
+  "repository": "dbnzzdbnz/servis-remstroi",
+  "branch": "main",
+  "status": "completed",
+  "local_sandbox_job_id": "51d88916656849d28f43f73dc2d2fee2",
+  "duration_seconds": 16.865,
+  "started_at": "2026-11-30T15:20:24Z",
+  "finished_at": "2026-11-30T15:20:24Z",
+  "source_sha": "a931b8068a705d5e156ba8f25b936a972ac7f04c",
+  "input_files": [
+    {
+      "name": "servis-logo-6.png",
+      "size": 1053059,
+      "sha256": "0e9aa2346dfb30ac49d81af79a2cb03a265a1191b722964b920a8e821bd65a47",
+      "repository_path": "uploads/f0723a8c5d1b49e0a6c7f2d9b4e13850/servis-logo-6.png"
+    }
+  ],
+  "output_files": [
+    {
+      "name": "logo_mask_options.json",
+      "path": "artifacts/f0723a8c5d1b49e0a6c7f2d9b4e13850/logo_mask_options.json",
+      "size": 52378,
+      "sha256": "89b774e3ba21a9e29055e025ea4e2286121630324f1f0ad324bef4b1e8d41f65"
+    },
+    {
+      "name": "logo_mask_options.png",
+      "path": "artifacts/f0723a8c5d1b49e0a6c7f2d9b4e13850/logo_mask_options.png",
+      "size": 38609,
+      "sha256": "8c9bd852ddac448cca5d7d4135975dcbddd7138b18a87344f8d38f0a776778ba"
+    }
+  ],
+  "output_warnings": [],
+  "report": {
+    "status": "ok",
+    "exit_code": 0,
+    "stdout": "{\r\n  \"source_sha256\": \"0e9aa2346dfb30ac49d81af79a2cb03a265a1191b722964b920a8e821bd65a47\",\r\n  \"dimensions\": [\r\n    1584,\r\n    672\r\n  ],\r\n  \"row_median_mask\": {\r\n    \"transparent\": 168294,\r\n    \"partial\": 583821,\r\n    \"opaque\": 312333,\r\n    \"transparent_fraction\": 0.1581,\r\n    \"bbox\": [\r\n      0,\r\n      0,\r\n      1583,\r\n      671\r\n    ]\r\n  },\r\n  \"neutral_luminance_mask\": {\r\n    \"transparent\": 815329,\r\n    \"partial\": 1782,\r\n    \"opaque\": 247337,\r\n    \"transparent_fraction\": 0.766,\r\n    \"bbox\": [\r\n      0,\r\n      23,\r\n      1583,\r\n      587\r\n    ]\r\n  },\r\n  \"method\": \"panel 1 source; panel 2 old row-median; panel 3 neutral light-grey removal: spread<=26, luminance>=145 transparent, 100..145 feathered; dark text and saturated green/yellow retained\",\r\n  \"preview\": {\r\n    \"size\": 38609,\r\n    \"base64_length\": 51480\r\n  }\r\n}\r\n",
+    "stderr": "",
+    "duration_sec": 9.451,
+    "files": [],
+    "files_skipped": [],
+    "job": "51d88916656849d28f43f73dc2d2fee2"
+  }
+}

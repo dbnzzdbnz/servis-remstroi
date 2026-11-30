@@ -1,0 +1,6 @@
+{
+  "job_id": "e1d3c5a7b9f24680a4c6e8f2b1d73594",
+  "status": "error",
+  "error": "ValueError(\"could not convert string to float: '0 0 100 100'\")",
+  "traceback": "Traceback (most recent call last):\n  File \"C:\\Users\\dbnzd\\AppData\\Local\\Temp\\sandbox_hb8b6kfs\\task.py\", line 39, in <module>\n    nums=[float(x) for x in re.split(r\"[\\\\s,]+\",vb.group(1).strip())]\n          ~~~~~^^^\nValueError: could not convert string to float: '0 0 100 100'\n"
+}

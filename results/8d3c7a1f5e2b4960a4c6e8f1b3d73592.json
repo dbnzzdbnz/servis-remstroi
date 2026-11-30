@@ -1,0 +1,82 @@
+{
+  "schema": "chat-cloud-result/v2",
+  "job_id": "8d3c7a1f5e2b4960a4c6e8f1b3d73592",
+  "stream_id": "stream_22036b923f",
+  "stream_name": "ОТ ФУНДАМЕНТА ДА КРОВЛИ",
+  "repository": "dbnzzdbnz/servis-remstroi",
+  "branch": "main",
+  "status": "completed",
+  "local_sandbox_job_id": "d2ebefe9d97e4922b5363d4576d17275",
+  "duration_seconds": 32.623,
+  "started_at": "2026-11-30T21:38:02Z",
+  "finished_at": "2026-11-30T21:38:02Z",
+  "source_sha": "50e5be74525df42425be4c887b0b067f80b9bb9b",
+  "input_files": [],
+  "output_files": [
+    {
+      "name": "benefits-desktop.png",
+      "path": "artifacts/8d3c7a1f5e2b4960a4c6e8f1b3d73592/benefits-desktop.png",
+      "size": 1223604,
+      "sha256": "44d1f5bbb6a7f24492c5b4515a9cada1df64134dfdf30a4941c44ec554406d15"
+    },
+    {
+      "name": "benefits-mobile.png",
+      "path": "artifacts/8d3c7a1f5e2b4960a4c6e8f1b3d73592/benefits-mobile.png",
+      "size": 415004,
+      "sha256": "1f40dd7770d29a2c556a9e847eba32a5bb2652ae3c83f1cd870c9e219e9c89af"
+    },
+    {
+      "name": "benefits-ornament.svg",
+      "path": "artifacts/8d3c7a1f5e2b4960a4c6e8f1b3d73592/benefits-ornament.svg",
+      "size": 982,
+      "sha256": "651bfbe255e098a8f7fc93da566bd97fc2af7997097b74b5a255e77504bf0684"
+    },
+    {
+      "name": "benefits-quality.svg",
+      "path": "artifacts/8d3c7a1f5e2b4960a4c6e8f1b3d73592/benefits-quality.svg",
+      "size": 2103,
+      "sha256": "5b14bc832c0f98bc8f796ee2d8ac682a10d00059c0059502924845468d813cb4"
+    },
+    {
+      "name": "implementation_report.json",
+      "path": "artifacts/8d3c7a1f5e2b4960a4c6e8f1b3d73592/implementation_report.json",
+      "size": 6349,
+      "sha256": "cc3bce4ac6b387217be87468edd7b5809318033a5f91d04ff52a7d74ab45d9c3"
+    },
+    {
+      "name": "index_after.html",
+      "path": "artifacts/8d3c7a1f5e2b4960a4c6e8f1b3d73592/index_after.html",
+      "size": 85795,
+      "sha256": "25571b7c11545c0a0b6740a4e13363af2d3ad1dd5a89ce23ce66b69f6b83c030"
+    },
+    {
+      "name": "index_before.html",
+      "path": "artifacts/8d3c7a1f5e2b4960a4c6e8f1b3d73592/index_before.html",
+      "size": 75520,
+      "sha256": "b8eb5c11340ca30960fb9ea17a6a218a035c04bba2d16e125eb3d4935ef8e46c"
+    },
+    {
+      "name": "index_readback.html",
+      "path": "artifacts/8d3c7a1f5e2b4960a4c6e8f1b3d73592/index_readback.html",
+      "size": 85795,
+      "sha256": "25571b7c11545c0a0b6740a4e13363af2d3ad1dd5a89ce23ce66b69f6b83c030"
+    },
+    {
+      "name": "site_capabilities.json",
+      "path": "artifacts/8d3c7a1f5e2b4960a4c6e8f1b3d73592/site_capabilities.json",
+      "size": 1088,
+      "sha256": "873642b590e49edb9ee2b142fd765acefe26e9e7ac308058c971a416d66a4665"
+    }
+  ],
+  "output_warnings": [],
+  "report": {
+    "status": "ok",
+    "exit_code": 0,
+    "stdout": "{\r\n  \"job_id\": \"8d3c7a1f5e2b4960a4c6e8f1b3d73592\",\r\n  \"status\": \"completed\",\r\n  \"changes\": [\r\n    \"В модальном окне установлено другое тематическое фото деревянного дома; важная область изображения смещена в кадре вправо.\"\r\n  ],\r\n  \"warnings\": [],\r\n  \"before\": {\r\n    \"bytes\": 75520,\r\n    \"sha256\": \"b8eb5c11340ca30960fb9ea17a6a218a035c04bba2d16e125eb3d4935ef8e46c\",\r\n    \"read\": \"{'path': 'C:\\\\\\\\Users\\\\\\\\dbnzd\\\\\\\\OneDrive\\\\\\\\Рабочий стол\\\\\\\\CloudAgent_4\\\\\\\\jobs\\\\\\\\streams\\\\\\\\stream_22036b923f\\\\\\\\8d3c7a1f5e2b4960a4c6e8f1b3d73592\\\\\\\\output\\\\\\\\index_before.html', 'bytes': 75520, 'sha256': 'b8eb5c11340ca30960fb9ea17a6a218a035c04bba2d16e125eb3d4935ef8e46c', 'resumed': False}\"\r\n  },\r\n  \"checks_before_write\": {\r\n    \"photo changed\": true,\r\n    \"new benefits heading\": true,\r\n    \"four cards\": true,\r\n    \"four svg icons\": true,\r\n    \"quality image\": true,\r\n    \"ornament background\": true,\r\n    \"gap rule\": true,\r\n    \"glass background\": true,\r\n    \"same blur\": true,\r\n    \"modal and form remain\": true,\r\n    \"sticky header remains\": true\r\n  },\r\n  \"asset_writes\": [\r\n    {\r\n      \"path\": \"benefits-quality.svg\",\r\n      \"overwrite\": false,\r\n      \"result\": \"{'upload_id': 'f9e14a6d77ae14d67d3b4541afee93fd', 'path': 'benefits-quality.svg', 'bytes': 2103, 'sha256': '5b14bc832c0f98bc8f796ee2d8ac682a10d00059c0059502924845468d813cb4', 'backup': None, 'committed': True}\"\r\n    },\r\n    {\r\n      \"path\": \"benefits-ornament.svg\",\r\n      \"overwrite\": false,\r\n      \"result\": \"{'upload_id': 'b56ab54de51510ce0a3d4a1c7dfd04f7', 'path': 'benefits-ornament.svg', 'bytes': 982, 'sha256': '651bfbe255e098a8f7fc93da566bd97fc2af7997097b74b5a255e77504bf0684', 'backup': None, 'committed': True}\"\r\n    }\r\n  ],\r\n  \"index_write\": \"{'upload_id': '58c8e1c69003c95a31f8ac549ebd3830', 'path': 'index.html', 'bytes': 85795, 'sha256': '25571b7c11545c0a0b6740a4e13363af2d3ad1dd5a89ce23ce66b69f6b83c030', 'backup': {'schema': 'cloud-agent-site-file-backup/v1', 'remote_path': 'index.html', 'backup_path': 'C:\\\\\\\\Users\\\\\\\\dbnzd\\\\\\\\OneDrive\\\\\\\\Рабочий стол\\\\\\\\CloudAgent_4\\\\\\\\backups\\\\\\\\site_files\\\\\\\\20261130T213732391655Z-f670e7\\\\\\\\index.html.bak', 'created_at': '2026-11-30T21:37:32.884767+00:00', 'size_bytes': 75520, 'sha256': 'b8eb5c11340ca30960fb9ea17a6a218a035c04bba2d16e125eb3d4935ef8e46c'}, 'committed': True}\",\r\n  \"after\": {\r\n    \"bytes\": 85795,\r\n    \"sha256\": \"25571b7c11545c0a0b6740a4e13363af2d3ad1dd5a89ce23ce66b69f6b83c030\",\r\n    \"matches_staged\": true,\r\n    \"readback\": \"{'path': 'C:\\\\\\\\Users\\\\\\\\dbnzd\\\\\\\\OneDrive\\\\\\\\Рабочий стол\\\\\\\\CloudAgent_4\\\\\\\\jobs\\\\\\\\streams\\\\\\\\stream_22036b923f\\\\\\\\8d3c7a1f5e2b4960a4c6e8f1b3d73592\\\\\\\\output\\\\\\\\index_readback.html', 'bytes': 85795, 'sha256': '25571b7c11545c0a0b6740a4e13363af2d3ad1dd5a89ce23ce66b69f6b83c030', 'resumed': False}\"\r\n  },\r\n  \"backups\": \"[{'schema': 'cloud-agent-site-file-backup/v1', 'remote_path': 'index.html', 'backup_path': 'C:\\\\\\\\Users\\\\\\\\dbnzd\\\\\\\\OneDrive\\\\\\\\Рабочий стол\\\\\\\\CloudAgent_4\\\\\\\\backups\\\\\\\\site_files\\\\\\\\20261130T213732391655Z-f670e7\\\\\\\\index.html.bak', 'created_at': '2026-11-30T21:37:32.884767+00:00', 'size_bytes': 75520, 'sha256': 'b8eb5c11340ca30960fb9ea17a6a218a035c04bba2d16e125eb3d4935ef8e46c', 'verified': True}, {'schema': 'cloud-agent-site-file-backup/v1', 'remote_path': 'sitemap.xml', 'backup_path': 'C:\\\\\\\\Users\\\\\\\\dbnzd\\\\\\\\OneDrive\\\\\\\\Рабочий стол\\\\\\\\CloudAgent_4\\\\\\\\backups\\\\\\\\site_files\\\\\\\\20261130T213508329638Z-c2fdc2\\\\\\\\sitemap.xml.bak', 'created_at': '2026-11-30T21:35:08.865925+00:00', 'size_bytes': 1227, 'sha256': '273e621d15121c93f5128344174b871e8742f0e45468a344dcc73dd16f13cb38', 'verified': True}, {'schema': 'cloud-agent-site-file-backup/v1', 'remote_path': 'site-page-router.php', 'backup_path': 'C:\\\\\\\\Users\\\\\\\\dbnzd\\\\\\\\OneDrive\\\\\\\\Рабочий стол\\\\\\\\CloudAgent_4\\\\\\\\backups\\\\\\\\site_files\\\\\\\\20261130T213246939774Z-84078d\\\\\\\\site-page-router.php.bak', 'created_at': '2026-11-30T21:32:47.796437+00:00', 'size_bytes': 182706, 'sha256': 'c1b19b99a6bc2672ef7e662db608d5576a8fdf787ae5f606d8d9c799118b4f75', 'verified': True}, {'schema': 'cloud-agent-site-file-backup/v1', 'remote_path': 'sitemap.xml', 'backup_path': 'C:\\\\\\\\Users\\\\\\\\dbnzd\\\\\\\\OneDrive\\\\\\\\Рабочий стол\\\\\\\\CloudAgent_4\\\\\\\\backups\\\\\\\\site_files\\\\\\\\20261130T211025273074Z-a495f1\\\\\\\\sitemap.xml.bak', 'created_at': '2026-11-30T21:10:25.670468+00:00', 'size_bytes': 1090, 'sha256': 'b43cba266de3c36c0bba8937309c1d24761eac7c933e748ba31d6004e87eaba8', 'verified': True}, {'schema': 'cloud-agent-site-file-backup/v1', 'remote_path': 'site-page-router.php', 'backup_path': 'C:\\\\\\\\Users\\\\\\\\dbnzd\\\\\\\\OneDrive\\\\\\\\Рабочий стол\\\\\\\\CloudAgent_4\\\\\\\\backups\\\\\\\\site_files\\\\\\\\20261130T210825460618Z-19a78b\\\\\\\\site-page-router.php.bak', 'created_at': '2026-11-30T21:08:26.030078+00:00', 'size_bytes': 164406, 'sha256': '886232fcd2ef5431f7f783fabb67e8a9613362e99f625f9f247aeba2bcbff3d0', 'verified': True}, {'schema': 'cloud-agent-site-file-backup/v1', 'remote_path': 'index.html', 'backup_path': 'C:\\\\\\\\Users\\\\\\\\dbnzd\\\\\\\\OneDrive\\\\\\\\Рабочий стол\\\\\\\\CloudAgent_4\\\\\\\\backups\\\\\\\\site_files\\\\\\\\20261130T210417979205Z-869f5b\\\\\\\\index.html.bak', 'created_at': '2026\",\r\n  \"live_site_url\": \"https://servis-remstroi.ru/\",\r\n  \"browser_qa\": {\r\n    \"modal_photo\": {\r\n      \"height\": 1024,\r\n      \"loaded\": true,\r\n      \"src\": \"servis-hero-house-hq.png\",\r\n      \"width\": 1536\r\n    },\r\n    \"quality_badge\": {\r\n      \"loaded\": true,\r\n      \"src\": \"benefits-quality.svg\",\r\n      \"width\": 360\r\n    },\r\n    \"background_image\": \"radial-gradient(circle at 18% 0%, rgba(211, 177, 103, 0.13), rgba(0, 0, 0, 0) 30%), linear-gradient(112deg, rgba(7, 38, 23, 0.97) 0%, rgba(13, 57, 34, 0.91) 52%, rgba(8, 38, 24, 0.87) 100%), url(\\\"https://servis-remstroi.ru/benefits-ornament.svg\\\")\",\r\n    \"benefits_margin_top\": \"46px\",\r\n    \"benefit_cards\": 4,\r\n    \"glass_top\": {\r\n      \"background\": \"rgba(255, 255, 255, 0.62)\",\r\n      \"blur\": \"blur(20px) saturate(1.55)\"\r\n    },\r\n    \"glass_sticky\": {\r\n      \"background\": \"rgba(255, 255, 255, 0.62)\",\r\n      \"blur\": \"blur(20px) saturate(1.55)\",\r\n      \"sticky\": true\r\n    },\r\n    \"glass_unchanged\": true,\r\n    \"desktop_overflow\": false,\r\n    \"mobile_overflow\": false,\r\n    \"mobile_grid\": \"461px\"\r\n  }\r\n}\r\n",
+    "stderr": "",
+    "duration_sec": 22.237,
+    "files": [],
+    "files_skipped": [],
+    "job": "d2ebefe9d97e4922b5363d4576d17275"
+  }
+}

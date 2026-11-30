@@ -1,0 +1,100 @@
+{
+  "schema": "chat-cloud-result/v2",
+  "job_id": "a3c4f9b72d1e4a6c8f5b0d3e7a9c1f24",
+  "stream_id": "stream_22036b923f",
+  "stream_name": "ОТ ФУНДАМЕНТА ДА КРОВЛИ",
+  "repository": "dbnzzdbnz/servis-remstroi",
+  "branch": "main",
+  "status": "completed",
+  "local_sandbox_job_id": "f5bd63fd0530461b9a999d37b25c8bf6",
+  "duration_seconds": 60.744,
+  "started_at": "2026-11-30T19:44:13Z",
+  "finished_at": "2026-11-30T19:44:13Z",
+  "source_sha": "5b763628a0bc338c1d9e00623f22bd6a7e78588c",
+  "input_files": [],
+  "output_files": [
+    {
+      "name": "deployment-report.json",
+      "path": "artifacts/a3c4f9b72d1e4a6c8f5b0d3e7a9c1f24/deployment-report.json",
+      "size": 7941,
+      "sha256": "81c305d546f9303bf987e501a65e419a029a45babb18e59ff2218fc5c5d64b47"
+    },
+    {
+      "name": "final-index.html",
+      "path": "artifacts/a3c4f9b72d1e4a6c8f5b0d3e7a9c1f24/final-index.html",
+      "size": 72750,
+      "sha256": "d9d3cc50612a3f2f34ca637d98e38033d5ae8d4f265318a68480534633aeff38"
+    },
+    {
+      "name": "max-brandbook.zip",
+      "path": "artifacts/a3c4f9b72d1e4a6c8f5b0d3e7a9c1f24/max-brandbook.zip",
+      "size": 203400,
+      "sha256": "e4423f4fe392a06c51a5c4fd84df7d1294e83c2ebd390183a7869f4fa60d84ce"
+    },
+    {
+      "name": "qa-desktop-drawer.png",
+      "path": "artifacts/a3c4f9b72d1e4a6c8f5b0d3e7a9c1f24/qa-desktop-drawer.png",
+      "size": 724891,
+      "sha256": "1e1f6d90554e8e8e4981160c91cd5ad0220f417e3f7f292617fc4fad7054842b"
+    },
+    {
+      "name": "qa-desktop-initial.png",
+      "path": "artifacts/a3c4f9b72d1e4a6c8f5b0d3e7a9c1f24/qa-desktop-initial.png",
+      "size": 1814527,
+      "sha256": "cfd966f8164fa46beac5cc34b6d2142146efe4978888497d6c60ef10d1b5d7e1"
+    },
+    {
+      "name": "qa-desktop-modal.png",
+      "path": "artifacts/a3c4f9b72d1e4a6c8f5b0d3e7a9c1f24/qa-desktop-modal.png",
+      "size": 812022,
+      "sha256": "91936c1151272a5adaa48c5bacf8f3ec1d793c3e7c7309c44bbbb5b38b2eb6f9"
+    },
+    {
+      "name": "qa-mobile-drawer.png",
+      "path": "artifacts/a3c4f9b72d1e4a6c8f5b0d3e7a9c1f24/qa-mobile-drawer.png",
+      "size": 203429,
+      "sha256": "816ed837a4877a170e926147c6d51b457b8aca0ea7f14b3b264c1391d0858da4"
+    },
+    {
+      "name": "qa-mobile-initial.png",
+      "path": "artifacts/a3c4f9b72d1e4a6c8f5b0d3e7a9c1f24/qa-mobile-initial.png",
+      "size": 475270,
+      "sha256": "e605cee36b81c6fb1e6d6de5bfcbee29ea45aa3def5f99170eae1a5e18a5dc20"
+    },
+    {
+      "name": "social-max.svg",
+      "path": "artifacts/a3c4f9b72d1e4a6c8f5b0d3e7a9c1f24/social-max.svg",
+      "size": 74361,
+      "sha256": "d4b2e0b0e0f5c2f20420c25c8ed4afef0170958dd66489681ea8e4ad6514e783"
+    },
+    {
+      "name": "social-whatsapp.svg",
+      "path": "artifacts/a3c4f9b72d1e4a6c8f5b0d3e7a9c1f24/social-whatsapp.svg",
+      "size": 1181,
+      "sha256": "55ea1984bfc4a1dc3348f625323f1b9229b94c5f3e2d3f712e8e500eff996c9b"
+    },
+    {
+      "name": "source-index.html",
+      "path": "artifacts/a3c4f9b72d1e4a6c8f5b0d3e7a9c1f24/source-index.html",
+      "size": 43464,
+      "sha256": "22dfe8e20805eff06d69eddbc80c1429e82fa6c6e277a497f53e25bc096cd9cc"
+    },
+    {
+      "name": "whatsapp-brand-assets.zip",
+      "path": "artifacts/a3c4f9b72d1e4a6c8f5b0d3e7a9c1f24/whatsapp-brand-assets.zip",
+      "size": 10583456,
+      "sha256": "31cd2eaacb0abfd3640e51cb807c21dafba872e3aff8e520ff20ee6a1b01498f"
+    }
+  ],
+  "output_warnings": [],
+  "report": {
+    "status": "ok",
+    "exit_code": 0,
+    "stdout": "{\r\n  \"job_id\": \"a3c4f9b72d1e4a6c8f5b0d3e7a9c1f24\",\r\n  \"status\": \"completed\",\r\n  \"site_url\": \"https://servis-remstroi.ru/\",\r\n  \"assets\": {\r\n    \"max\": {\r\n      \"source\": \"https://st.max.ru/brandbook/max-full-colored-w.zip\",\r\n      \"archive_bytes\": 203400,\r\n      \"selected_file\": \"Max full colored w.svg\",\r\n      \"installed\": {\r\n        \"path\": \"social-max.svg\",\r\n        \"overwrite\": false,\r\n        \"write_result\": {\r\n          \"upload_id\": \"35ab4e6876531b5e514a9a457ff6db90\",\r\n          \"path\": \"social-max.svg\",\r\n          \"bytes\": 74361,\r\n          \"sha256\": \"d4b2e0b0e0f5c2f20420c25c8ed4afef0170958dd66489681ea8e4ad6514e783\",\r\n          \"backup\": null,\r\n          \"committed\": true\r\n        },\r\n        \"sha256\": \"d4b2e0b0e0f5c2f20420c25c8ed4afef0170958dd66489681ea8e4ad6514e783\"\r\n      }\r\n    },\r\n    \"whatsapp\": {\r\n      \"source_page\": \"https://www.meta.com/brand/resources/whatsapp/whatsapp-brand/\",\r\n      \"archive_url\": \"https://scontent-fra3-1.xx.fbcdn.net/v/t39.8562-6/746629803_1051972883983037_89334403037226259_n.zip/WhatsApp-Brand-Resource-Center.zip\",\r\n      \"archive_bytes\": 10583456,\r\n      \"svg_files_found\": [\r\n        \"Brand Resource Center Page Downloads/03_Stacked/01_Digital RGB/03_SVG/Digital_Stacked_White_RGB_2026.svg\",\r\n        \"Brand Resource Center Page Downloads/02_Inline/02_Print CMYK/02_SVG/Print_Inline_White_CMYK_2026.svg\",\r\n        \"Brand Resource Center Page Downloads/02_Inline/01_Digital RGB/03_SVG/Digital_Inline_Black_RGB_2026.svg\",\r\n        \"Brand Resource Center Page Downloads/03_Stacked/01_Digital RGB/03_SVG/Digital_Stacked_Green_RGB_2026.svg\",\r\n        \"Brand Resource Center Page Downloads/03_Stacked/02_Print CMYK/02_SVG/Print_Stacked_Green_CMYK_2026.svg\",\r\n        \"Brand Resource Center Page Downloads/01_Glyph/02_Print CMYK/02_SVG/Print_Glyph_Green_CMYK_2026.svg\",\r\n        \"Brand Resource Center Page Downloads/02_Inline/01_Digital RGB/03_SVG/Digital_Inline_Green_RGB_2026.svg\",\r\n        \"Brand Resource Center Page Downloads/01_Glyph/01_Digital RGB/03_SVG/Digital_Glyph_Black_RGB_2026.svg\",\r\n        \"Brand Resource Center Page Downloads/01_Glyph/01_Digital RGB/03_SVG/Digital_Glyph_Green_RGB_2026.svg\",\r\n        \"Brand Resource Center Page Downloads/01_Glyph/02_Print CMYK/02_SVG/Print_Glyph_White_CMYK_2026.svg\",\r\n        \"Brand Resource Center Page Downloads/02_Inline/02_Print CMYK/02_SVG/Print_Inline_Black_CMYK_2026.svg\",\r\n        \"Brand Resource Center Page Downloads/01_Glyph/02_Print CMYK/02_SVG/Print_Glyph_Black_CMYK_2026.svg\",\r\n        \"Brand Resource Center Page Downloads/01_Glyph/01_Digital RGB/03_SVG/Digital_Glyph_White_RGB_2026.svg\",\r\n        \"Brand Resource Center Page Downloads/03_Stacked/02_Print CMYK/02_SVG/Print_Stacked_White_CMYK_2026.svg\",\r\n        \"Brand Resource Center Page Downloads/02_Inline/01_Digital RGB/03_SVG/Digital_Inline_White_RGB_2026.svg\",\r\n        \"Brand Resource Center Page Downloads/03_Stacked/01_Digital RGB/03_SVG/Digital_Stacked_Black_RGB_2026.svg\",\r\n        \"Brand Resource Center Page Downloads/03_Stacked/02_Print CMYK/02_SVG/Print_Stacked_Black_CMYK_2026.svg\",\r\n        \"Brand Resource Center Page Downloads/02_Inline/02_Print CMYK/02_SVG/Print_Inline_Green_CMYK_2026.svg\"\r\n      ],\r\n      \"selected_file\": \"Brand Resource Center Page Downloads/01_Glyph/02_Print CMYK/02_SVG/Print_Glyph_Green_CMYK_2026.svg\",\r\n      \"installed\": {\r\n        \"path\": \"social-whatsapp.svg\",\r\n        \"overwrite\": false,\r\n        \"write_result\": {\r\n          \"upload_id\": \"dcc77d3d521613f1eec55cd0d41caccc\",\r\n          \"path\": \"social-whatsapp.svg\",\r\n          \"bytes\": 1181,\r\n          \"sha256\": \"55ea1984bfc4a1dc3348f625323f1b9229b94c5f3e2d3f712e8e500eff996c9b\",\r\n          \"backup\": null,\r\n          \"committed\": true\r\n        },\r\n        \"sha256\": \"55ea1984bfc4a1dc3348f625323f1b9229b94c5f3e2d3f712e8e500eff996c9b\"\r\n      }\r\n    }\r\n  },\r\n  \"deployment\": {\r\n    \"read_result\": {\r\n      \"path\": \"C:\\\\Users\\\\dbnzd\\\\OneDrive\\\\Рабочий стол\\\\CloudAgent_4\\\\jobs\\\\streams\\\\stream_22036b923f\\\\a3c4f9b72d1e4a6c8f5b0d3e7a9c1f24\\\\output\\\\source-index.html\",\r\n      \"bytes\": 43464,\r\n      \"sha256\": \"22dfe8e20805eff06d69eddbc80c1429e82fa6c6e277a497f53e25bc096cd9cc\",\r\n      \"resumed\": false\r\n    },\r\n    \"before_hash\": {\r\n      \"path\": \"index.html\",\r\n      \"size\": 43464,\r\n      \"sha256\": \"22dfe8e20805eff06d69eddbc80c1429e82fa6c6e277a497f53e25bc096cd9cc\"\r\n    },\r\n    \"write_result\": {\r\n      \"upload_id\": \"b2475a43162714b97a0c490bce52fc1a\",\r\n      \"path\": \"index.html\",\r\n      \"bytes\": 72750,\r\n      \"sha256\": \"d9d3cc50612a3f2f34ca637d98e38033d5ae8d4f265318a68480534633aeff38\",\r\n      \"backup\": {\r\n        \"schema\": \"cloud-agent-site-file-backup/v1\",\r\n        \"remote_path\": \"index.html\",\r\n        \"backup_path\": \"C:\\\\Users\\\\dbnzd\\\\OneDrive\\\\Рабочий стол\\\\CloudAgent_4\\\\backups\\\\site_files\\\\20261130T194323024590Z-945162\\\\index.html.bak\",\r\n        \"created_at\": \"2026-11-30T19:43:23.510365+00:00\",\r\n        \"size_bytes\": 43464,\r\n        \"sha256\": \"22dfe8e20805eff06d69eddbc80c1429e82fa6c6e277a497f53e25bc096cd9cc\"\r\n      },\r\n      \"committed\": true\r\n    },\r\n    \"staged_sha256\": \"d9d3cc50612a3f2f34ca637d98e38033d5ae8d4f265318a68480534633aeff38\",\r\n    \"post_write_hash\": {\r\n      \"path\": \"index.html\",\r\n      \"size\": 72750,\r\n      \"sha256\": \"d9d3cc50612a3f2f34ca637d98e38033d5ae8d4f265318a68480534633aeff38\"\r\n    },\r\n    \"index_bytes\": 72750,\r\n    \"phone_links\": [\r\n      \"tel:+79152925564\",\r\n      \"tel:+79152925564\",\r\n      \"tel:+79152925564\",\r\n      \"tel:+79152925564\",\r\n      \"tel:+79152925564\"\r\n    ],\r\n    \"mail_links\": [\r\n      \"mailto:5954399@mail.ru\",\r\n      \"mailto:5954399@mail.ru\",\r\n      \"mailto:5954399@mail.ru\"\r\n    ],\r\n    \"form_count\": 1,\r\n    \"old_phone_occurrences\": 0\r\n  },\r\n  \"qa\": {\r\n    \"desktop_initial\": {\r\n      \"bodyWidth\": 1403,\r\n      \"formCount\": 1,\r\n      \"headerText\": \"Услуги\\nПреимущества\\nЭтапы\\nНаши работы\\nОтзывы\\nКонтакты\\n8 (915) 292-55-64\\nМосква и Подмосковье\\nОбратный звонок\",\r\n      \"maxLogo\": true,\r\n      \"navHoverBackground\": \"rgba(255, 255, 255, 0.7)\",\r\n      \"phoneText\": \"8 (915) 292-55-64\\nМосква и Подмосковье\",\r\n      \"title\": \"Servis-Remstroi — ремонт и строительство от фундамента до кровли\",\r\n      \"viewportWidth\": 1418,\r\n      \"whatsappLogo\": true\r\n    },\r\n    \"drawer_open\": {\r\n      \"ariaHidden\": \"false\",\r\n      \"bodyScrollLocked\": \"hidden\",\r\n      \"email\": \"mailto:5954399@mail.ru\",\r\n      \"mapSrc\": \"https://yandex.ru/map-widget/v1/?ll=37.6176%2C55.7558&z=9&lang=ru_RU\",\r\n      \"mapTitle\": \"Карта Москвы и Московской области\",\r\n      \"open\": true,\r\n      \"phone\": \"8 (915) 292-55-64\"\r\n    },\r\n    \"callback_open\": {\r\n      \"agreementRequired\": true,\r\n      \"columns\": \"413.594px 526.406px\",\r\n      \"height\": 617,\r\n      \"image\": true,\r\n      \"phoneMask\": true,\r\n      \"submitText\": \"Открыть WhatsApp и отправить заявку\\n→\",\r\n      \"visible\": true,\r\n      \"width\": 940\r\n    },\r\n    \"phone_mask_result\": \"+7 (915) 292-55-64\",\r\n    \"sticky_down\": {\r\n      \"cls\": \"site-header is-sticky is-compact is-hidden\",\r\n      \"topVisible\": true,\r\n      \"y\": 734\r\n    },\r\n    \"sticky_up\": {\r\n      \"cls\": \"site-header is-sticky is-compact\",\r\n      \"innerHeight\": 84.28125,\r\n      \"y\": 340\r\n    },\r\n    \"mobile_initial\": {\r\n      \"bodyWidth\": 497,\r\n      \"brandWidth\": 112,\r\n      \"contactWidth\": 197.578125,\r\n      \"headerHeight\": 82,\r\n      \"headerWidth\": 497,\r\n      \"menuVisible\": true,\r\n      \"phoneVisible\": true,\r\n      \"viewportWidth\": 512\r\n    },\r\n    \"mobile_drawer_width\": 470,\r\n    \"mobile_menu_open\": true,\r\n    \"http\": {\r\n      \"status\": 200,\r\n      \"final_url\": \"https://servis-remstroi.ru/\",\r\n      \"bytes\": 72750,\r\n      \"has_contact_drawer\": true,\r\n      \"has_callback_form\": true,\r\n      \"has_target_phone\": true,\r\n      \"has_email\": true,\r\n      \"has_map\": true\r\n    }\r\n  }\r\n}\r\n",
+    "stderr": "",
+    "duration_sec": 41.858,
+    "files": [],
+    "files_skipped": [],
+    "job": "f5bd63fd0530461b9a999d37b25c8bf6"
+  }
+}

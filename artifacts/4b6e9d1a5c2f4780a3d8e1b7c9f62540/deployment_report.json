@@ -1,0 +1,18 @@
+{
+  "job_id": "4b6e9d1a5c2f4780a3d8e1b7c9f62540",
+  "status": "blocked_or_partial",
+  "writes": [],
+  "warnings": [],
+  "input_files": {
+    "servis-hero-house.png": {
+      "size": 3415998,
+      "sha256": "ab528dbe74e4f62357affb476d755fde8654d46fe40305af15c497a0f0864c7b"
+    },
+    "servis-logo-6.png": {
+      "size": 1053059,
+      "sha256": "0e9aa2346dfb30ac49d81af79a2cb03a265a1191b722964b920a8e821bd65a47"
+    }
+  },
+  "error": "No module named 'PIL'",
+  "traceback": "Traceback (most recent call last):\n  File \"C:\\Users\\dbnzd\\AppData\\Local\\Temp\\sandbox_twn8hvl_\\task.py\", line 94, in <module>\n    from PIL import Image\nModuleNotFoundError: No module named 'PIL'\n"
+}

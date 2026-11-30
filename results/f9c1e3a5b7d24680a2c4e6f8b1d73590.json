@@ -1,0 +1,41 @@
+{
+  "schema": "chat-cloud-result/v2",
+  "job_id": "f9c1e3a5b7d24680a2c4e6f8b1d73590",
+  "stream_id": "stream_22036b923f",
+  "stream_name": "ОТ ФУНДАМЕНТА ДА КРОВЛИ",
+  "repository": "dbnzzdbnz/servis-remstroi",
+  "branch": "main",
+  "status": "completed",
+  "local_sandbox_job_id": "d7da200258774b3b853aad9b9ad02e3a",
+  "duration_seconds": 8.614,
+  "started_at": "2026-11-30T18:18:05Z",
+  "finished_at": "2026-11-30T18:18:05Z",
+  "source_sha": "699604df119c112a67c8730a37881fcf7c0a57e1",
+  "input_files": [
+    {
+      "name": "service-terrace.png",
+      "size": 1479760,
+      "sha256": "367733d9ce4a4d72bcf29228facbddc6d5ab9b264ecd9f004555bbc5fa36263d",
+      "repository_path": "uploads/f9c1e3a5b7d24680a2c4e6f8b1d73590/service-terrace.png"
+    }
+  ],
+  "output_files": [
+    {
+      "name": "upload-report.json",
+      "path": "artifacts/f9c1e3a5b7d24680a2c4e6f8b1d73590/upload-report.json",
+      "size": 1693,
+      "sha256": "ac1e437496e6924136faa5c3014a833a24601e761097e24d16300d687b63c1e8"
+    }
+  ],
+  "output_warnings": [],
+  "report": {
+    "status": "ok",
+    "exit_code": 0,
+    "stdout": "{\r\n  \"job_id\": \"f9c1e3a5b7d24680a2c4e6f8b1d73590\",\r\n  \"status\": \"published\",\r\n  \"target\": \"service-terrace.png\",\r\n  \"capabilities\": {\r\n    \"handler_version\": \"2.4.1\",\r\n    \"api_version\": 2,\r\n    \"php_version\": \"8.5.13\",\r\n    \"sapi\": \"apache2handler\",\r\n    \"extensions\": {\r\n      \"pdo_drivers\": [\r\n        \"dblib\",\r\n        \"firebird\",\r\n        \"mysql\",\r\n        \"odbc\",\r\n        \"pgsql\",\r\n        \"sqlite\"\r\n      ],\r\n      \"zip\": true,\r\n      \"curl\": true,\r\n      \"mbstring\": true,\r\n      \"mysqli\": true\r\n    },\r\n    \"features\": {\r\n      \"pagination\": true,\r\n      \"recursive_inventory\": true,\r\n      \"inventory_snapshots\": true,\r\n      \"sha256\": true,\r\n      \"resumable_upload\": true,\r\n      \"backup_list_restore\": true,\r\n      \"zip_create\": true,\r\n      \"zip_list_test_extract\": true,\r\n      \"database\": false,\r\n      \"database_export\": false,\r\n      \"database_table_backups\": false,\r\n      \"database_write\": false,\r\n      \"database_group_restore\": false,\r\n      \"database_idempotency\": false\r\n    },\r\n    \"limits\": {\r\n      \"list_page_max\": 1000,\r\n      \"walk_page_max\": 500,\r\n      \"read_write_chunk_bytes\": 1048576,\r\n      \"upload_chunk_bytes\": 1048576,\r\n      \"walk_scan_max_entries\": 500000,\r\n      \"upload_session_max_age_seconds\": 86400,\r\n      \"inventory_snapshot_max_age_seconds\": 3600\r\n    }\r\n  },\r\n  \"target_exists\": false,\r\n  \"write_result\": {\r\n    \"upload_id\": \"1ce5337cd13ff156b6b584aff48a4eed\",\r\n    \"path\": \"service-terrace.png\",\r\n    \"bytes\": 1479760,\r\n    \"sha256\": \"367733d9ce4a4d72bcf29228facbddc6d5ab9b264ecd9f004555bbc5fa36263d\",\r\n    \"backup\": null,\r\n    \"committed\": true\r\n  },\r\n  \"remote_sha256\": \"367733d9ce4a4d72bcf29228facbddc6d5ab9b264ecd9f004555bbc5fa36263d\"\r\n}\r\n",
+    "stderr": "",
+    "duration_sec": 2.413,
+    "files": [],
+    "files_skipped": [],
+    "job": "d7da200258774b3b853aad9b9ad02e3a"
+  }
+}

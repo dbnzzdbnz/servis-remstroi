@@ -1,0 +1,34 @@
+{
+  "schema": "chat-cloud-result/v2",
+  "job_id": "6bc9e1d4a7f34c50a2b8d6e9f1c73540",
+  "stream_id": "stream_22036b923f",
+  "stream_name": "ОТ ФУНДАМЕНТА ДА КРОВЛИ",
+  "repository": "dbnzzdbnz/servis-remstroi",
+  "branch": "main",
+  "status": "completed",
+  "local_sandbox_job_id": "7d9d8487c4954315a4a36f5b45fcf4c0",
+  "duration_seconds": 5.606,
+  "started_at": "2026-11-30T17:44:23Z",
+  "finished_at": "2026-11-30T17:44:23Z",
+  "source_sha": "c27a8fd3664f095adc0623da690d0180dddb97d6",
+  "input_files": [],
+  "output_files": [
+    {
+      "name": "sbx_http_surface.json",
+      "path": "artifacts/6bc9e1d4a7f34c50a2b8d6e9f1c73540/sbx_http_surface.json",
+      "size": 1086,
+      "sha256": "930e8a03060f0381da4688d3f88dbe5416d56785d9558a6f67616c2e85fc0245"
+    }
+  ],
+  "output_warnings": [],
+  "report": {
+    "status": "ok",
+    "exit_code": 0,
+    "stdout": "{\r\n  \"http\": {\r\n    \"type\": \"<class 'function'>\",\r\n    \"attributes\": [],\r\n    \"callables\": {}\r\n  },\r\n  \"site\": {\r\n    \"type\": \"<class 'function'>\",\r\n    \"attributes\": [],\r\n    \"callables\": {}\r\n  },\r\n  \"php\": {\r\n    \"type\": \"<class 'function'>\",\r\n    \"attributes\": [],\r\n    \"callables\": {}\r\n  },\r\n  \"files\": {\r\n    \"type\": \"<class 'sbx._SiteFiles'>\",\r\n    \"attributes\": [\r\n      \"copy\",\r\n      \"delete\",\r\n      \"list\",\r\n      \"mkdir\",\r\n      \"move\",\r\n      \"ping\",\r\n      \"read_bytes\",\r\n      \"read_text\",\r\n      \"rmdir\",\r\n      \"stat\",\r\n      \"write\"\r\n    ],\r\n    \"callables\": {\r\n      \"copy\": \"(path, destination, create_parents=True)\",\r\n      \"delete\": \"(path)\",\r\n      \"list\": \"(path='', limit=200)\",\r\n      \"mkdir\": \"(path, parents=True)\",\r\n      \"move\": \"(path, destination, create_parents=True)\",\r\n      \"ping\": \"()\",\r\n      \"read_bytes\": \"(path, offset=0, limit=98304)\",\r\n      \"read_text\": \"(path, offset=0, limit=98304, encoding='utf-8', errors='strict')\",\r\n      \"rmdir\": \"(path)\",\r\n      \"stat\": \"(path)\",\r\n      \"write\": \"(path, content, create_parents=True)\"\r\n    }\r\n  }\r\n}\r\n",
+    "stderr": "",
+    "duration_sec": 0.471,
+    "files": [],
+    "files_skipped": [],
+    "job": "7d9d8487c4954315a4a36f5b45fcf4c0"
+  }
+}

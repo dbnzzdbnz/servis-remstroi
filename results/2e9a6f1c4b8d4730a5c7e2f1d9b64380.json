@@ -1,0 +1,37 @@
+{
+  "schema": "chat-cloud-result/v2",
+  "job_id": "2e9a6f1c4b8d4730a5c7e2f1d9b64380",
+  "stream_id": "stream_22036b923f",
+  "stream_name": "ОТ ФУНДАМЕНТА ДА КРОВЛИ",
+  "agent_id": "crazyrouter-image",
+  "agent_name": "Специалист по изображениям — Crazyrouter",
+  "agent_role": "Генерация, создание и редактирование изображений",
+  "repository": "dbnzzdbnz/servis-remstroi",
+  "branch": "main",
+  "status": "completed",
+  "local_sandbox_job_id": "dd496794601349ea93cad8f6f115276e",
+  "duration_seconds": 46.131,
+  "started_at": "2026-11-30T17:38:33Z",
+  "finished_at": "2026-11-30T17:38:33Z",
+  "source_sha": "8e93755427f288e7d6609aae722a124f54e92e46",
+  "input_files": [],
+  "output_files": [
+    {
+      "name": "crazyrouter_gpt-image-2-5-sunburst_01.png",
+      "path": "artifacts/2e9a6f1c4b8d4730a5c7e2f1d9b64380/crazyrouter_gpt-image-2-5-sunburst_01.png",
+      "size": 2153531,
+      "sha256": "ebfe8fbd571c35935a42a8a6b81bbfbf1d06942b83656e02991f9ff886fdda30"
+    }
+  ],
+  "output_warnings": [],
+  "report": {
+    "status": "ok",
+    "exit_code": 0,
+    "stdout": "{\"agent_result\":{\"status\":\"completed\",\"service\":\"Crazyrouter\",\"operation\":\"generate\",\"model\":\"gpt-image-2.5-sunburst\",\"requested_count\":1,\"saved_count\":1,\"files\":[{\"name\":\"crazyrouter_gpt-image-2-5-sunburst_01.png\",\"size_bytes\":2153531,\"revised_prompt\":\"\"}],\"billing_note\":\"Запрос тарифицируется Crazyrouter по правилам выбранной модели.\"}}\r\n",
+    "stderr": "",
+    "duration_sec": 38.438,
+    "files": [],
+    "files_skipped": [],
+    "job": "dd496794601349ea93cad8f6f115276e"
+  }
+}

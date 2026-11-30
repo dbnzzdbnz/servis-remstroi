@@ -1,0 +1,34 @@
+{
+  "schema": "chat-cloud-result/v2",
+  "job_id": "d2e8a4c6f1b34790a5c2e9f8b1d73564",
+  "stream_id": "stream_22036b923f",
+  "stream_name": "ОТ ФУНДАМЕНТА ДА КРОВЛИ",
+  "repository": "dbnzzdbnz/servis-remstroi",
+  "branch": "main",
+  "status": "completed",
+  "local_sandbox_job_id": "04ed6a783023436aaccccb8121ebc246",
+  "duration_seconds": 6.518,
+  "started_at": "2026-11-30T21:28:23Z",
+  "finished_at": "2026-11-30T21:28:23Z",
+  "source_sha": "025598e0ebebca7aded145e7d0a7354ef2442b59",
+  "input_files": [],
+  "output_files": [
+    {
+      "name": "probe_report.json",
+      "path": "artifacts/d2e8a4c6f1b34790a5c2e9f8b1d73564/probe_report.json",
+      "size": 1444,
+      "sha256": "ecf172396026bee632168862d72e83b46b379b08578c165ab39575a1dfc22550"
+    }
+  ],
+  "output_warnings": [],
+  "report": {
+    "status": "ok",
+    "exit_code": 0,
+    "stdout": "{\r\n  \"stream_root\": \"C:\\\\Users\\\\dbnzd\\\\OneDrive\\\\Рабочий стол\\\\CloudAgent_4\\\\jobs\\\\streams\\\\stream_22036b923f\",\r\n  \"files\": {\r\n    \"modal_photo\": {\r\n      \"candidates\": [\r\n        \"C:\\\\Users\\\\dbnzd\\\\OneDrive\\\\Рабочий стол\\\\CloudAgent_4\\\\jobs\\\\streams\\\\stream_22036b923f\\\\14a8e7c2d6f14b90a3c5e1f7b9d24680\\\\output\\\\crazyrouter_gpt-image-2_01.png\",\r\n        \"C:\\\\Users\\\\dbnzd\\\\OneDrive\\\\Рабочий стол\\\\CloudAgent_4\\\\jobs\\\\streams\\\\stream_22036b923f\\\\14a8e7c2d6f14b90a3c5e1f7b9d24680\\\\crazyrouter_gpt-image-2_01.png\",\r\n        \"C:\\\\Users\\\\dbnzd\\\\OneDrive\\\\Рабочий стол\\\\CloudAgent_4\\\\jobs\\\\streams\\\\stream_22036b923f\\\\artifacts\\\\14a8e7c2d6f14b90a3c5e1f7b9d24680\\\\crazyrouter_gpt-image-2_01.png\"\r\n      ],\r\n      \"found\": null\r\n    },\r\n    \"benefits_badge\": {\r\n      \"candidates\": [\r\n        \"C:\\\\Users\\\\dbnzd\\\\OneDrive\\\\Рабочий стол\\\\CloudAgent_4\\\\jobs\\\\streams\\\\stream_22036b923f\\\\3c5e8a1d9f724b60a4d6e8f2b1c73590\\\\output\\\\crazyrouter_gpt-image-2_01.png\",\r\n        \"C:\\\\Users\\\\dbnzd\\\\OneDrive\\\\Рабочий стол\\\\CloudAgent_4\\\\jobs\\\\streams\\\\stream_22036b923f\\\\3c5e8a1d9f724b60a4d6e8f2b1c73590\\\\crazyrouter_gpt-image-2_01.png\",\r\n        \"C:\\\\Users\\\\dbnzd\\\\OneDrive\\\\Рабочий стол\\\\CloudAgent_4\\\\jobs\\\\streams\\\\stream_22036b923f\\\\artifacts\\\\3c5e8a1d9f724b60a4d6e8f2b1c73590\\\\crazyrouter_gpt-image-2_01.png\"\r\n      ],\r\n      \"found\": null\r\n    }\r\n  },\r\n  \"status\": \"completed\"\r\n}\r\n",
+    "stderr": "",
+    "duration_sec": 0.332,
+    "files": [],
+    "files_skipped": [],
+    "job": "04ed6a783023436aaccccb8121ebc246"
+  }
+}

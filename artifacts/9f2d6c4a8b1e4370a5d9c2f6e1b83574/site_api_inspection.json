@@ -1,0 +1,100 @@
+{
+  "job_id": "9f2d6c4a8b1e4370a5d9c2f6e1b83574",
+  "capabilities": {
+    "handler_version": "2.4.1",
+    "api_version": 2,
+    "php_version": "8.5.13",
+    "sapi": "apache2handler",
+    "extensions": {
+      "pdo_drivers": [
+        "dblib",
+        "firebird",
+        "mysql",
+        "odbc",
+        "pgsql",
+        "sqlite"
+      ],
+      "zip": true,
+      "curl": true,
+      "mbstring": true,
+      "mysqli": true
+    },
+    "features": {
+      "pagination": true,
+      "recursive_inventory": true,
+      "inventory_snapshots": true,
+      "sha256": true,
+      "resumable_upload": true,
+      "backup_list_restore": true,
+      "zip_create": true,
+      "zip_list_test_extract": true,
+      "database": false,
+      "database_export": false,
+      "database_table_backups": false,
+      "database_write": false,
+      "database_group_restore": false,
+      "database_idempotency": false
+    },
+    "limits": {
+      "list_page_max": 1000,
+      "walk_page_max": 500,
+      "read_write_chunk_bytes": 1048576,
+      "upload_chunk_bytes": 1048576,
+      "walk_scan_max_entries": 500000,
+      "upload_session_max_age_seconds": 86400,
+      "inventory_snapshot_max_age_seconds": 3600
+    }
+  },
+  "signatures": {
+    "stat": "(path)",
+    "hash": "(path)",
+    "read_to_file": "(path, destination, chunk_size=1048576)",
+    "list_all": "(path='', limit=1000)",
+    "walk_all": "(path='', limit=500, max_depth=64, max_entries=500000, include_hidden=True)",
+    "exists": "(path)"
+  },
+  "files": {
+    "index.html": {
+      "stat": {
+        "path": "index.html",
+        "type": "file",
+        "size": 17147,
+        "modified": 1796050804,
+        "permissions": "644"
+      },
+      "hash": {
+        "path": "index.html",
+        "size": 17147,
+        "sha256": "e1f0e942f8ef776143b7a57861f0b1665f83afef48ee3f5afb76d991781ac78a"
+      }
+    },
+    "servis-logo-6.png": {
+      "stat": {
+        "path": "servis-logo-6.png",
+        "type": "file",
+        "size": 1581220,
+        "modified": 1796051916,
+        "permissions": "644"
+      },
+      "hash": {
+        "path": "servis-logo-6.png",
+        "size": 1581220,
+        "sha256": "a0dcdc626aa6d7d6fcfe964e04b66bf91c54bc2240c84a2995f69df8f798d021"
+      }
+    },
+    "servis-hero-house.png": {
+      "stat": {
+        "path": "servis-hero-house.png",
+        "type": "file",
+        "size": 3415998,
+        "modified": 1796051672,
+        "permissions": "644"
+      },
+      "hash": {
+        "path": "servis-hero-house.png",
+        "size": 3415998,
+        "sha256": "ab528dbe74e4f62357affb476d755fde8654d46fe40305af15c497a0f0864c7b"
+      }
+    }
+  }
+}

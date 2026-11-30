@@ -1,0 +1,53 @@
+{
+  "schema": "chat-cloud-result/v2",
+  "job_id": "9b2e6c4d8a1f4357b0e9c2d6a4f81350",
+  "stream_id": "stream_22036b923f",
+  "stream_name": "ОТ ФУНДАМЕНТА ДА КРОВЛИ",
+  "repository": "dbnzzdbnz/servis-remstroi",
+  "branch": "main",
+  "status": "completed",
+  "local_sandbox_job_id": "e9b35fe6226c4ed8b1c1a2e78816fbe0",
+  "duration_seconds": 13.588,
+  "started_at": "2026-11-30T14:49:40Z",
+  "finished_at": "2026-11-30T14:49:40Z",
+  "source_sha": "2f5fd44e18604a7e957f9e7459c7da42cc10ad8d",
+  "input_files": [
+    {
+      "name": "original-hero.png",
+      "size": 889508,
+      "sha256": "7112f72ae4765981ae62567d6d67186c0f5a672b62c37e6de7be2048351ef8a1",
+      "repository_path": "uploads/9b2e6c4d8a1f4357b0e9c2d6a4f81350/original-hero.png"
+    },
+    {
+      "name": "generated-hero.png",
+      "size": 3415998,
+      "sha256": "ab528dbe74e4f62357affb476d755fde8654d46fe40305af15c497a0f0864c7b",
+      "repository_path": "uploads/9b2e6c4d8a1f4357b0e9c2d6a4f81350/generated-hero.png"
+    }
+  ],
+  "output_files": [
+    {
+      "name": "hero_compare_small.json",
+      "path": "artifacts/9b2e6c4d8a1f4357b0e9c2d6a4f81350/hero_compare_small.json",
+      "size": 357,
+      "sha256": "8e3482297b53274f142c7664041221bcf91aea1692ee425d5134b8f039a2fc5f"
+    },
+    {
+      "name": "hero_compare_small.png",
+      "path": "artifacts/9b2e6c4d8a1f4357b0e9c2d6a4f81350/hero_compare_small.png",
+      "size": 596085,
+      "sha256": "7e4a8006ce1f0eb196bb6bd9e3d07441866312b4b2bb961128db8a9c34d4d380"
+    }
+  ],
+  "output_warnings": [],
+  "report": {
+    "status": "ok",
+    "exit_code": 0,
+    "stdout": "{\r\n  \"status\": \"completed\",\r\n  \"original\": {\r\n    \"width\": 754,\r\n    \"height\": 435\r\n  },\r\n  \"generated\": {\r\n    \"width\": 1536,\r\n    \"height\": 1024\r\n  },\r\n  \"preview\": {\r\n    \"name\": \"hero_compare_small.png\",\r\n    \"width\": 800,\r\n    \"height\": 267,\r\n    \"size\": 596085,\r\n    \"sha256\": \"7e4a8006ce1f0eb196bb6bd9e3d07441866312b4b2bb961128db8a9c34d4d380\"\r\n  }\r\n}\r\n",
+    "stderr": "",
+    "duration_sec": 5.267,
+    "files": [],
+    "files_skipped": [],
+    "job": "e9b35fe6226c4ed8b1c1a2e78816fbe0"
+  }
+}

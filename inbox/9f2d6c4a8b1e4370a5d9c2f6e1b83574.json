@@ -1,0 +1,10 @@
+{
+  "schema": "chat-cloud-job/v2",
+  "job_id": "9f2d6c4a8b1e4370a5d9c2f6e1b83574",
+  "stream_id": "stream_22036b923f",
+  "operation": "python",
+  "filename": "inspect_site_files_api.py",
+  "timeout_seconds": 1800,
+  "input_files": [],
+  "python_code": "import os,json,inspect,traceback\nfrom pathlib import Path\nimport sbx\nout=Path(os.environ[\"CLOUD_AGENT_OUTPUT_DIR\"]);out.mkdir(parents=True,exist_ok=True)\napi=sbx.files_v2\nreport={\"job_id\":os.environ.get(\"CLOUD_AGENT_JOB_ID\")}\ntry:\n report[\"capabilities\"]=api.capabilities()\n wanted=[\"stat\",\"hash\",\"read_to_file\",\"read_file\",\"read_text\",\"list\",\"list_all\",\"walk_all\",\"exists\"]\n report[\"signatures\"]={}\n for name in wanted:\n  fn=getattr(api,name,None)\n  if fn is not None:\n   try:report[\"signatures\"][name]=str(inspect.signature(fn))\n   except Exception as e:report[\"signatures\"][name]=\"<signature unavailable: \"+str(e)+\">\"\n for name in [\"index.html\",\"servis-logo-6.png\",\"servis-hero-house.png\"]:\n  for op in [\"stat\",\"hash\"]:\n   fn=getattr(api,op,None)\n   if fn:\n    try:report.setdefault(\"files\",{}).setdefault(name,{})[op]=fn(name)\n    except Exception as e:report.setdefault(\"files\",{}).setdefault(name,{})[op+\"_error\"]=repr(e)\nexcept Exception as e:report[\"error\"]=repr(e);report[\"traceback\"]=traceback.format_exc()\n(out/\"site_api_inspection.json\").write_text(json.dumps(report,ensure_ascii=False,indent=2,default=str),encoding=\"utf-8\")\nprint(json.dumps(report,ensure_ascii=False,indent=2,default=str))\n"
+}

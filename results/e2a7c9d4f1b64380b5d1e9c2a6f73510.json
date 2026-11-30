@@ -1,0 +1,40 @@
+{
+  "schema": "chat-cloud-result/v2",
+  "job_id": "e2a7c9d4f1b64380b5d1e9c2a6f73510",
+  "stream_id": "stream_22036b923f",
+  "stream_name": "ОТ ФУНДАМЕНТА ДА КРОВЛИ",
+  "repository": "dbnzzdbnz/servis-remstroi",
+  "branch": "main",
+  "status": "completed",
+  "local_sandbox_job_id": "9683674c45534c3194395e2ea632e19e",
+  "duration_seconds": 8.208,
+  "started_at": "2026-11-30T16:43:54Z",
+  "finished_at": "2026-11-30T16:43:54Z",
+  "source_sha": "ae9292d13e3ade9c4eb346140fe388eff7b9f282",
+  "input_files": [],
+  "output_files": [
+    {
+      "name": "index.html",
+      "path": "artifacts/e2a7c9d4f1b64380b5d1e9c2a6f73510/index.html",
+      "size": 17147,
+      "sha256": "e1f0e942f8ef776143b7a57861f0b1665f83afef48ee3f5afb76d991781ac78a"
+    },
+    {
+      "name": "index_snapshot.json",
+      "path": "artifacts/e2a7c9d4f1b64380b5d1e9c2a6f73510/index_snapshot.json",
+      "size": 17946,
+      "sha256": "a8e015c79d3a54a1263178a672c0430fa64474298bc9a9807c89dbbe7104667c"
+    }
+  ],
+  "output_warnings": [],
+  "report": {
+    "status": "ok",
+    "exit_code": 0,
+    "stdout": "{\r\n  \"job_id\": \"e2a7c9d4f1b64380b5d1e9c2a6f73510\",\r\n  \"read_result\": {\r\n    \"path\": \"C:\\\\Users\\\\dbnzd\\\\OneDrive\\\\Рабочий стол\\\\CloudAgent_4\\\\jobs\\\\streams\\\\stream_22036b923f\\\\e2a7c9d4f1b64380b5d1e9c2a6f73510\\\\output\\\\index.html\",\r\n    \"bytes\": 17147,\r\n    \"sha256\": \"e1f0e942f8ef776143b7a57861f0b1665f83afef48ee3f5afb76d991781ac78a\",\r\n    \"resumed\": false\r\n  },\r\n  \"index_summary\": {\r\n    \"size\": 17147,\r\n    \"sha256\": \"e1f0e942f8ef776143b7a57861f0b1665f83afef48ee3f5afb76d991781ac78a\"\r\n  },\r\n  \"error\": null\r\n}\r\n",
+    "stderr": "",
+    "duration_sec": 1.058,
+    "files": [],
+    "files_skipped": [],
+    "job": "9683674c45534c3194395e2ea632e19e"
+  }
+}

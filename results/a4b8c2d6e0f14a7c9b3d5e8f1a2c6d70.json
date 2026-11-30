@@ -1,0 +1,27 @@
+{
+  "schema": "chat-cloud-result/v2",
+  "job_id": "a4b8c2d6e0f14a7c9b3d5e8f1a2c6d70",
+  "stream_id": "stream_22036b923f",
+  "stream_name": "ОТ ФУНДАМЕНТА ДА КРОВЛИ",
+  "repository": "dbnzzdbnz/servis-remstroi",
+  "branch": "main",
+  "status": "failed",
+  "local_sandbox_job_id": "d0aefa6534304a6aa56feef345d15a40",
+  "duration_seconds": 2.924,
+  "started_at": "2026-11-30T21:56:01Z",
+  "finished_at": "2026-11-30T21:56:01Z",
+  "source_sha": "7b42f4bd31d1439cb4930e8ed0024fd3c1b5c0c9",
+  "input_files": [],
+  "output_files": [],
+  "output_warnings": [],
+  "report": {
+    "status": "error",
+    "exit_code": 1,
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\r\n  File \"C:\\Users\\dbnzd\\AppData\\Local\\Temp\\sandbox_s1q702ka\\task.py\", line 28, in <module>\r\n    raise RuntimeError(\"Live index changed since inspection; stopping to avoid overwriting newer edits: \"+old_sha)\r\nRuntimeError: Live index changed since inspection; stopping to avoid overwriting newer edits: 25571b7c11545c0a0b6740a4e13363af2d3ad1dd5a89ce23ce66b69f6b83c030\r\n",
+    "duration_sec": 1.056,
+    "files": [],
+    "files_skipped": [],
+    "job": "d0aefa6534304a6aa56feef345d15a40"
+  }
+}

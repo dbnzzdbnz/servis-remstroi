@@ -1,0 +1,35 @@
+{
+  "job_id": "f4c2a8d7e1b34f609c5a2d8e7b1f4360",
+  "site": "https://servis-remstroi.ru/",
+  "http": {
+    "status": 200,
+    "content_type": "text/html; charset=utf-8",
+    "menu_present": true
+  },
+  "desktop": {
+    "groups": 6,
+    "items": 47,
+    "megaOpen": true,
+    "nav": "flex",
+    "viewport": 1418
+  },
+  "mobile_before": {
+    "clientWidth": 390,
+    "nav": "none",
+    "scrollWidth": 390,
+    "toggle": "flex",
+    "viewport": 390
+  },
+  "mobile_open": {
+    "clientWidth": 390,
+    "expandedCards": 1,
+    "headerWidth": 390,
+    "mega": true,
+    "nav": "flex",
+    "scrollWidth": 390,
+    "viewport": 390,
+    "visibleServiceLinks": 47,
+    "no_horizontal_overflow": true
+  },
+  "browser_status": "passed"
+}

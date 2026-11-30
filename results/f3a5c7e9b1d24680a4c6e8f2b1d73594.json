@@ -1,0 +1,41 @@
+{
+  "schema": "chat-cloud-result/v2",
+  "job_id": "f3a5c7e9b1d24680a4c6e8f2b1d73594",
+  "stream_id": "stream_22036b923f",
+  "stream_name": "ОТ ФУНДАМЕНТА ДА КРОВЛИ",
+  "repository": "dbnzzdbnz/servis-remstroi",
+  "branch": "main",
+  "status": "completed",
+  "local_sandbox_job_id": "e14056ac5d4d49448825512c911efa22",
+  "duration_seconds": 9.251,
+  "started_at": "2026-11-30T18:14:39Z",
+  "finished_at": "2026-11-30T18:14:39Z",
+  "source_sha": "9d6a16d6cd907f504e312c26924a85c583e29642",
+  "input_files": [
+    {
+      "name": "service-exterior.png",
+      "size": 1433082,
+      "sha256": "7d6e0cc4ce0dcd569fc7cf20aaac0b3221ffa7ed2be39a263254484f394bb86e",
+      "repository_path": "uploads/f3a5c7e9b1d24680a4c6e8f2b1d73594/service-exterior.png"
+    }
+  ],
+  "output_files": [
+    {
+      "name": "upload-report.json",
+      "path": "artifacts/f3a5c7e9b1d24680a4c6e8f2b1d73594/upload-report.json",
+      "size": 1695,
+      "sha256": "6267242389e51132d2fd44b818d48fd56cd1a9cc0f854ca2f4426b7165437fbf"
+    }
+  ],
+  "output_warnings": [],
+  "report": {
+    "status": "ok",
+    "exit_code": 0,
+    "stdout": "{\r\n  \"job_id\": \"f3a5c7e9b1d24680a4c6e8f2b1d73594\",\r\n  \"status\": \"published\",\r\n  \"target\": \"service-exterior.png\",\r\n  \"capabilities\": {\r\n    \"handler_version\": \"2.4.1\",\r\n    \"api_version\": 2,\r\n    \"php_version\": \"8.5.13\",\r\n    \"sapi\": \"apache2handler\",\r\n    \"extensions\": {\r\n      \"pdo_drivers\": [\r\n        \"dblib\",\r\n        \"firebird\",\r\n        \"mysql\",\r\n        \"odbc\",\r\n        \"pgsql\",\r\n        \"sqlite\"\r\n      ],\r\n      \"zip\": true,\r\n      \"curl\": true,\r\n      \"mbstring\": true,\r\n      \"mysqli\": true\r\n    },\r\n    \"features\": {\r\n      \"pagination\": true,\r\n      \"recursive_inventory\": true,\r\n      \"inventory_snapshots\": true,\r\n      \"sha256\": true,\r\n      \"resumable_upload\": true,\r\n      \"backup_list_restore\": true,\r\n      \"zip_create\": true,\r\n      \"zip_list_test_extract\": true,\r\n      \"database\": false,\r\n      \"database_export\": false,\r\n      \"database_table_backups\": false,\r\n      \"database_write\": false,\r\n      \"database_group_restore\": false,\r\n      \"database_idempotency\": false\r\n    },\r\n    \"limits\": {\r\n      \"list_page_max\": 1000,\r\n      \"walk_page_max\": 500,\r\n      \"read_write_chunk_bytes\": 1048576,\r\n      \"upload_chunk_bytes\": 1048576,\r\n      \"walk_scan_max_entries\": 500000,\r\n      \"upload_session_max_age_seconds\": 86400,\r\n      \"inventory_snapshot_max_age_seconds\": 3600\r\n    }\r\n  },\r\n  \"target_exists\": false,\r\n  \"write_result\": {\r\n    \"upload_id\": \"72310e6f503676495f830f8d30cacd81\",\r\n    \"path\": \"service-exterior.png\",\r\n    \"bytes\": 1433082,\r\n    \"sha256\": \"7d6e0cc4ce0dcd569fc7cf20aaac0b3221ffa7ed2be39a263254484f394bb86e\",\r\n    \"backup\": null,\r\n    \"committed\": true\r\n  },\r\n  \"remote_sha256\": \"7d6e0cc4ce0dcd569fc7cf20aaac0b3221ffa7ed2be39a263254484f394bb86e\"\r\n}\r\n",
+    "stderr": "",
+    "duration_sec": 2.293,
+    "files": [],
+    "files_skipped": [],
+    "job": "e14056ac5d4d49448825512c911efa22"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "schema": "chat-cloud-job/v2",
+  "job_id": "9b2e6c4d8a1f4357b0e9c2d6a4f81350",
+  "stream_id": "stream_22036b923f",
+  "operation": "python",
+  "filename": "hero_comparison_preview.py",
+  "timeout_seconds": 1800,
+  "input_files": [
+    {
+      "path": "uploads/9b2e6c4d8a1f4357b0e9c2d6a4f81350/original-hero.png",
+      "name": "original-hero.png",
+      "size": 889508,
+      "sha256": "7112f72ae4765981ae62567d6d67186c0f5a672b62c37e6de7be2048351ef8a1"
+    },
+    {
+      "path": "uploads/9b2e6c4d8a1f4357b0e9c2d6a4f81350/generated-hero.png",
+      "name": "generated-hero.png",
+      "size": 3415998,
+      "sha256": "ab528dbe74e4f62357affb476d755fde8654d46fe40305af15c497a0f0864c7b"
+    }
+  ],
+  "python_code": "import os, struct, zlib, binascii, hashlib, json\nfrom pathlib import Path\nout=Path(os.environ[\"CLOUD_AGENT_OUTPUT_DIR\"]);out.mkdir(parents=True,exist_ok=True)\ninp=Path(os.environ[\"CLOUD_AGENT_INPUT_DIR\"])\ndef decode(path):\n b=Path(path).read_bytes();p=8;ids=[];w=h=dep=ct=inter=None\n while p<len(b):\n  n=struct.unpack(\">I\",b[p:p+4])[0];t=b[p+4:p+8];d=b[p+8:p+8+n];p+=n+12\n  if t==b\"IHDR\":w,h,dep,ct,co,fi,inter=struct.unpack(\">IIBBBBB\",d)\n  elif t==b\"IDAT\":ids.append(d)\n  elif t==b\"IEND\":break\n if dep!=8 or ct not in (2,6) or inter!=0:raise ValueError(\"Unsupported PNG encoding\")\n bp=3 if ct==2 else 4;st=w*bp;raw=zlib.decompress(b\"\".join(ids));rows=[];prev=bytearray(st);q=0\n def pa(a,b,c):\n  z=a+b-c;aa=abs(z-a);bb=abs(z-b);cc=abs(z-c)\n  return a if aa<=bb and aa<=cc else b if bb<=cc else c\n for y in range(h):\n  f=raw[q];q+=1;r=bytearray(raw[q:q+st]);q+=st\n  for x in range(st):\n   a=r[x-bp] if x>=bp else 0;bb=prev[x];c=prev[x-bp] if x>=bp else 0\n   if f==1:r[x]=(r[x]+a)&255\n   elif f==2:r[x]=(r[x]+bb)&255\n   elif f==3:r[x]=(r[x]+((a+bb)//2))&255\n   elif f==4:r[x]=(r[x]+pa(a,bb,c))&255\n   elif f!=0:raise ValueError(\"Unknown PNG filter\")\n  rows.append(r);prev=r\n return w,h,bp,rows\ndef pix(im,x,y):\n w,h,bp,rows=im;k=x*bp\n if bp==3:return bytes(rows[y][k:k+3])\n a=rows[y][k+3]\n return bytes((rows[y][k+i]*a+255*(255-a))//255 for i in range(3))\nims=[decode(inp/\"original-hero.png\"),decode(inp/\"generated-hero.png\")]\nw0,h0=400,267\noutrows=[bytearray(w0*2*3) for _ in range(h0)]\nfor n,im in enumerate(ims):\n w,h,bp,rows=im\n for y in range(h0):\n  sy=min(h-1,int((y+.5)*h/h0))\n  for x in range(w0):\n   sx=min(w-1,int((x+.5)*w/w0));k=(n*w0+x)*3\n   outrows[y][k:k+3]=pix(im,sx,sy)\ndef chunk(t,d):return struct.pack(\">I\",len(d))+t+d+struct.pack(\">I\",binascii.crc32(t+d)&0xffffffff)\nraw=b\"\".join(b\"\\0\"+bytes(r) for r in outrows)\npath=out/\"hero_compare_small.png\"\npath.write_bytes(b\"\\x89PNG\\r\\n\\x1a\\n\"+chunk(b\"IHDR\",struct.pack(\">IIBBBBB\",w0*2,h0,8,2,0,0,0))+chunk(b\"IDAT\",zlib.compress(raw,9))+chunk(b\"IEND\",b\"\"))\nreport={\"status\":\"completed\",\"original\":{\"width\":ims[0][0],\"height\":ims[0][1]},\"generated\":{\"width\":ims[1][0],\"height\":ims[1][1]},\"preview\":{\"name\":path.name,\"width\":w0*2,\"height\":h0,\"size\":path.stat().st_size,\"sha256\":hashlib.sha256(path.read_bytes()).hexdigest()}}\n(out/\"hero_compare_small.json\").write_text(json.dumps(report,indent=2),encoding=\"utf-8\")\nprint(json.dumps(report,indent=2))\n"
+}

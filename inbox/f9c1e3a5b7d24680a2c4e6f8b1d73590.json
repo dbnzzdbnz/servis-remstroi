@@ -1,0 +1,17 @@
+{
+  "schema": "chat-cloud-job/v2",
+  "job_id": "f9c1e3a5b7d24680a2c4e6f8b1d73590",
+  "stream_id": "stream_22036b923f",
+  "operation": "python",
+  "filename": "upload_one_service_photo.py",
+  "timeout_seconds": 1800,
+  "input_files": [
+    {
+      "path": "uploads/f9c1e3a5b7d24680a2c4e6f8b1d73590/service-terrace.png",
+      "name": "service-terrace.png",
+      "size": 1479760,
+      "sha256": "367733d9ce4a4d72bcf29228facbddc6d5ab9b264ecd9f004555bbc5fa36263d"
+    }
+  ],
+  "python_code": "import os,json,hashlib,struct,traceback\nfrom pathlib import Path\nimport sbx\nout=Path(os.environ[\"CLOUD_AGENT_OUTPUT_DIR\"]);out.mkdir(parents=True,exist_ok=True)\np=Path(os.environ[\"CLOUD_AGENT_INPUT_DIR\"])/\"service-terrace.png\"\nreport={\"job_id\":os.environ.get(\"CLOUD_AGENT_JOB_ID\"),\"status\":\"preflight\",\"target\":\"service-terrace.png\"}\ndef sha(p):return hashlib.sha256(Path(p).read_bytes()).hexdigest()\ndef get_sha(v):\n if isinstance(v,str):\n  s=v.strip().lower()\n  if len(s)==64 and all(c in \"0123456789abcdef\" for c in s):return s\n  try:return get_sha(json.loads(s))\n  except:return None\n if isinstance(v,dict):\n  for k,x in v.items():\n   if str(k).lower() in (\"sha256\",\"sha_256\",\"digest\",\"file_sha256\"):\n    z=get_sha(x)\n    if z:return z\n  for x in v.values():\n   z=get_sha(x)\n   if z:return z\n return None\ntry:\n if p.stat().st_size!=1479760 or sha(p)!=\"367733d9ce4a4d72bcf29228facbddc6d5ab9b264ecd9f004555bbc5fa36263d\":raise ValueError(\"Input image integrity mismatch\")\n hdr=p.read_bytes()[:24]\n if hdr[:8]!=b\"\\x89PNG\\r\\n\\x1a\\n\" or struct.unpack(\">II\",hdr[16:24])!=(1024,512):raise ValueError(\"Unexpected PNG signature or dimensions\")\n api=sbx.files_v2\n report[\"capabilities\"]=api.capabilities()\n current=api.exists(\"service-terrace.png\")\n if isinstance(current,dict):present=bool(current.get(\"exists\",current.get(\"found\",False)))\n else:present=bool(current)\n report[\"target_exists\"]=present\n if present:\n  current_sha=get_sha(api.hash(\"service-terrace.png\"))\n  if current_sha!=\"367733d9ce4a4d72bcf29228facbddc6d5ab9b264ecd9f004555bbc5fa36263d\":raise RuntimeError(\"Target exists with different content; refusing overwrite\")\n  report[\"status\"]=\"already_published\";report[\"remote_sha256\"]=current_sha\n else:\n  wr=api.write_file(\"service-terrace.png\",str(p),overwrite=False)\n  remote=get_sha(api.hash(\"service-terrace.png\"))\n  report[\"write_result\"]=json.loads(json.dumps(wr,default=str))\n  report[\"remote_sha256\"]=remote\n  if remote!=\"367733d9ce4a4d72bcf29228facbddc6d5ab9b264ecd9f004555bbc5fa36263d\":raise RuntimeError(\"Remote SHA256 mismatch\")\n  report[\"status\"]=\"published\"\nexcept Exception as e:\n report[\"status\"]=\"failed\";report[\"error\"]=repr(e);report[\"traceback\"]=traceback.format_exc()\n(out/\"upload-report.json\").write_text(json.dumps(report,ensure_ascii=False,indent=2,default=str),encoding=\"utf-8\")\nprint(json.dumps(report,ensure_ascii=False,indent=2,default=str))\n"
+}

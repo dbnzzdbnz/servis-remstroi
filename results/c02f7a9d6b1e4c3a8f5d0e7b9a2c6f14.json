@@ -1,0 +1,46 @@
+{
+  "schema": "chat-cloud-result/v2",
+  "job_id": "c02f7a9d6b1e4c3a8f5d0e7b9a2c6f14",
+  "stream_id": "stream_22036b923f",
+  "stream_name": "ОТ ФУНДАМЕНТА ДА КРОВЛИ",
+  "repository": "dbnzzdbnz/servis-remstroi",
+  "branch": "main",
+  "status": "completed",
+  "local_sandbox_job_id": "76c44b75846744888714236331c66623",
+  "duration_seconds": 24.13,
+  "started_at": "2026-11-30T19:48:11Z",
+  "finished_at": "2026-11-30T19:48:11Z",
+  "source_sha": "b6983dd17400ed06e0262d60dc3eeea43a657860",
+  "input_files": [],
+  "output_files": [
+    {
+      "name": "mobile-extra-report.json",
+      "path": "artifacts/c02f7a9d6b1e4c3a8f5d0e7b9a2c6f14/mobile-extra-report.json",
+      "size": 460,
+      "sha256": "a0b874ad9078bc1dc99d349e5faabb4ff2333a65bc29a3b7e4c31640f0f6d4fa"
+    },
+    {
+      "name": "qa-390-map-after-wait.png",
+      "path": "artifacts/c02f7a9d6b1e4c3a8f5d0e7b9a2c6f14/qa-390-map-after-wait.png",
+      "size": 173537,
+      "sha256": "4caa4b1e14ed51ee0d55a05a8f59965b34e7682e5d697291d9d01557f2d661cd"
+    },
+    {
+      "name": "qa-390-modal-from-drawer.png",
+      "path": "artifacts/c02f7a9d6b1e4c3a8f5d0e7b9a2c6f14/qa-390-modal-from-drawer.png",
+      "size": 176157,
+      "sha256": "b21cb89903459b434f9d96b2e2cd4feed25dead3b422607f5e1bbaa2ed5f729d"
+    }
+  ],
+  "output_warnings": [],
+  "report": {
+    "status": "ok",
+    "exit_code": 0,
+    "stdout": "{\r\n  \"job_id\": \"c02f7a9d6b1e4c3a8f5d0e7b9a2c6f14\",\r\n  \"map_after_wait\": {\r\n    \"complete\": true,\r\n    \"height\": 188,\r\n    \"src\": \"https://yandex.ru/map-widget/v1/?ll=37.6176%2C55.7558&z=9&lang=ru_RU\",\r\n    \"width\": 348\r\n  },\r\n  \"mobile_modal\": {\r\n    \"columns\": \"370px\",\r\n    \"docWidth\": 390,\r\n    \"formWidth\": 370,\r\n    \"height\": 773.75,\r\n    \"viewport\": 390,\r\n    \"visible\": true,\r\n    \"visualHeight\": 155,\r\n    \"width\": 370\r\n  },\r\n  \"status\": \"completed\"\r\n}\r\n",
+    "stderr": "",
+    "duration_sec": 15.524,
+    "files": [],
+    "files_skipped": [],
+    "job": "76c44b75846744888714236331c66623"
+  }
+}

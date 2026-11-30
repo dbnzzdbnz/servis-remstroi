@@ -1,0 +1,40 @@
+{
+  "schema": "chat-cloud-result/v2",
+  "job_id": "5d4a9f2c7b1e4a6d8f0c3b2a9e7d6145",
+  "stream_id": "stream_22036b923f",
+  "stream_name": "ОТ ФУНДАМЕНТА ДА КРОВЛИ",
+  "repository": "dbnzzdbnz/servis-remstroi",
+  "branch": "main",
+  "status": "completed",
+  "local_sandbox_job_id": "b5f69b09cda7460f91f57dcf6fc8c3e4",
+  "duration_seconds": 13.459,
+  "started_at": "2026-11-30T14:19:12Z",
+  "finished_at": "2026-11-30T14:19:12Z",
+  "source_sha": "d9e8c8e075c89d3a63722732345de10d2559aeb0",
+  "input_files": [],
+  "output_files": [
+    {
+      "name": "current_homepage_snapshot.json",
+      "path": "artifacts/5d4a9f2c7b1e4a6d8f0c3b2a9e7d6145/current_homepage_snapshot.json",
+      "size": 19507,
+      "sha256": "1fdb9ddacae7a5ec89b82d18119cccd335b58f480d4926ce9c32013f4a9577b4"
+    },
+    {
+      "name": "current_index.html",
+      "path": "artifacts/5d4a9f2c7b1e4a6d8f0c3b2a9e7d6145/current_index.html",
+      "size": 15807,
+      "sha256": "228a87deaadb697320c022af2ce8d15596f3a5bf7bd878832d08b89bf2ec1cea"
+    }
+  ],
+  "output_warnings": [],
+  "report": {
+    "status": "ok",
+    "exit_code": 0,
+    "stdout": "{\r\n  \"status\": \"completed\",\r\n  \"files\": [\r\n    {\r\n      \"path\": \"index.html\",\r\n      \"stat\": {\r\n        \"path\": \"index.html\",\r\n        \"type\": \"file\",\r\n        \"size\": 15807,\r\n        \"modified\": 1796043381,\r\n        \"permissions\": \"644\"\r\n      },\r\n      \"hash\": {\r\n        \"path\": \"index.html\",\r\n        \"size\": 15807,\r\n        \"sha256\": \"228a87deaadb697320c022af2ce8d15596f3a5bf7bd878832d08b89bf2ec1cea\"\r\n      }\r\n    },\r\n    {\r\n      \"path\": \"servis-hero-house.png\",\r\n      \"stat\": {\r\n        \"path\": \"servis-hero-house.png\",\r\n        \"type\": \"file\",\r\n        \"size\": 889508,\r\n        \"modified\": 1796043392,\r\n        \"permissions\": \"644\"\r\n      },\r\n      \"hash\": {\r\n        \"path\": \"servis-hero-house.png\",\r\n        \"size\": 889508,\r\n        \"sha256\": \"7112f72ae4765981ae62567d6d67186c0f5a672b62c37e6de7be2048351ef8a1\"\r\n      }\r\n    },\r\n    {\r\n      \"path\": \"servis-logo-6.png\",\r\n      \"stat\": {\r\n        \"path\": \"servis-logo-6.png\",\r\n        \"type\": \"file\",\r\n        \"size\": 206570,\r\n        \"modified\": 1796043387,\r\n        \"permissions\": \"644\"\r\n      },\r\n      \"hash\": {\r\n        \"path\": \"servis-logo-6.png\",\r\n        \"size\": 206570,\r\n        \"sha256\": \"9a92d8773681f3ba2a5a0d1524659e7e4f8bf3113294256848343d00e0a51d46\"\r\n      }\r\n    },\r\n    {\r\n      \"path\": \"servis-foundation.png\",\r\n      \"stat\": {\r\n        \"path\": \"servis-foundation.png\",\r\n        \"type\": \"file\",\r\n        \"size\": 29021,\r\n        \"modified\": 1796043399,\r\n        \"permissions\": \"644\"\r\n      },\r\n      \"hash\": {\r\n        \"path\": \"servis-foundation.png\",\r\n        \"size\": 29021,\r\n        \"sha256\": \"11771e2919469e24b56d94f7fcf5ba2012bff4ea7aba66cbfcf4f728bfec2102\"\r\n      }\r\n    },\r\n    {\r\n      \"path\": \"servis-logs.png\",\r\n      \"stat\": {\r\n        \"path\": \"servis-logs.png\",\r\n        \"type\": \"file\",\r\n        \"size\": 32489,\r\n        \"modified\": 1796043408,\r\n        \"permissions\": \"644\"\r\n      },\r\n      \"hash\": {\r\n        \"path\": \"servis-logs.png\",\r\n        \"size\": 32489,\r\n        \"sha256\": \"2eebc2375e23a49d9f69489bbf36fdcbde5d521629ed911950c759ec9ed0a402\"\r\n      }\r\n    },\r\n    {\r\n      \"path\": \"servis-insulation.png\",\r\n      \"stat\": {\r\n        \"path\": \"servis-insulation.png\",\r\n        \"type\": \"file\",\r\n        \"size\": 33259,\r\n        \"modified\": 1796043412,\r\n        \"permissions\": \"644\"\r\n      },\r\n      \"hash\": {\r\n        \"path\": \"servis-insulation.png\",\r\n        \"size\": 33259,\r\n        \"sha256\": \"3d1a6b092a51bdc968fe75a00eac6fa50f4d6db8ed209282772070155b9bec47\"\r\n      }\r\n    },\r\n    {\r\n      \"path\": \"servis-roof.png\",\r\n      \"stat\": {\r\n        \"path\": \"servis-roof.png\",\r\n        \"type\": \"file\",\r\n        \"size\": 32920,\r\n        \"modified\": 1796043421,\r\n        \"permissions\": \"644\"\r\n      },\r\n      \"hash\": {\r\n        \"path\": \"servis-roof.png\",\r\n        \"size\": 32920,\r\n        \"sha256\": \"ca296ac83536a31743fefccc157743c2f944b2cb7de831b871d81f3c4b0ac002\"\r\n      }\r\n    },\r\n    {\r\n      \"path\": \"servis-terrace.png\",\r\n      \"stat\": {\r\n        \"path\": \"servis-terrace.png\",\r\n        \"type\": \"file\",\r\n        \"size\": 33856,\r\n        \"modified\": 1796043426,\r\n        \"permissions\": \"644\"\r\n      },\r\n      \"hash\": {\r\n        \"path\": \"servis-terrace.png\",\r\n        \"size\": 33856,\r\n        \"sha256\": \"46ffcf74b33cefde44e4506b52ce32097a273d1df0c50238c9bb38f083680743\"\r\n      }\r\n    }\r\n  ],\r\n  \"index_local_size\": 15807,\r\n  \"index_local_sha256\": \"228a87deaadb697320c022af2ce8d15596f3a5bf7bd878832d08b89bf2ec1cea\"\r\n}\r\n",
+    "stderr": "",
+    "duration_sec": 6.155,
+    "files": [],
+    "files_skipped": [],
+    "job": "b5f69b09cda7460f91f57dcf6fc8c3e4"
+  }
+}

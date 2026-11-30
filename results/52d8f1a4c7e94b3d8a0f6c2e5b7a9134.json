@@ -1,0 +1,53 @@
+{
+  "schema": "chat-cloud-result/v2",
+  "job_id": "52d8f1a4c7e94b3d8a0f6c2e5b7a9134",
+  "stream_id": "stream_22036b923f",
+  "stream_name": "ОТ ФУНДАМЕНТА ДА КРОВЛИ",
+  "repository": "dbnzzdbnz/servis-remstroi",
+  "branch": "main",
+  "status": "completed",
+  "local_sandbox_job_id": "9cb8d021fb184eb4989acf99b34530d5",
+  "duration_seconds": 23.724,
+  "started_at": "2026-11-30T14:55:59Z",
+  "finished_at": "2026-11-30T14:55:59Z",
+  "source_sha": "5c5aaf6c922052c0d7e42e291965d7cc2b1678e7",
+  "input_files": [
+    {
+      "name": "generated-logo.png",
+      "size": 1053059,
+      "sha256": "0e9aa2346dfb30ac49d81af79a2cb03a265a1191b722964b920a8e821bd65a47",
+      "repository_path": "uploads/52d8f1a4c7e94b3d8a0f6c2e5b7a9134/generated-logo.png"
+    }
+  ],
+  "output_files": [
+    {
+      "name": "logo_alpha_candidate_report.json",
+      "path": "artifacts/52d8f1a4c7e94b3d8a0f6c2e5b7a9134/logo_alpha_candidate_report.json",
+      "size": 848,
+      "sha256": "d982cecb16cc9861b985a63fe1ff8c0de9158536964ecf8e5922044198c3fcdc"
+    },
+    {
+      "name": "servis-logo-6-transparent-preview.png",
+      "path": "artifacts/52d8f1a4c7e94b3d8a0f6c2e5b7a9134/servis-logo-6-transparent-preview.png",
+      "size": 2976,
+      "sha256": "6f258cf0215e8fd780cf2b6931f876a953d71a94624e14482791fc83430467ed"
+    },
+    {
+      "name": "servis-logo-6-transparent.png",
+      "path": "artifacts/52d8f1a4c7e94b3d8a0f6c2e5b7a9134/servis-logo-6-transparent.png",
+      "size": 1252936,
+      "sha256": "48c85489d559bb20985c051b378a26a208fdca546a2fb29d56e29d9f00409e99"
+    }
+  ],
+  "output_warnings": [],
+  "report": {
+    "status": "ok",
+    "exit_code": 0,
+    "stdout": "{\r\n  \"status\": \"completed\",\r\n  \"source\": {\r\n    \"size\": 1053059,\r\n    \"sha256\": \"0e9aa2346dfb30ac49d81af79a2cb03a265a1191b722964b920a8e821bd65a47\",\r\n    \"width\": 1584,\r\n    \"height\": 672,\r\n    \"channels\": 3\r\n  },\r\n  \"candidate\": {\r\n    \"name\": \"servis-logo-6-transparent.png\",\r\n    \"size\": 1252936,\r\n    \"sha256\": \"48c85489d559bb20985c051b378a26a208fdca546a2fb29d56e29d9f00409e99\",\r\n    \"width\": 1584,\r\n    \"height\": 601,\r\n    \"channels\": 4,\r\n    \"alpha_zero_pixels\": 698236,\r\n    \"transparent_fraction\": 0.7335\r\n  },\r\n  \"preview\": {\r\n    \"name\": \"servis-logo-6-transparent-preview.png\",\r\n    \"size\": 2976,\r\n    \"sha256\": \"6f258cf0215e8fd780cf2b6931f876a953d71a94624e14482791fc83430467ed\",\r\n    \"width\": 720,\r\n    \"height\": 310\r\n  },\r\n  \"method\": \"edge-connected light neutral checkerboard removal; saturated logo colors and dark text preserved\"\r\n}\r\n",
+    "stderr": "",
+    "duration_sec": 14.964,
+    "files": [],
+    "files_skipped": [],
+    "job": "9cb8d021fb184eb4989acf99b34530d5"
+  }
+}

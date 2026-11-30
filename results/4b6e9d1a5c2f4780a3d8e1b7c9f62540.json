@@ -1,0 +1,47 @@
+{
+  "schema": "chat-cloud-result/v2",
+  "job_id": "4b6e9d1a5c2f4780a3d8e1b7c9f62540",
+  "stream_id": "stream_22036b923f",
+  "stream_name": "ОТ ФУНДАМЕНТА ДА КРОВЛИ",
+  "repository": "dbnzzdbnz/servis-remstroi",
+  "branch": "main",
+  "status": "completed",
+  "local_sandbox_job_id": "a1d256e022ba4fffb44df1852ea9d9d0",
+  "duration_seconds": 7.954,
+  "started_at": "2026-11-30T15:10:18Z",
+  "finished_at": "2026-11-30T15:10:18Z",
+  "source_sha": "aaa59c0f0d8033b0ebd89c6062ad2558a4a48ed2",
+  "input_files": [
+    {
+      "name": "servis-hero-house.png",
+      "size": 3415998,
+      "sha256": "ab528dbe74e4f62357affb476d755fde8654d46fe40305af15c497a0f0864c7b",
+      "repository_path": "uploads/4b6e9d1a5c2f4780a3d8e1b7c9f62540/servis-hero-house.png"
+    },
+    {
+      "name": "servis-logo-6.png",
+      "size": 1053059,
+      "sha256": "0e9aa2346dfb30ac49d81af79a2cb03a265a1191b722964b920a8e821bd65a47",
+      "repository_path": "uploads/4b6e9d1a5c2f4780a3d8e1b7c9f62540/servis-logo-6.png"
+    }
+  ],
+  "output_files": [
+    {
+      "name": "deployment_report.json",
+      "path": "artifacts/4b6e9d1a5c2f4780a3d8e1b7c9f62540/deployment_report.json",
+      "size": 704,
+      "sha256": "3bfa490be92ddd7385d4baf3f0955e062070baf53a6f8a7fb6aa0fe086d9ea12"
+    }
+  ],
+  "output_warnings": [],
+  "report": {
+    "status": "ok",
+    "exit_code": 0,
+    "stdout": "{\r\n  \"job_id\": \"4b6e9d1a5c2f4780a3d8e1b7c9f62540\",\r\n  \"status\": \"blocked_or_partial\",\r\n  \"writes\": [],\r\n  \"warnings\": [],\r\n  \"input_files\": {\r\n    \"servis-hero-house.png\": {\r\n      \"size\": 3415998,\r\n      \"sha256\": \"ab528dbe74e4f62357affb476d755fde8654d46fe40305af15c497a0f0864c7b\"\r\n    },\r\n    \"servis-logo-6.png\": {\r\n      \"size\": 1053059,\r\n      \"sha256\": \"0e9aa2346dfb30ac49d81af79a2cb03a265a1191b722964b920a8e821bd65a47\"\r\n    }\r\n  },\r\n  \"error\": \"No module named 'PIL'\",\r\n  \"traceback\": \"Traceback (most recent call last):\\n  File \\\"C:\\\\Users\\\\dbnzd\\\\AppData\\\\Local\\\\Temp\\\\sandbox_twn8hvl_\\\\task.py\\\", line 94, in <module>\\n    from PIL import Image\\nModuleNotFoundError: No module named 'PIL'\\n\"\r\n}\r\n",
+    "stderr": "",
+    "duration_sec": 0.97,
+    "files": [],
+    "files_skipped": [],
+    "job": "a1d256e022ba4fffb44df1852ea9d9d0"
+  }
+}

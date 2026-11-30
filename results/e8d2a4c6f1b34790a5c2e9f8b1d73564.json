@@ -1,0 +1,34 @@
+{
+  "schema": "chat-cloud-result/v2",
+  "job_id": "e8d2a4c6f1b34790a5c2e9f8b1d73564",
+  "stream_id": "stream_22036b923f",
+  "stream_name": "ОТ ФУНДАМЕНТА ДА КРОВЛИ",
+  "repository": "dbnzzdbnz/servis-remstroi",
+  "branch": "main",
+  "status": "completed",
+  "local_sandbox_job_id": "6aa5ec4e84e0418fa9ce6a4a909e6ad9",
+  "duration_seconds": 4.038,
+  "started_at": "2026-11-30T21:29:21Z",
+  "finished_at": "2026-11-30T21:29:21Z",
+  "source_sha": "db669227d5932cd071582efb24d3bd5d4aa22fa0",
+  "input_files": [],
+  "output_files": [
+    {
+      "name": "probe_report.json",
+      "path": "artifacts/e8d2a4c6f1b34790a5c2e9f8b1d73564/probe_report.json",
+      "size": 509,
+      "sha256": "ee83dcdf4db38d085c17f5dc6f9f61a89d8919cfad622211ac0c1796d2de2cae"
+    }
+  ],
+  "output_warnings": [],
+  "report": {
+    "status": "ok",
+    "exit_code": 0,
+    "stdout": "{\r\n  \"cloud_root\": \"C:\\\\Users\\\\dbnzd\\\\OneDrive\\\\Рабочий стол\\\\CloudAgent_4\",\r\n  \"top_dirs\": [\r\n    \"_internal\",\r\n    \"agents\",\r\n    \"backups\",\r\n    \"bootstrap\",\r\n    \"cache\",\r\n    \"data\",\r\n    \"docs\",\r\n    \"examples\",\r\n    \"files\",\r\n    \"instructions_cache\",\r\n    \"jobs\",\r\n    \"sandbox\",\r\n    \"updates\"\r\n  ],\r\n  \"files\": {\r\n    \"modal_photo\": {\r\n      \"hits\": [],\r\n      \"found\": null\r\n    },\r\n    \"benefits_badge\": {\r\n      \"hits\": [],\r\n      \"found\": null\r\n    }\r\n  },\r\n  \"status\": \"completed\"\r\n}\r\n",
+    "stderr": "",
+    "duration_sec": 0.399,
+    "files": [],
+    "files_skipped": [],
+    "job": "6aa5ec4e84e0418fa9ce6a4a909e6ad9"
+  }
+}

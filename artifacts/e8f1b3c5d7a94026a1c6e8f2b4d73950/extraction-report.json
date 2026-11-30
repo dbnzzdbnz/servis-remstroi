@@ -1,0 +1,45 @@
+{
+  "status": "ok",
+  "source": {
+    "name": "photolist-renovation-terrace.png",
+    "size": 2343887,
+    "sha256": "6e3cdd3ef3469494a9045475635d1300f4b06c9c962c66a2c8de0363a50f7aa1",
+    "dimensions": [
+      1024,
+      1024
+    ]
+  },
+  "outputs": [
+    {
+      "name": "service-renovation.png",
+      "size": 1429956,
+      "sha256": "eb7318228da89b4d0c3080501c08b1a3036120f9364e8d846e391163c56e0c2e",
+      "dimensions": [
+        1024,
+        512
+      ],
+      "source_y": [
+        0,
+        512
+      ]
+    },
+    {
+      "name": "service-terrace.png",
+      "size": 1479760,
+      "sha256": "367733d9ce4a4d72bcf29228facbddc6d5ab9b264ecd9f004555bbc5fa36263d",
+      "dimensions": [
+        1024,
+        512
+      ],
+      "source_y": [
+        512,
+        1024
+      ]
+    }
+  ],
+  "preview": {
+    "name": "renovation-terrace-preview.png",
+    "size": 296058,
+    "sha256": "c70b51da4a32d9fbb5f755c835c57ad9b17b11d62c0a783c726f5c21f8d65917"
+  }
+}

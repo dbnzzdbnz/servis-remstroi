@@ -1,0 +1,34 @@
+{
+  "schema": "chat-cloud-result/v2",
+  "job_id": "ea31b7c95d2f4a608c7e1b3d9f5a2468",
+  "stream_id": "stream_22036b923f",
+  "stream_name": "ОТ ФУНДАМЕНТА ДА КРОВЛИ",
+  "repository": "dbnzzdbnz/servis-remstroi",
+  "branch": "main",
+  "status": "completed",
+  "local_sandbox_job_id": "0c50c5c9fee64088b7d468fa6dd5f793",
+  "duration_seconds": 10.364,
+  "started_at": "2026-11-30T12:47:13Z",
+  "finished_at": "2026-11-30T12:47:13Z",
+  "source_sha": "e01758e262cf5ede09ea8e2618f1b28c045c468d",
+  "input_files": [],
+  "output_files": [
+    {
+      "name": "write_api_diagnostic.json",
+      "path": "artifacts/ea31b7c95d2f4a608c7e1b3d9f5a2468/write_api_diagnostic.json",
+      "size": 3245,
+      "sha256": "0a38ae461cfd6b64f6edeced3c6a21042fc1d984f6fb6423d6a3b50a091cdb09"
+    }
+  ],
+  "output_warnings": [],
+  "report": {
+    "status": "ok",
+    "exit_code": 0,
+    "stdout": "{\r\n  \"status\": \"completed\",\r\n  \"capabilities\": {\r\n    \"ok\": true,\r\n    \"value\": {\r\n      \"handler_version\": \"2.4.1\",\r\n      \"api_version\": 2,\r\n      \"php_version\": \"8.5.13\",\r\n      \"sapi\": \"apache2handler\",\r\n      \"extensions\": {\r\n        \"pdo_drivers\": [\r\n          \"dblib\",\r\n          \"firebird\",\r\n          \"mysql\",\r\n          \"odbc\",\r\n          \"pgsql\",\r\n          \"sqlite\"\r\n        ],\r\n        \"zip\": true,\r\n        \"curl\": true,\r\n        \"mbstring\": true,\r\n        \"mysqli\": true\r\n      },\r\n      \"features\": {\r\n        \"pagination\": true,\r\n        \"recursive_inventory\": true,\r\n        \"inventory_snapshots\": true,\r\n        \"sha256\": true,\r\n        \"resumable_upload\": true,\r\n        \"backup_list_restore\": true,\r\n        \"zip_create\": true,\r\n        \"zip_list_test_extract\": true,\r\n        \"database\": false,\r\n        \"database_export\": false,\r\n        \"database_table_backups\": false,\r\n        \"database_write\": false,\r\n        \"database_group_restore\": false,\r\n        \"database_idempotency\": false\r\n      },\r\n      \"limits\": {\r\n        \"list_page_max\": 1000,\r\n        \"walk_page_max\": 500,\r\n        \"read_write_chunk_bytes\": 1048576,\r\n        \"upload_chunk_bytes\": 1048576,\r\n        \"walk_scan_max_entries\": 500000,\r\n        \"upload_session_max_age_seconds\": 86400,\r\n        \"inventory_snapshot_max_age_seconds\": 3600\r\n      }\r\n    }\r\n  },\r\n  \"index_exists\": {\r\n    \"ok\": true,\r\n    \"value\": false\r\n  },\r\n  \"assets_keep_exists\": {\r\n    \"ok\": false,\r\n    \"error_type\": \"SbxError\",\r\n    \"error\": \"Файловая операция отклонена. Проверьте путь, права доступа и защиту секретных файлов.\"\r\n  },\r\n  \"assets_list\": {\r\n    \"ok\": false,\r\n    \"error_type\": \"SbxError\",\r\n    \"error\": \"Файловая операция отклонена. Проверьте путь, права доступа и защиту секретных файлов.\"\r\n  },\r\n  \"root_list\": {\r\n    \"ok\": true,\r\n    \"value\": [\r\n      {\r\n        \"name\": \"cloud-agent\",\r\n        \"path\": \"cloud-agent\",\r\n        \"type\": \"directory\",\r\n        \"size\": null,\r\n        \"modified\": 1796038640\r\n      },\r\n      {\r\n        \"name\": \"config\",\r\n        \"path\": \"config\",\r\n        \"type\": \"directory\",\r\n        \"size\": null,\r\n        \"modified\": 1796039480\r\n      },\r\n      {\r\n        \"name\": \"Варианты логотипов Servis-Remstroi.png\",\r\n        \"path\": \"Варианты логотипов Servis-Remstroi.png\",\r\n        \"type\": \"file\",\r\n        \"size\": 1422100,\r\n        \"modified\": 1796038711\r\n      },\r\n      {\r\n        \"name\": \"ДревДом_ уют и надежность деревянного дома.png\",\r\n        \"path\": \"ДревДом_ уют и надежность деревянного дома.png\",\r\n        \"type\": \"file\",\r\n        \"size\": 2647621,\r\n        \"modified\": 1796038715\r\n      }\r\n    ]\r\n  },\r\n  \"index_stat\": {\r\n    \"ok\": false,\r\n    \"error_type\": \"SbxFileNotFoundError\",\r\n    \"error\": \"Запрошенный файл или путь не найден.\"\r\n  },\r\n  \"signatures\": {\r\n    \"write_file\": \"(path, source, overwrite=False, upload_id=None, chunk_size=1048576)\",\r\n    \"exists\": \"(path)\",\r\n    \"list_all\": \"(path='', limit=1000)\",\r\n    \"stat\": \"(path)\"\r\n  }\r\n}\r\n",
+    "stderr": "",
+    "duration_sec": 6.153,
+    "files": [],
+    "files_skipped": [],
+    "job": "0c50c5c9fee64088b7d468fa6dd5f793"
+  }
+}

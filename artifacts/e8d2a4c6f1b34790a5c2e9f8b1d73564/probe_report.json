@@ -1,0 +1,29 @@
+{
+  "cloud_root": "C:\\Users\\dbnzd\\OneDrive\\Рабочий стол\\CloudAgent_4",
+  "top_dirs": [
+    "_internal",
+    "agents",
+    "backups",
+    "bootstrap",
+    "cache",
+    "data",
+    "docs",
+    "examples",
+    "files",
+    "instructions_cache",
+    "jobs",
+    "sandbox",
+    "updates"
+  ],
+  "files": {
+    "modal_photo": {
+      "hits": [],
+      "found": null
+    },
+    "benefits_badge": {
+      "hits": [],
+      "found": null
+    }
+  },
+  "status": "completed"
+}

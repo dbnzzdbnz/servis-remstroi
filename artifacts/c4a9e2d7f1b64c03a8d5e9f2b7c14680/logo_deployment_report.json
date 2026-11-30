@@ -1,0 +1,98 @@
+{
+  "job_id": "c4a9e2d7f1b64c03a8d5e9f2b7c14680",
+  "status": "published",
+  "writes": [
+    {
+      "path": "servis-logo-6.png",
+      "result": {
+        "upload_id": "26affe13125336c503ebd3864e91c910",
+        "path": "servis-logo-6.png",
+        "bytes": 1581220,
+        "sha256": "a0dcdc626aa6d7d6fcfe964e04b66bf91c54bc2240c84a2995f69df8f798d021",
+        "backup": {
+          "schema": "cloud-agent-site-file-backup/v1",
+          "remote_path": "servis-logo-6.png",
+          "backup_path": "C:\\Users\\dbnzd\\OneDrive\\Рабочий стол\\CloudAgent_4\\backups\\site_files\\20261130T151834049094Z-b47b53\\servis-logo-6.png.bak",
+          "created_at": "2026-11-30T15:18:34.762566+00:00",
+          "size_bytes": 206570,
+          "sha256": "9a92d8773681f3ba2a5a0d1524659e7e4f8bf3113294256848343d00e0a51d46"
+        },
+        "committed": true
+      },
+      "verified_sha256": "a0dcdc626aa6d7d6fcfe964e04b66bf91c54bc2240c84a2995f69df8f798d021"
+    }
+  ],
+  "source": {
+    "size": 1053059,
+    "sha256": "0e9aa2346dfb30ac49d81af79a2cb03a265a1191b722964b920a8e821bd65a47",
+    "dimensions": [
+      1584,
+      672
+    ],
+    "format": "PNG RGB 8-bit"
+  },
+  "processed_logo": {
+    "dimensions": [
+      1608,
+      696
+    ],
+    "format": "PNG RGBA",
+    "source_content_bbox": [
+      0,
+      0,
+      1583,
+      671
+    ],
+    "padding_px": 12,
+    "removed_background_fraction": 0.1581,
+    "feathered_source_pixels": 583821,
+    "retained_source_pixels": 312333,
+    "output_alpha_pixels": {
+      "transparent": 223014,
+      "partial": 583821,
+      "opaque": 312333
+    },
+    "size": 1581220,
+    "sha256": "a0dcdc626aa6d7d6fcfe964e04b66bf91c54bc2240c84a2995f69df8f798d021"
+  },
+  "capabilities": {
+    "handler_version": "2.4.1",
+    "api_version": 2,
+    "features": {
+      "pagination": true,
+      "recursive_inventory": true,
+      "inventory_snapshots": true,
+      "sha256": true,
+      "resumable_upload": true,
+      "backup_list_restore": true,
+      "zip_create": true,
+      "zip_list_test_extract": true,
+      "database": false,
+      "database_export": false,
+      "database_table_backups": false,
+      "database_write": false,
+      "database_group_restore": false,
+      "database_idempotency": false
+    }
+  },
+  "old_site_logo": {
+    "sha256": "9a92d8773681f3ba2a5a0d1524659e7e4f8bf3113294256848343d00e0a51d46",
+    "raw": {
+      "path": "servis-logo-6.png",
+      "size": 206570,
+      "sha256": "9a92d8773681f3ba2a5a0d1524659e7e4f8bf3113294256848343d00e0a51d46"
+    }
+  },
+  "http_root": {
+    "status": 200,
+    "content_type": "text/html; charset=utf-8"
+  },
+  "http_logo": {
+    "status": 200,
+    "content_type": "image/png",
+    "length": 1581220,
+    "sha256": "a0dcdc626aa6d7d6fcfe964e04b66bf91c54bc2240c84a2995f69df8f798d021",
+    "expected_sha256": "a0dcdc626aa6d7d6fcfe964e04b66bf91c54bc2240c84a2995f69df8f798d021",
+    "url": "https://servis-remstroi.ru/servis-logo-6.png?v=a0dcdc626aa6"
+  }
+}

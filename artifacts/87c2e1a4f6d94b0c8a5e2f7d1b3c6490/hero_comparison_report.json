@@ -1,0 +1,28 @@
+{
+  "status": "completed",
+  "images": [
+    {
+      "name": "original-hero.png",
+      "size": 889508,
+      "sha256": "7112f72ae4765981ae62567d6d67186c0f5a672b62c37e6de7be2048351ef8a1",
+      "width": 754,
+      "height": 435,
+      "channels": 3
+    },
+    {
+      "name": "generated-hero.png",
+      "size": 3415998,
+      "sha256": "ab528dbe74e4f62357affb476d755fde8654d46fe40305af15c497a0f0864c7b",
+      "width": 1536,
+      "height": 1024,
+      "channels": 3
+    }
+  ],
+  "preview": {
+    "name": "hero_comparison.png",
+    "width": 1200,
+    "height": 400,
+    "size": 1323915,
+    "sha256": "19adfd6f8ecec4774bf2781de42a44440a5eec96842af6f5c6e26a7bf293c00a"
+  }
+}

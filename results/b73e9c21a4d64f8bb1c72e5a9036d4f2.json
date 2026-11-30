@@ -1,0 +1,46 @@
+{
+  "schema": "chat-cloud-result/v2",
+  "job_id": "b73e9c21a4d64f8bb1c72e5a9036d4f2",
+  "stream_id": "stream_22036b923f",
+  "stream_name": "ОТ ФУНДАМЕНТА ДА КРОВЛИ",
+  "repository": "dbnzzdbnz/servis-remstroi",
+  "branch": "main",
+  "status": "completed",
+  "local_sandbox_job_id": "d75e4c018b5f4b33a2ddbf1fb8e034e3",
+  "duration_seconds": 30.14,
+  "started_at": "2026-11-30T12:25:21Z",
+  "finished_at": "2026-11-30T12:25:21Z",
+  "source_sha": "c08000ca6ce5c7d1077658d3a97e575eb2ff05cc",
+  "input_files": [],
+  "output_files": [
+    {
+      "name": "site_source_audit.json",
+      "path": "artifacts/b73e9c21a4d64f8bb1c72e5a9036d4f2/site_source_audit.json",
+      "size": 2769,
+      "sha256": "1e79b8dc10201c2676ef26dc79b45764c9487c70f11b3fc9b4b7128c4d375641"
+    },
+    {
+      "name": "Варианты логотипов Servis-Remstroi.png",
+      "path": "artifacts/b73e9c21a4d64f8bb1c72e5a9036d4f2/Варианты логотипов Servis-Remstroi.png",
+      "size": 1422100,
+      "sha256": "5d7cf46875dc054b1730ad5a7dbb2e4ff6f0b8fa279fd3e0e6f1ef9de2eb56ab"
+    },
+    {
+      "name": "ДревДом_ уют и надежность деревянного дома.png",
+      "path": "artifacts/b73e9c21a4d64f8bb1c72e5a9036d4f2/ДревДом_ уют и надежность деревянного дома.png",
+      "size": 2647621,
+      "sha256": "8d587edbff8fba5b41664e86b64c9907e37a6359981ff4e16df8826e4bf6a38e"
+    }
+  ],
+  "output_warnings": [],
+  "report": {
+    "status": "ok",
+    "exit_code": 0,
+    "stdout": "{\r\n  \"status\": \"completed\",\r\n  \"scope\": \"website root; config subtree explicitly excluded\",\r\n  \"handler_version\": \"2.4.1\",\r\n  \"features\": {\r\n    \"pagination\": true,\r\n    \"recursive_inventory\": true,\r\n    \"inventory_snapshots\": true,\r\n    \"sha256\": true,\r\n    \"resumable_upload\": true,\r\n    \"backup_list_restore\": true,\r\n    \"zip_create\": true,\r\n    \"zip_list_test_extract\": true,\r\n    \"database\": false,\r\n    \"database_export\": false,\r\n    \"database_table_backups\": false,\r\n    \"database_write\": false,\r\n    \"database_group_restore\": false,\r\n    \"database_idempotency\": false\r\n  },\r\n  \"image_libraries\": {\r\n    \"PIL\": false,\r\n    \"cv2\": false,\r\n    \"numpy\": false\r\n  },\r\n  \"root_entries\": [\r\n    {\r\n      \"path\": \"cloud-agent\",\r\n      \"name\": \"cloud-agent\",\r\n      \"type\": \"directory\",\r\n      \"size\": null,\r\n      \"modified\": 1796038640\r\n    },\r\n    {\r\n      \"path\": \"Варианты логотипов Servis-Remstroi.png\",\r\n      \"name\": \"Варианты логотипов Servis-Remstroi.png\",\r\n      \"type\": \"file\",\r\n      \"size\": 1422100,\r\n      \"modified\": 1796038711\r\n    },\r\n    {\r\n      \"path\": \"ДревДом_ уют и надежность деревянного дома.png\",\r\n      \"name\": \"ДревДом_ уют и надежность деревянного дома.png\",\r\n      \"type\": \"file\",\r\n      \"size\": 2647621,\r\n      \"modified\": 1796038715\r\n    }\r\n  ],\r\n  \"cloud_agent_directory\": [\r\n    {\r\n      \"path\": \"cloud-agent/updater.php\",\r\n      \"name\": \"updater.php\",\r\n      \"type\": \"file\",\r\n      \"size\": 53165\r\n    }\r\n  ],\r\n  \"source_images\": [\r\n    {\r\n      \"path\": \"Варианты логотипов Servis-Remstroi.png\",\r\n      \"stat\": {\r\n        \"path\": \"Варианты логотипов Servis-Remstroi.png\",\r\n        \"type\": \"file\",\r\n        \"size\": 1422100,\r\n        \"modified\": 1796038711,\r\n        \"permissions\": \"600\"\r\n      },\r\n      \"hash\": {\r\n        \"path\": \"Варианты логотипов Servis-Remstroi.png\",\r\n        \"size\": 1422100,\r\n        \"sha256\": \"5d7cf46875dc054b1730ad5a7dbb2e4ff6f0b8fa279fd3e0e6f1ef9de2eb56ab\"\r\n      },\r\n      \"downloaded_size\": 1422100\r\n    },\r\n    {\r\n      \"path\": \"ДревДом_ уют и надежность деревянного дома.png\",\r\n      \"stat\": {\r\n        \"path\": \"ДревДом_ уют и надежность деревянного дома.png\",\r\n        \"type\": \"file\",\r\n        \"size\": 2647621,\r\n        \"modified\": 1796038715,\r\n        \"permissions\": \"600\"\r\n      },\r\n      \"hash\": {\r\n        \"path\": \"ДревДом_ уют и надежность деревянного дома.png\",\r\n        \"size\": 2647621,\r\n        \"sha256\": \"8d587edbff8fba5b41664e86b64c9907e37a6359981ff4e16df8826e4bf6a38e\"\r\n      },\r\n      \"downloaded_size\": 2647621\r\n    }\r\n  ]\r\n}\r\n",
+    "stderr": "",
+    "duration_sec": 23.026,
+    "files": [],
+    "files_skipped": [],
+    "job": "d75e4c018b5f4b33a2ddbf1fb8e034e3"
+  }
+}

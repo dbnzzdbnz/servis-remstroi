@@ -1,0 +1,65 @@
+{
+  "schema": "chat-cloud-result/v2",
+  "job_id": "b6e3d9a14c7f4b50a2e8c6d1f9b73542",
+  "stream_id": "stream_22036b923f",
+  "stream_name": "ОТ ФУНДАМЕНТА ДА КРОВЛИ",
+  "repository": "dbnzzdbnz/servis-remstroi",
+  "branch": "main",
+  "status": "completed",
+  "local_sandbox_job_id": "91e4eb8a6eec4be8b0e6706e4d180046",
+  "duration_seconds": 19.235,
+  "started_at": "2026-11-30T14:51:59Z",
+  "finished_at": "2026-11-30T14:51:59Z",
+  "source_sha": "2cbaf48a0c4412a391636bec0aaefd34855389e4",
+  "input_files": [
+    {
+      "name": "generated-hero.png",
+      "size": 3415998,
+      "sha256": "ab528dbe74e4f62357affb476d755fde8654d46fe40305af15c497a0f0864c7b",
+      "repository_path": "uploads/b6e3d9a14c7f4b50a2e8c6d1f9b73542/generated-hero.png"
+    }
+  ],
+  "output_files": [
+    {
+      "name": "hero_deploy_report.json",
+      "path": "artifacts/b6e3d9a14c7f4b50a2e8c6d1f9b73542/hero_deploy_report.json",
+      "size": 2178,
+      "sha256": "7ef760e9bab1ecfae1da0c1df10f7fe4aa8671ae24d03e421c0bdfb843c271f2"
+    },
+    {
+      "name": "hero_server_verify.png",
+      "path": "artifacts/b6e3d9a14c7f4b50a2e8c6d1f9b73542/hero_server_verify.png",
+      "size": 3415998,
+      "sha256": "ab528dbe74e4f62357affb476d755fde8654d46fe40305af15c497a0f0864c7b"
+    },
+    {
+      "name": "index_before.html",
+      "path": "artifacts/b6e3d9a14c7f4b50a2e8c6d1f9b73542/index_before.html",
+      "size": 17117,
+      "sha256": "c2703bfc3ade83ff1ab8e1b0de057175b0c749f3e044f0e1ebad206034222f65"
+    },
+    {
+      "name": "index_updated.html",
+      "path": "artifacts/b6e3d9a14c7f4b50a2e8c6d1f9b73542/index_updated.html",
+      "size": 17123,
+      "sha256": "1782c87ccb4a10f3afad9590413d26ca9e2324c52d3b12ac0fa43f51b82edb8d"
+    },
+    {
+      "name": "index_verify.html",
+      "path": "artifacts/b6e3d9a14c7f4b50a2e8c6d1f9b73542/index_verify.html",
+      "size": 17123,
+      "sha256": "1782c87ccb4a10f3afad9590413d26ca9e2324c52d3b12ac0fa43f51b82edb8d"
+    }
+  ],
+  "output_warnings": [],
+  "report": {
+    "status": "ok",
+    "exit_code": 0,
+    "stdout": "{\r\n  \"status\": \"completed\",\r\n  \"operation\": \"deploy generated high-resolution hero photograph\",\r\n  \"uploaded_image\": {\r\n    \"path\": \"servis-hero-house-hq.png\",\r\n    \"width\": 1536,\r\n    \"height\": 1024,\r\n    \"size\": 3415998,\r\n    \"sha256\": \"ab528dbe74e4f62357affb476d755fde8654d46fe40305af15c497a0f0864c7b\",\r\n    \"write\": {\r\n      \"upload_id\": \"ed4d5f4c4877a943f3700fb145f19862\",\r\n      \"path\": \"servis-hero-house-hq.png\",\r\n      \"bytes\": 3415998,\r\n      \"sha256\": \"ab528dbe74e4f62357affb476d755fde8654d46fe40305af15c497a0f0864c7b\",\r\n      \"backup\": null,\r\n      \"committed\": true\r\n    },\r\n    \"readback_verified\": true\r\n  },\r\n  \"updated_page\": {\r\n    \"path\": \"index.html\",\r\n    \"size\": 17123,\r\n    \"sha256\": \"1782c87ccb4a10f3afad9590413d26ca9e2324c52d3b12ac0fa43f51b82edb8d\",\r\n    \"old_sha256\": \"c2703bfc3ade83ff1ab8e1b0de057175b0c749f3e044f0e1ebad206034222f65\",\r\n    \"write\": {\r\n      \"upload_id\": \"7495bc8a3301b13d1d0f97fdfdae4e1c\",\r\n      \"path\": \"index.html\",\r\n      \"bytes\": 17123,\r\n      \"sha256\": \"1782c87ccb4a10f3afad9590413d26ca9e2324c52d3b12ac0fa43f51b82edb8d\",\r\n      \"backup\": {\r\n        \"schema\": \"cloud-agent-site-file-backup/v1\",\r\n        \"remote_path\": \"index.html\",\r\n        \"backup_path\": \"C:\\\\Users\\\\dbnzd\\\\OneDrive\\\\Рабочий стол\\\\CloudAgent_4\\\\backups\\\\site_files\\\\20261130T145149669920Z-120509\\\\index.html.bak\",\r\n        \"created_at\": \"2026-11-30T14:51:50.313210+00:00\",\r\n        \"size_bytes\": 17117,\r\n        \"sha256\": \"c2703bfc3ade83ff1ab8e1b0de057175b0c749f3e044f0e1ebad206034222f65\"\r\n      },\r\n      \"committed\": true\r\n    },\r\n    \"readback_verified\": true\r\n  },\r\n  \"backup\": {\r\n    \"schema\": \"cloud-agent-site-file-backup/v1\",\r\n    \"remote_path\": \"index.html\",\r\n    \"backup_path\": \"C:\\\\Users\\\\dbnzd\\\\OneDrive\\\\Рабочий стол\\\\CloudAgent_4\\\\backups\\\\site_files\\\\20261130T145149669920Z-120509\\\\index.html.bak\",\r\n    \"created_at\": \"2026-11-30T14:51:50.313210+00:00\",\r\n    \"size_bytes\": 17117,\r\n    \"sha256\": \"c2703bfc3ade83ff1ab8e1b0de057175b0c749f3e044f0e1ebad206034222f65\"\r\n  },\r\n  \"old_image_preserved\": {\r\n    \"path\": \"servis-hero-house.png\",\r\n    \"sha256\": \"7112f72ae4765981ae62567d6d67186c0f5a672b62c37e6de7be2048351ef8a1\"\r\n  }\r\n}\r\n",
+    "stderr": "",
+    "duration_sec": 9.566,
+    "files": [],
+    "files_skipped": [],
+    "job": "91e4eb8a6eec4be8b0e6706e4d180046"
+  }
+}

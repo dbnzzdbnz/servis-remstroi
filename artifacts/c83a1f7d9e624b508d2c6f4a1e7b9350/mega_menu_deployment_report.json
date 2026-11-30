@@ -1,0 +1,93 @@
+{
+  "job_id": "c83a1f7d9e624b508d2c6f4a1e7b9350",
+  "status": "published",
+  "tests": {},
+  "writes": [
+    {
+      "path": "index.html",
+      "result": {
+        "upload_id": "707122911e4daf737cca38f503b33613",
+        "path": "index.html",
+        "bytes": 37991,
+        "sha256": "c2146f436524f3aba9d757fe88b5ced124e61cfbe3a6dc47a5c7b99f70130c28",
+        "backup": {
+          "schema": "cloud-agent-site-file-backup/v1",
+          "remote_path": "index.html",
+          "backup_path": "C:\\Users\\dbnzd\\OneDrive\\Рабочий стол\\CloudAgent_4\\backups\\site_files\\20261130T164800780666Z-3b6951\\index.html.bak",
+          "created_at": "2026-11-30T16:48:01.229556+00:00",
+          "size_bytes": 17147,
+          "sha256": "e1f0e942f8ef776143b7a57861f0b1665f83afef48ee3f5afb76d991781ac78a"
+        },
+        "committed": true
+      },
+      "verified_sha256": "c2146f436524f3aba9d757fe88b5ced124e61cfbe3a6dc47a5c7b99f70130c28",
+      "size": 37991
+    }
+  ],
+  "current_index": {
+    "size": 17147,
+    "sha256": "e1f0e942f8ef776143b7a57861f0b1665f83afef48ee3f5afb76d991781ac78a"
+  },
+  "prepared_html": {
+    "size": 37991,
+    "sha256": "c2146f436524f3aba9d757fe88b5ced124e61cfbe3a6dc47a5c7b99f70130c28",
+    "groups": 6,
+    "service_links": 47,
+    "ids": {
+      "primary-nav": 1,
+      "services-mega": 1,
+      "top": 1,
+      "services": 1,
+      "advantages": 1,
+      "about": 1,
+      "process": 1,
+      "reviews": 1,
+      "contacts": 1
+    }
+  },
+  "read_api": {
+    "result": {
+      "path": "C:\\Users\\dbnzd\\OneDrive\\Рабочий стол\\CloudAgent_4\\jobs\\streams\\stream_22036b923f\\c83a1f7d9e624b508d2c6f4a1e7b9350\\output\\index-original.html",
+      "bytes": 17147,
+      "sha256": "e1f0e942f8ef776143b7a57861f0b1665f83afef48ee3f5afb76d991781ac78a",
+      "resumed": false
+    },
+    "verified_sha256": "e1f0e942f8ef776143b7a57861f0b1665f83afef48ee3f5afb76d991781ac78a"
+  },
+  "browser_test": {
+    "available": true,
+    "status": "passed",
+    "desktop": {
+      "mobileDisplay": "none",
+      "navDisplay": "flex",
+      "viewport": 1418,
+      "megaVisible": true,
+      "groupCount": 6,
+      "groupsExpanded": 6
+    },
+    "mobile_before": {
+      "navDisplay": "none",
+      "scrollWidth": 497,
+      "toggleDisplay": "flex",
+      "viewport": 512
+    },
+    "mobile_after": {
+      "firstGroupLinks": 8,
+      "firstGroupOpen": true,
+      "groupCount": 6,
+      "megaVisible": true,
+      "navDisplay": "flex",
+      "scrollWidth": 512,
+      "viewport": 512
+    }
+  },
+  "http_check": {
+    "status_code": 200,
+    "content_type": "text/html; charset=utf-8",
+    "url": "https://servis-remstroi.ru/",
+    "has_menu": true,
+    "has_mobile_button": true,
+    "has_script": true,
+    "has_six_groups": true
+  }
+}

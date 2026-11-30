@@ -1,0 +1,91 @@
+{
+  "status": "completed",
+  "scope": "website root; config subtree explicitly excluded",
+  "handler_version": "2.4.1",
+  "features": {
+    "pagination": true,
+    "recursive_inventory": true,
+    "inventory_snapshots": true,
+    "sha256": true,
+    "resumable_upload": true,
+    "backup_list_restore": true,
+    "zip_create": true,
+    "zip_list_test_extract": true,
+    "database": false,
+    "database_export": false,
+    "database_table_backups": false,
+    "database_write": false,
+    "database_group_restore": false,
+    "database_idempotency": false
+  },
+  "image_libraries": {
+    "PIL": false,
+    "cv2": false,
+    "numpy": false
+  },
+  "root_entries": [
+    {
+      "path": "cloud-agent",
+      "name": "cloud-agent",
+      "type": "directory",
+      "size": null,
+      "modified": 1796038640
+    },
+    {
+      "path": "Варианты логотипов Servis-Remstroi.png",
+      "name": "Варианты логотипов Servis-Remstroi.png",
+      "type": "file",
+      "size": 1422100,
+      "modified": 1796038711
+    },
+    {
+      "path": "ДревДом_ уют и надежность деревянного дома.png",
+      "name": "ДревДом_ уют и надежность деревянного дома.png",
+      "type": "file",
+      "size": 2647621,
+      "modified": 1796038715
+    }
+  ],
+  "cloud_agent_directory": [
+    {
+      "path": "cloud-agent/updater.php",
+      "name": "updater.php",
+      "type": "file",
+      "size": 53165
+    }
+  ],
+  "source_images": [
+    {
+      "path": "Варианты логотипов Servis-Remstroi.png",
+      "stat": {
+        "path": "Варианты логотипов Servis-Remstroi.png",
+        "type": "file",
+        "size": 1422100,
+        "modified": 1796038711,
+        "permissions": "600"
+      },
+      "hash": {
+        "path": "Варианты логотипов Servis-Remstroi.png",
+        "size": 1422100,
+        "sha256": "5d7cf46875dc054b1730ad5a7dbb2e4ff6f0b8fa279fd3e0e6f1ef9de2eb56ab"
+      },
+      "downloaded_size": 1422100
+    },
+    {
+      "path": "ДревДом_ уют и надежность деревянного дома.png",
+      "stat": {
+        "path": "ДревДом_ уют и надежность деревянного дома.png",
+        "type": "file",
+        "size": 2647621,
+        "modified": 1796038715,
+        "permissions": "600"
+      },
+      "hash": {
+        "path": "ДревДом_ уют и надежность деревянного дома.png",
+        "size": 2647621,
+        "sha256": "8d587edbff8fba5b41664e86b64c9907e37a6359981ff4e16df8826e4bf6a38e"
+      },
+      "downloaded_size": 2647621
+    }
+  ]
+}

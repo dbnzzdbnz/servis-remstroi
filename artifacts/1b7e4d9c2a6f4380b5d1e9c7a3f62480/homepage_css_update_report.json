@@ -1,0 +1,7 @@
+{
+  "status": "failed",
+  "target": "index.html",
+  "changes": [],
+  "error_type": "PatternError",
+  "error": "bad escape \\A at position 34"
+}

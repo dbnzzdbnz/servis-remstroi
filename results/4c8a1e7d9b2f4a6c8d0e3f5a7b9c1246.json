@@ -1,0 +1,190 @@
+{
+  "schema": "chat-cloud-result/v2",
+  "job_id": "4c8a1e7d9b2f4a6c8d0e3f5a7b9c1246",
+  "stream_id": "stream_22036b923f",
+  "stream_name": "ОТ ФУНДАМЕНТА ДА КРОВЛИ",
+  "repository": "dbnzzdbnz/servis-remstroi",
+  "branch": "main",
+  "status": "completed",
+  "local_sandbox_job_id": "378b4b1212b84c88895a361988644d68",
+  "duration_seconds": 121.681,
+  "started_at": "2026-11-30T12:57:58Z",
+  "finished_at": "2026-11-30T12:57:58Z",
+  "source_sha": "5ea6b328e952fa2856673fa8c62ad8785ca1181d",
+  "input_files": [],
+  "output_files": [
+    {
+      "name": "homepage_build_report.json",
+      "path": "artifacts/4c8a1e7d9b2f4a6c8d0e3f5a7b9c1246/homepage_build_report.json",
+      "size": 2306,
+      "sha256": "73bedd70a54d0d77e5608e1f5258785384f8e08645c1839c2876abefbd008893"
+    },
+    {
+      "name": "homepage/guide.png",
+      "path": "artifacts/4c8a1e7d9b2f4a6c8d0e3f5a7b9c1246/homepage/guide.png",
+      "size": 2647621,
+      "sha256": "8d587edbff8fba5b41664e86b64c9907e37a6359981ff4e16df8826e4bf6a38e"
+    },
+    {
+      "name": "homepage/index.html",
+      "path": "artifacts/4c8a1e7d9b2f4a6c8d0e3f5a7b9c1246/homepage/index.html",
+      "size": 15807,
+      "sha256": "228a87deaadb697320c022af2ce8d15596f3a5bf7bd878832d08b89bf2ec1cea"
+    },
+    {
+      "name": "homepage/logo.png",
+      "path": "artifacts/4c8a1e7d9b2f4a6c8d0e3f5a7b9c1246/homepage/logo.png",
+      "size": 1422100,
+      "sha256": "5d7cf46875dc054b1730ad5a7dbb2e4ff6f0b8fa279fd3e0e6f1ef9de2eb56ab"
+    },
+    {
+      "name": "homepage/servis-about-house.png",
+      "path": "artifacts/4c8a1e7d9b2f4a6c8d0e3f5a7b9c1246/homepage/servis-about-house.png",
+      "size": 214055,
+      "sha256": "79d60c1313df485ca34ece3f5d9fb704f1f83fb528ea492c559a9e4c5630f802"
+    },
+    {
+      "name": "homepage/servis-cta-house.png",
+      "path": "artifacts/4c8a1e7d9b2f4a6c8d0e3f5a7b9c1246/homepage/servis-cta-house.png",
+      "size": 40095,
+      "sha256": "eece60e28b50321a6dae1ff75800dbe95de119dc929e99e052cd80bd9f6f13b3"
+    },
+    {
+      "name": "homepage/servis-footer-wood.png",
+      "path": "artifacts/4c8a1e7d9b2f4a6c8d0e3f5a7b9c1246/homepage/servis-footer-wood.png",
+      "size": 440103,
+      "sha256": "92c2ae6f8ea5f307be14776b56157de9aeea21643c9e1846917095771066f48a"
+    },
+    {
+      "name": "homepage/servis-foundation.png",
+      "path": "artifacts/4c8a1e7d9b2f4a6c8d0e3f5a7b9c1246/homepage/servis-foundation.png",
+      "size": 29021,
+      "sha256": "11771e2919469e24b56d94f7fcf5ba2012bff4ea7aba66cbfcf4f728bfec2102"
+    },
+    {
+      "name": "homepage/servis-hero-house.png",
+      "path": "artifacts/4c8a1e7d9b2f4a6c8d0e3f5a7b9c1246/homepage/servis-hero-house.png",
+      "size": 889508,
+      "sha256": "7112f72ae4765981ae62567d6d67186c0f5a672b62c37e6de7be2048351ef8a1"
+    },
+    {
+      "name": "homepage/servis-insulation.png",
+      "path": "artifacts/4c8a1e7d9b2f4a6c8d0e3f5a7b9c1246/homepage/servis-insulation.png",
+      "size": 33259,
+      "sha256": "3d1a6b092a51bdc968fe75a00eac6fa50f4d6db8ed209282772070155b9bec47"
+    },
+    {
+      "name": "homepage/servis-logo-6.png",
+      "path": "artifacts/4c8a1e7d9b2f4a6c8d0e3f5a7b9c1246/homepage/servis-logo-6.png",
+      "size": 206570,
+      "sha256": "9a92d8773681f3ba2a5a0d1524659e7e4f8bf3113294256848343d00e0a51d46"
+    },
+    {
+      "name": "homepage/servis-logs.png",
+      "path": "artifacts/4c8a1e7d9b2f4a6c8d0e3f5a7b9c1246/homepage/servis-logs.png",
+      "size": 32489,
+      "sha256": "2eebc2375e23a49d9f69489bbf36fdcbde5d521629ed911950c759ec9ed0a402"
+    },
+    {
+      "name": "homepage/servis-review-couple.png",
+      "path": "artifacts/4c8a1e7d9b2f4a6c8d0e3f5a7b9c1246/homepage/servis-review-couple.png",
+      "size": 15753,
+      "sha256": "5e18f8e396e7d031b6acdda5d01a988638cccd6e1e63f9605d5b878868e33f52"
+    },
+    {
+      "name": "homepage/servis-roof.png",
+      "path": "artifacts/4c8a1e7d9b2f4a6c8d0e3f5a7b9c1246/homepage/servis-roof.png",
+      "size": 32920,
+      "sha256": "ca296ac83536a31743fefccc157743c2f944b2cb7de831b871d81f3c4b0ac002"
+    },
+    {
+      "name": "homepage/servis-terrace.png",
+      "path": "artifacts/4c8a1e7d9b2f4a6c8d0e3f5a7b9c1246/homepage/servis-terrace.png",
+      "size": 33856,
+      "sha256": "46ffcf74b33cefde44e4506b52ce32097a273d1df0c50238c9bb38f083680743"
+    },
+    {
+      "name": "homepage/verify-index.html",
+      "path": "artifacts/4c8a1e7d9b2f4a6c8d0e3f5a7b9c1246/homepage/verify-index.html",
+      "size": 15807,
+      "sha256": "228a87deaadb697320c022af2ce8d15596f3a5bf7bd878832d08b89bf2ec1cea"
+    },
+    {
+      "name": "homepage/verify-servis-about-house.png",
+      "path": "artifacts/4c8a1e7d9b2f4a6c8d0e3f5a7b9c1246/homepage/verify-servis-about-house.png",
+      "size": 214055,
+      "sha256": "79d60c1313df485ca34ece3f5d9fb704f1f83fb528ea492c559a9e4c5630f802"
+    },
+    {
+      "name": "homepage/verify-servis-cta-house.png",
+      "path": "artifacts/4c8a1e7d9b2f4a6c8d0e3f5a7b9c1246/homepage/verify-servis-cta-house.png",
+      "size": 40095,
+      "sha256": "eece60e28b50321a6dae1ff75800dbe95de119dc929e99e052cd80bd9f6f13b3"
+    },
+    {
+      "name": "homepage/verify-servis-footer-wood.png",
+      "path": "artifacts/4c8a1e7d9b2f4a6c8d0e3f5a7b9c1246/homepage/verify-servis-footer-wood.png",
+      "size": 440103,
+      "sha256": "92c2ae6f8ea5f307be14776b56157de9aeea21643c9e1846917095771066f48a"
+    },
+    {
+      "name": "homepage/verify-servis-foundation.png",
+      "path": "artifacts/4c8a1e7d9b2f4a6c8d0e3f5a7b9c1246/homepage/verify-servis-foundation.png",
+      "size": 29021,
+      "sha256": "11771e2919469e24b56d94f7fcf5ba2012bff4ea7aba66cbfcf4f728bfec2102"
+    },
+    {
+      "name": "homepage/verify-servis-hero-house.png",
+      "path": "artifacts/4c8a1e7d9b2f4a6c8d0e3f5a7b9c1246/homepage/verify-servis-hero-house.png",
+      "size": 889508,
+      "sha256": "7112f72ae4765981ae62567d6d67186c0f5a672b62c37e6de7be2048351ef8a1"
+    },
+    {
+      "name": "homepage/verify-servis-insulation.png",
+      "path": "artifacts/4c8a1e7d9b2f4a6c8d0e3f5a7b9c1246/homepage/verify-servis-insulation.png",
+      "size": 33259,
+      "sha256": "3d1a6b092a51bdc968fe75a00eac6fa50f4d6db8ed209282772070155b9bec47"
+    },
+    {
+      "name": "homepage/verify-servis-logo-6.png",
+      "path": "artifacts/4c8a1e7d9b2f4a6c8d0e3f5a7b9c1246/homepage/verify-servis-logo-6.png",
+      "size": 206570,
+      "sha256": "9a92d8773681f3ba2a5a0d1524659e7e4f8bf3113294256848343d00e0a51d46"
+    },
+    {
+      "name": "homepage/verify-servis-logs.png",
+      "path": "artifacts/4c8a1e7d9b2f4a6c8d0e3f5a7b9c1246/homepage/verify-servis-logs.png",
+      "size": 32489,
+      "sha256": "2eebc2375e23a49d9f69489bbf36fdcbde5d521629ed911950c759ec9ed0a402"
+    },
+    {
+      "name": "homepage/verify-servis-review-couple.png",
+      "path": "artifacts/4c8a1e7d9b2f4a6c8d0e3f5a7b9c1246/homepage/verify-servis-review-couple.png",
+      "size": 15753,
+      "sha256": "5e18f8e396e7d031b6acdda5d01a988638cccd6e1e63f9605d5b878868e33f52"
+    },
+    {
+      "name": "homepage/verify-servis-roof.png",
+      "path": "artifacts/4c8a1e7d9b2f4a6c8d0e3f5a7b9c1246/homepage/verify-servis-roof.png",
+      "size": 32920,
+      "sha256": "ca296ac83536a31743fefccc157743c2f944b2cb7de831b871d81f3c4b0ac002"
+    },
+    {
+      "name": "homepage/verify-servis-terrace.png",
+      "path": "artifacts/4c8a1e7d9b2f4a6c8d0e3f5a7b9c1246/homepage/verify-servis-terrace.png",
+      "size": 33856,
+      "sha256": "46ffcf74b33cefde44e4506b52ce32097a273d1df0c50238c9bb38f083680743"
+    }
+  ],
+  "output_warnings": [],
+  "report": {
+    "status": "ok",
+    "exit_code": 0,
+    "stdout": "{\r\n  \"job_id\": \"4c8a1e7d9b2f4a6c8d0e3f5a7b9c1246\",\r\n  \"status\": \"completed\",\r\n  \"created_files\": [\r\n    {\r\n      \"path\": \"index.html\",\r\n      \"size\": 15807,\r\n      \"sha256\": \"228a87deaadb697320c022af2ce8d15596f3a5bf7bd878832d08b89bf2ec1cea\"\r\n    },\r\n    {\r\n      \"path\": \"servis-logo-6.png\",\r\n      \"size\": 206570,\r\n      \"sha256\": \"9a92d8773681f3ba2a5a0d1524659e7e4f8bf3113294256848343d00e0a51d46\"\r\n    },\r\n    {\r\n      \"path\": \"servis-hero-house.png\",\r\n      \"size\": 889508,\r\n      \"sha256\": \"7112f72ae4765981ae62567d6d67186c0f5a672b62c37e6de7be2048351ef8a1\"\r\n    },\r\n    {\r\n      \"path\": \"servis-foundation.png\",\r\n      \"size\": 29021,\r\n      \"sha256\": \"11771e2919469e24b56d94f7fcf5ba2012bff4ea7aba66cbfcf4f728bfec2102\"\r\n    },\r\n    {\r\n      \"path\": \"servis-logs.png\",\r\n      \"size\": 32489,\r\n      \"sha256\": \"2eebc2375e23a49d9f69489bbf36fdcbde5d521629ed911950c759ec9ed0a402\"\r\n    },\r\n    {\r\n      \"path\": \"servis-insulation.png\",\r\n      \"size\": 33259,\r\n      \"sha256\": \"3d1a6b092a51bdc968fe75a00eac6fa50f4d6db8ed209282772070155b9bec47\"\r\n    },\r\n    {\r\n      \"path\": \"servis-roof.png\",\r\n      \"size\": 32920,\r\n      \"sha256\": \"ca296ac83536a31743fefccc157743c2f944b2cb7de831b871d81f3c4b0ac002\"\r\n    },\r\n    {\r\n      \"path\": \"servis-terrace.png\",\r\n      \"size\": 33856,\r\n      \"sha256\": \"46ffcf74b33cefde44e4506b52ce32097a273d1df0c50238c9bb38f083680743\"\r\n    },\r\n    {\r\n      \"path\": \"servis-about-house.png\",\r\n      \"size\": 214055,\r\n      \"sha256\": \"79d60c1313df485ca34ece3f5d9fb704f1f83fb528ea492c559a9e4c5630f802\"\r\n    },\r\n    {\r\n      \"path\": \"servis-review-couple.png\",\r\n      \"size\": 15753,\r\n      \"sha256\": \"5e18f8e396e7d031b6acdda5d01a988638cccd6e1e63f9605d5b878868e33f52\"\r\n    },\r\n    {\r\n      \"path\": \"servis-cta-house.png\",\r\n      \"size\": 40095,\r\n      \"sha256\": \"eece60e28b50321a6dae1ff75800dbe95de119dc929e99e052cd80bd9f6f13b3\"\r\n    },\r\n    {\r\n      \"path\": \"servis-footer-wood.png\",\r\n      \"size\": 440103,\r\n      \"sha256\": \"92c2ae6f8ea5f307be14776b56157de9aeea21643c9e1846917095771066f48a\"\r\n    }\r\n  ],\r\n  \"source_dimensions\": {\r\n    \"logo\": [\r\n      1536,\r\n      1024\r\n    ],\r\n    \"guide\": [\r\n      1024,\r\n      1536\r\n    ]\r\n  },\r\n  \"html_validation\": {\r\n    \"local_image_refs\": 10,\r\n    \"missing\": [],\r\n    \"section_count\": 5,\r\n    \"div_open_close_equal\": true,\r\n    \"status\": \"passed\"\r\n  }\r\n}\r\n",
+    "stderr": "",
+    "duration_sec": 96.093,
+    "files": [],
+    "files_skipped": [],
+    "job": "378b4b1212b84c88895a361988644d68"
+  }
+}

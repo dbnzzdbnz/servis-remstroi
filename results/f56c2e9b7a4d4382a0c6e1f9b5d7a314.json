@@ -1,0 +1,64 @@
+{
+  "schema": "chat-cloud-result/v2",
+  "job_id": "f56c2e9b7a4d4382a0c6e1f9b5d7a314",
+  "stream_id": "stream_22036b923f",
+  "stream_name": "ОТ ФУНДАМЕНТА ДА КРОВЛИ",
+  "repository": "dbnzzdbnz/servis-remstroi",
+  "branch": "main",
+  "status": "completed",
+  "local_sandbox_job_id": "f4fbf019558c465f96d71c97b6853a7c",
+  "duration_seconds": 15.783,
+  "started_at": "2026-11-30T20:03:34Z",
+  "finished_at": "2026-11-30T20:03:34Z",
+  "source_sha": "52e5a11bc1d7c7d9fd0aa2f305dbeef0f2575788",
+  "input_files": [],
+  "output_files": [
+    {
+      "name": "hero-wave.svg",
+      "path": "artifacts/f56c2e9b7a4d4382a0c6e1f9b5d7a314/hero-wave.svg",
+      "size": 438,
+      "sha256": "3ed39369adc2f34810148175f6b9a3b800680bead48c68600ff79103c9f1befd"
+    },
+    {
+      "name": "implementation_report.json",
+      "path": "artifacts/f56c2e9b7a4d4382a0c6e1f9b5d7a314/implementation_report.json",
+      "size": 2972,
+      "sha256": "efda9fd2938a691c01d85c29266c4940d124ac62072d11a509063ab52c7d4ee0"
+    },
+    {
+      "name": "index_before.html",
+      "path": "artifacts/f56c2e9b7a4d4382a0c6e1f9b5d7a314/index_before.html",
+      "size": 72750,
+      "sha256": "d9d3cc50612a3f2f34ca637d98e38033d5ae8d4f265318a68480534633aeff38"
+    },
+    {
+      "name": "site_capabilities.json",
+      "path": "artifacts/f56c2e9b7a4d4382a0c6e1f9b5d7a314/site_capabilities.json",
+      "size": 1088,
+      "sha256": "873642b590e49edb9ee2b142fd765acefe26e9e7ac308058c971a416d66a4665"
+    },
+    {
+      "name": "social-max.svg",
+      "path": "artifacts/f56c2e9b7a4d4382a0c6e1f9b5d7a314/social-max.svg",
+      "size": 73787,
+      "sha256": "f3336151ae8a34c652a152102e821b075d2c94a5062d035246f69330bbcf0efb"
+    },
+    {
+      "name": "social-whatsapp.svg",
+      "path": "artifacts/f56c2e9b7a4d4382a0c6e1f9b5d7a314/social-whatsapp.svg",
+      "size": 1216,
+      "sha256": "8fb209a53a61618c3483594b3e070481a35575d6aaecbe00a6fe386670c8fb1c"
+    }
+  ],
+  "output_warnings": [],
+  "report": {
+    "status": "ok",
+    "exit_code": 0,
+    "stdout": "{\r\n  \"job_id\": \"f56c2e9b7a4d4382a0c6e1f9b5d7a314\",\r\n  \"status\": \"error\",\r\n  \"changes\": [\r\n    \"Обновлена шапка: телефон, регион, WhatsApp и официальный знак MAX без надписи.\",\r\n    \"Удалён текстовый блок SERVIS-REMSTROI из hero.\",\r\n    \"Иконка бесплатного выезда заменена на тематический знак геометки и рулетки.\"\r\n  ],\r\n  \"warnings\": [\r\n    \"Пакет WhatsApp от Meta не удалось извлечь автоматически; использован SVG Simple Icons, без изменения геометрии знака.\",\r\n    \"Контактная панель уже существует; повторная вставка пропущена.\"\r\n  ],\r\n  \"inventory_count\": 28,\r\n  \"before\": {\r\n    \"bytes\": 72750,\r\n    \"sha256\": \"d9d3cc50612a3f2f34ca637d98e38033d5ae8d4f265318a68480534633aeff38\",\r\n    \"read\": \"{'path': 'C:\\\\\\\\Users\\\\\\\\dbnzd\\\\\\\\OneDrive\\\\\\\\Рабочий стол\\\\\\\\CloudAgent_4\\\\\\\\jobs\\\\\\\\streams\\\\\\\\stream_22036b923f\\\\\\\\f56c2e9b7a4d4382a0c6e1f9b5d7a314\\\\\\\\output\\\\\\\\index_before.html', 'bytes': 72750, 'sha256': 'd9d3cc50612a3f2f34ca637d98e38033d5ae8d4f265318a68480534633aeff38', 'resumed': False}\"\r\n  },\r\n  \"max_asset\": {\r\n    \"source\": \"https://st.max.ru/brandbook/max-colored.zip\",\r\n    \"archive_entry\": \"Max colored.svg\",\r\n    \"archive_entries\": [\r\n      \"Max colored.svg\",\r\n      \"__MACOSX/._Max colored.svg\"\r\n    ],\r\n    \"viewbox\": \"0 0 100 100\",\r\n    \"aspect_ratio\": 1.0,\r\n    \"sha256\": \"5caa61a4b0731d0d89421b4fb24f41433025e5aea59155a14cf3a3fada6c9174\"\r\n  },\r\n  \"whatsapp_asset\": {\r\n    \"source\": \"Simple Icons fallback (Meta ZIP was not exposed by the resource page)\",\r\n    \"url\": \"https://cdn.jsdelivr.net/npm/simple-icons@v14/icons/whatsapp.svg\",\r\n    \"sha256\": \"8fb209a53a61618c3483594b3e070481a35575d6aaecbe00a6fe386670c8fb1c\"\r\n  },\r\n  \"validation_before_write\": {\r\n    \"MAX header icon\": true,\r\n    \"MAX drawer icon\": false,\r\n    \"no visible MAX wordmark\": false,\r\n    \"brand text removed\": true,\r\n    \"thematic free-visit\": true,\r\n    \"hero wave\": true,\r\n    \"correct phone\": true,\r\n    \"region label\": true,\r\n    \"email\": true,\r\n    \"drawer\": true,\r\n    \"map\": true,\r\n    \"two-column modal\": true,\r\n    \"mask + consent\": true,\r\n    \"floating buttons\": false,\r\n    \"navigation hover\": true\r\n  },\r\n  \"error\": \"RuntimeError('Проверка HTML не пройдена: [\\\"MAX drawer icon\\\", \\\"no visible MAX wordmark\\\", \\\"floating buttons\\\"]')\",\r\n  \"traceback\": \"Traceback (most recent call last):\\n  File \\\"C:\\\\Users\\\\dbnzd\\\\AppData\\\\Local\\\\Temp\\\\sandbox_3ev320vb\\\\task.py\\\", line 527, in <module>\\n    raise RuntimeError(\\\"Проверка HTML не пройдена: \\\" + json.dumps([k for k,v in checks.items() if not v], ensure_ascii=False))\\nRuntimeError: Проверка HTML не пройдена: [\\\"MAX drawer icon\\\", \\\"no visible MAX wordmark\\\", \\\"floating buttons\\\"]\\n\"\r\n}\r\n",
+    "stderr": "",
+    "duration_sec": 6.621,
+    "files": [],
+    "files_skipped": [],
+    "job": "f4fbf019558c465f96d71c97b6853a7c"
+  }
+}

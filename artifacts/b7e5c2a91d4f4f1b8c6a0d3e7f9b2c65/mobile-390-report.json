@@ -1,0 +1,114 @@
+{
+  "job_id": "b7e5c2a91d4f4f1b8c6a0d3e7f9b2c65",
+  "status": "completed",
+  "mobile_390": {
+    "bodyWidth": 390,
+    "devicePixelRatio": 1,
+    "docWidth": 390,
+    "elements": {
+      ".brand": {
+        "height": 42.5,
+        "left": 9,
+        "right": 121,
+        "width": 112,
+        "x": 9
+      },
+      ".header-contact": {
+        "height": 38,
+        "left": 183.4,
+        "right": 381,
+        "width": 197.6,
+        "x": 183.4
+      },
+      ".header-contact-trigger": {
+        "height": 38,
+        "left": 183.4,
+        "right": 311,
+        "width": 127.6,
+        "x": 183.4
+      },
+      ".header-inner": {
+        "height": 82,
+        "left": 0,
+        "right": 390,
+        "width": 390,
+        "x": 0
+      },
+      ".header-social-max": {
+        "height": 28,
+        "left": 347,
+        "right": 381,
+        "width": 34,
+        "x": 347
+      },
+      ".header-social-wa": {
+        "height": 28,
+        "left": 315,
+        "right": 343,
+        "width": 28,
+        "x": 315
+      },
+      ".mobile-menu-toggle": {
+        "height": 42,
+        "left": 127,
+        "right": 169,
+        "width": 42,
+        "x": 127
+      },
+      ".site-header": {
+        "height": 92,
+        "left": 0,
+        "right": 390,
+        "width": 390,
+        "x": 0
+      }
+    },
+    "floating": [
+      {
+        "height": 48,
+        "left": 330,
+        "right": 378,
+        "width": 48,
+        "x": 330
+      },
+      {
+        "height": 48,
+        "left": 330,
+        "right": 378,
+        "width": 48,
+        "x": 330
+      },
+      {
+        "height": 40,
+        "left": 334,
+        "right": 374,
+        "width": 40,
+        "x": 334
+      }
+    ],
+    "headerHeight": 92,
+    "innerHeight": 82,
+    "innerWidth": 390,
+    "outerWidth": 390,
+    "viewportWidth": 390
+  },
+  "sticky_mobile": {
+    "down": {
+      "docWidth": 390,
+      "headerClass": "site-header is-sticky is-compact is-hidden",
+      "innerHeight": 57
+    },
+    "up": {
+      "docWidth": 390,
+      "headerClass": "site-header is-sticky is-compact",
+      "innerHeight": 57
+    }
+  },
+  "drawer_390": {
+    "docWidth": 390,
+    "open": true,
+    "viewport": 390,
+    "width": 390
+  },
+  "error": "ElementNotInteractableException()"
+}

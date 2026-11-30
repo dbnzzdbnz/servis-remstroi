@@ -1,0 +1,34 @@
+{
+  "schema": "chat-cloud-result/v2",
+  "job_id": "b7d3e9a1f5c24680a4c6e8f2b1d73594",
+  "stream_id": "stream_22036b923f",
+  "stream_name": "ОТ ФУНДАМЕНТА ДА КРОВЛИ",
+  "repository": "dbnzzdbnz/servis-remstroi",
+  "branch": "main",
+  "status": "completed",
+  "local_sandbox_job_id": "2cae64ff5a1c492db7d6660b30520978",
+  "duration_seconds": 6.188,
+  "started_at": "2026-11-30T21:33:15Z",
+  "finished_at": "2026-11-30T21:33:15Z",
+  "source_sha": "966ae3ffb6cbb0d19e6a6054353e66c5a4ee4d7d",
+  "input_files": [],
+  "output_files": [
+    {
+      "name": "probe_report.json",
+      "path": "artifacts/b7d3e9a1f5c24680a4c6e8f2b1d73594/probe_report.json",
+      "size": 375,
+      "sha256": "afaf708c798527e8e71520c35309b76fb6d22482dea2a10f216a37867d33da24"
+    }
+  ],
+  "output_warnings": [],
+  "report": {
+    "status": "ok",
+    "exit_code": 0,
+    "stdout": "{\r\n  \"search_roots\": [\r\n    \"C:\\\\Users\\\\dbnzd\\\\OneDrive\\\\Рабочий стол\\\\CloudAgent_4\\\\cache\",\r\n    \"C:\\\\Users\\\\dbnzd\\\\OneDrive\\\\Рабочий стол\\\\CloudAgent_4\\\\sandbox\",\r\n    \"C:\\\\Users\\\\dbnzd\\\\AppData\\\\Local\\\\Temp\",\r\n    \"C:\\\\Users\\\\dbnzd\\\\AppData\\\\Local\\\\Temp\"\r\n  ],\r\n  \"files\": {\r\n    \"crazyrouter_gpt-image-2_01.png\": []\r\n  },\r\n  \"status\": \"completed\"\r\n}\r\n",
+    "stderr": "",
+    "duration_sec": 2.191,
+    "files": [],
+    "files_skipped": [],
+    "job": "2cae64ff5a1c492db7d6660b30520978"
+  }
+}

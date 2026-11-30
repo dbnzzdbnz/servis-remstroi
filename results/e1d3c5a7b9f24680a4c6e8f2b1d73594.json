@@ -1,0 +1,40 @@
+{
+  "schema": "chat-cloud-result/v2",
+  "job_id": "e1d3c5a7b9f24680a4c6e8f2b1d73594",
+  "stream_id": "stream_22036b923f",
+  "stream_name": "ОТ ФУНДАМЕНТА ДА КРОВЛИ",
+  "repository": "dbnzzdbnz/servis-remstroi",
+  "branch": "main",
+  "status": "completed",
+  "local_sandbox_job_id": "0b2ee13a648f49b19fa190fea501a6d7",
+  "duration_seconds": 6.127,
+  "started_at": "2026-11-30T21:03:15Z",
+  "finished_at": "2026-11-30T21:03:15Z",
+  "source_sha": "0b8914bf7b0d7984a278a08e6426f6d1ac98fb80",
+  "input_files": [],
+  "output_files": [
+    {
+      "name": "before.html",
+      "path": "artifacts/e1d3c5a7b9f24680a4c6e8f2b1d73594/before.html",
+      "size": 72750,
+      "sha256": "d9d3cc50612a3f2f34ca637d98e38033d5ae8d4f265318a68480534633aeff38"
+    },
+    {
+      "name": "implementation_report.json",
+      "path": "artifacts/e1d3c5a7b9f24680a4c6e8f2b1d73594/implementation_report.json",
+      "size": 467,
+      "sha256": "7b534d5963958fa83fe76ac2f4fdb6d9a2d299fe63a5d9d7c0603d7efa356de8"
+    }
+  ],
+  "output_warnings": [],
+  "report": {
+    "status": "ok",
+    "exit_code": 0,
+    "stdout": "{\r\n  \"job_id\": \"e1d3c5a7b9f24680a4c6e8f2b1d73594\",\r\n  \"status\": \"error\",\r\n  \"error\": \"ValueError(\\\"could not convert string to float: '0 0 100 100'\\\")\",\r\n  \"traceback\": \"Traceback (most recent call last):\\n  File \\\"C:\\\\Users\\\\dbnzd\\\\AppData\\\\Local\\\\Temp\\\\sandbox_hb8b6kfs\\\\task.py\\\", line 39, in <module>\\n    nums=[float(x) for x in re.split(r\\\"[\\\\\\\\s,]+\\\",vb.group(1).strip())]\\n          ~~~~~^^^\\nValueError: could not convert string to float: '0 0 100 100'\\n\"\r\n}\r\n",
+    "stderr": "",
+    "duration_sec": 1.699,
+    "files": [],
+    "files_skipped": [],
+    "job": "0b2ee13a648f49b19fa190fea501a6d7"
+  }
+}

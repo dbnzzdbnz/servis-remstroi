@@ -1,0 +1,45 @@
+{
+  "schema": "cloud-agent-manifest/v1",
+  "package": "CloudAgent",
+  "package_version": "1.5.0",
+  "protocol_version": "chat-cloud-job/v2",
+  "updated_at": "2026-11-30T11:53:43Z",
+  "managed_files": {
+    "docs/GITHUB_CONTENTS_API_FIX_RU.md": "092faa014c1e6a51e3992acb212f235592568e11de2d6ccc1f250a1b53c93426",
+    "docs/REPOSITORY_SYNC_RU.md": "83237e481f48e71705af1a41a4d61918059e80653ac318fae7cd172ade95ef1b",
+    "docs/RESTORE_RUNTIME_RU.md": "5647fc18bb78ce7b410c0928c79fbf2d55f307bad9b7e84202a8961487bd19b0",
+    "examples/job_template.json": "1a1a7b1bb8a599ffb4ed82b24a95a60990c97a4260e8a56c789446debff91c4e",
+    "package.json": "70f6426e22e0ad4af3364de537cb87eddf2af65470de5ec8a1bd3ae27086cc06",
+    "prompts/README_RU.md": "8b163277222395007b2339169ba601ff09ae607fa28c14b6cef372ac8154498e"
+  },
+  "ignored_files": {
+    "README.md": {
+      "local_sha256": "ae5c0b26cdf00f4dd796b31a62889a7fe64161a61136ae6409a3c61f96338129",
+      "remote_sha256": "31f626f22f082dd37f4848841159a45fab3231036370c8cc1d63dd8444adeb19"
+    },
+    "artifacts/.gitkeep": {
+      "local_sha256": "11955cdf8dce2ea9ce6fb6e701902dd1d161f7b25473820bc133b9c9742161b0",
+      "remote_sha256": "e96315eb03fd09d68c344c7f6044fdd0e21a20259dd6552e7ee586f9526bdf59"
+    },
+    "completed/.gitkeep": {
+      "local_sha256": "11955cdf8dce2ea9ce6fb6e701902dd1d161f7b25473820bc133b9c9742161b0",
+      "remote_sha256": "e96315eb03fd09d68c344c7f6044fdd0e21a20259dd6552e7ee586f9526bdf59"
+    },
+    "inbox/.gitkeep": {
+      "local_sha256": "11955cdf8dce2ea9ce6fb6e701902dd1d161f7b25473820bc133b9c9742161b0",
+      "remote_sha256": "e96315eb03fd09d68c344c7f6044fdd0e21a20259dd6552e7ee586f9526bdf59"
+    },
+    "results/.gitkeep": {
+      "local_sha256": "11955cdf8dce2ea9ce6fb6e701902dd1d161f7b25473820bc133b9c9742161b0",
+      "remote_sha256": "e96315eb03fd09d68c344c7f6044fdd0e21a20259dd6552e7ee586f9526bdf59"
+    },
+    "running/.gitkeep": {
+      "local_sha256": "11955cdf8dce2ea9ce6fb6e701902dd1d161f7b25473820bc133b9c9742161b0",
+      "remote_sha256": "e96315eb03fd09d68c344c7f6044fdd0e21a20259dd6552e7ee586f9526bdf59"
+    },
+    "uploads/.gitkeep": {
+      "local_sha256": "11955cdf8dce2ea9ce6fb6e701902dd1d161f7b25473820bc133b9c9742161b0",
+      "remote_sha256": "e96315eb03fd09d68c344c7f6044fdd0e21a20259dd6552e7ee586f9526bdf59"
+    }
+  }
+}

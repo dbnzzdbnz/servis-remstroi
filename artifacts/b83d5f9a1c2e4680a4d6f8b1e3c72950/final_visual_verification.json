@@ -1,0 +1,209 @@
+{
+  "job_id": "b83d5f9a1c2e4680a4d6f8b1e3c72950",
+  "site": "https://servis-remstroi.ru/",
+  "http_root": {
+    "status": 200,
+    "length": 43464,
+    "contains_six_cards": true,
+    "contains_six_photo_icons": true
+  },
+  "http_images": [
+    {
+      "name": "service-foundation.png",
+      "status": 200,
+      "content_type": "image/png",
+      "size": 1387590,
+      "sha256": "ce9720acc4342d7114e01144d8257ef7e9b7f98377b4e8fdb80692ef75d8e992"
+    },
+    {
+      "name": "service-roof.png",
+      "status": 200,
+      "content_type": "image/png",
+      "size": 1289745,
+      "sha256": "acadef6e35aee6889d70a92425f90452d644de0c01dfa526b1ddb77a594f46bd"
+    },
+    {
+      "name": "service-exterior.png",
+      "status": 200,
+      "content_type": "image/png",
+      "size": 1433082,
+      "sha256": "7d6e0cc4ce0dcd569fc7cf20aaac0b3221ffa7ed2be39a263254484f394bb86e"
+    },
+    {
+      "name": "service-interior.png",
+      "status": 200,
+      "content_type": "image/png",
+      "size": 1345620,
+      "sha256": "dc49f5c2c3c20a1ae11c46d9eb303f99b71241db89ae6c03940f37a3a3f1eb85"
+    },
+    {
+      "name": "service-renovation.png",
+      "status": 200,
+      "content_type": "image/png",
+      "size": 1429956,
+      "sha256": "eb7318228da89b4d0c3080501c08b1a3036120f9364e8d846e391163c56e0c2e"
+    },
+    {
+      "name": "service-terrace.png",
+      "status": 200,
+      "content_type": "image/png",
+      "size": 1479760,
+      "sha256": "367733d9ce4a4d72bcf29228facbddc6d5ab9b264ecd9f004555bbc5fa36263d"
+    }
+  ],
+  "desktop": {
+    "categories": 6,
+    "childFont": "12.5px",
+    "linksColumns": "180.5px 180.5px",
+    "linksPadding": "18px",
+    "megaOpen": true,
+    "navLinks": [
+      {
+        "background": "rgba(255, 255, 255, 0.7)",
+        "borderRadius": "999px",
+        "text": "Преимущества"
+      },
+      {
+        "background": "rgba(255, 255, 255, 0.7)",
+        "borderRadius": "999px",
+        "text": "Этапы"
+      },
+      {
+        "background": "rgba(255, 255, 255, 0.7)",
+        "borderRadius": "999px",
+        "text": "Наши работы"
+      },
+      {
+        "background": "rgba(255, 255, 255, 0.7)",
+        "borderRadius": "999px",
+        "text": "Отзывы"
+      },
+      {
+        "background": "rgba(255, 255, 255, 0.7)",
+        "borderRadius": "999px",
+        "text": "Контакты"
+      }
+    ],
+    "numbers": 0,
+    "parentFont": "15.5px",
+    "photoIcons": [
+      {
+        "height": 512,
+        "src": "service-foundation.png",
+        "width": 1024
+      },
+      {
+        "height": 512,
+        "src": "service-roof.png",
+        "width": 1024
+      },
+      {
+        "height": 512,
+        "src": "service-exterior.png",
+        "width": 1024
+      },
+      {
+        "height": 512,
+        "src": "service-interior.png",
+        "width": 1024
+      },
+      {
+        "height": 512,
+        "src": "service-renovation.png",
+        "width": 1024
+      },
+      {
+        "height": 512,
+        "src": "service-terrace.png",
+        "width": 1024
+      }
+    ],
+    "plusControls": 0,
+    "serviceCards": 6,
+    "serviceImages": [
+      {
+        "height": 512,
+        "src": "service-foundation.png",
+        "width": 1024
+      },
+      {
+        "height": 512,
+        "src": "service-roof.png",
+        "width": 1024
+      },
+      {
+        "height": 512,
+        "src": "service-exterior.png",
+        "width": 1024
+      },
+      {
+        "height": 512,
+        "src": "service-interior.png",
+        "width": 1024
+      },
+      {
+        "height": 512,
+        "src": "service-renovation.png",
+        "width": 1024
+      },
+      {
+        "height": 512,
+        "src": "service-terrace.png",
+        "width": 1024
+      }
+    ],
+    "servicesButtonBackground": "linear-gradient(112deg, rgb(255, 233, 109) 0%, rgb(255, 210, 26) 58%, rgb(255, 191, 0) 100%)",
+    "viewport": 1418
+  },
+  "mobile": {
+    "categories": 6,
+    "clientWidth": 390,
+    "firstGroupLinks": 8,
+    "firstGroupOpen": true,
+    "menuOpen": true,
+    "mobileLinksColumns": "308px",
+    "mobileToggleDisplay": "flex",
+    "navButtons": [
+      {
+        "height": 44,
+        "text": "Преимущества",
+        "width": 360
+      },
+      {
+        "height": 44,
+        "text": "Этапы",
+        "width": 360
+      },
+      {
+        "height": 44,
+        "text": "Наши работы",
+        "width": 360
+      },
+      {
+        "height": 44,
+        "text": "Отзывы",
+        "width": 360
+      },
+      {
+        "height": 44,
+        "text": "Контакты",
+        "width": 360
+      }
+    ],
+    "navDisplay": "flex",
+    "photoIcons": [
+      1024,
+      1024,
+      1024,
+      1024,
+      1024,
+      1024
+    ],
+    "scrollWidth": 390,
+    "serviceCards": 6,
+    "viewport": 390
+  },
+  "browser_test": {
+    "status": "passed"
+  }
+}

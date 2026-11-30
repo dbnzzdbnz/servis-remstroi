@@ -1,0 +1,60 @@
+{
+  "status": "completed",
+  "walk_result_type": "list",
+  "walk_count": 6,
+  "paths": [
+    {
+      "path": "cloud-agent",
+      "type": "directory",
+      "size": null
+    },
+    {
+      "path": "cloud-agent/updater.php",
+      "type": "file",
+      "size": 53165
+    },
+    {
+      "path": "Варианты логотипов Servis-Remstroi.png",
+      "type": "file",
+      "size": 1422100
+    },
+    {
+      "path": "ДревДом_ уют и надежность деревянного дома.png",
+      "type": "file",
+      "size": 2647621
+    }
+  ],
+  "tools": {
+    "convert": "C:\\WINDOWS\\system32\\convert.EXE",
+    "magick": null,
+    "ffmpeg": null,
+    "vipsthumbnail": null,
+    "pngcrush": null
+  },
+  "python_modules": {
+    "PIL": false,
+    "cv2": false,
+    "numpy": false,
+    "wand": false,
+    "imageio": false,
+    "cairosvg": false,
+    "png": false,
+    "pyvips": false
+  },
+  "images": [
+    {
+      "path": "Варианты логотипов Servis-Remstroi.png",
+      "bytes": 1422100,
+      "sha256": "5d7cf46875dc054b1730ad5a7dbb2e4ff6f0b8fa279fd3e0e6f1ef9de2eb56ab",
+      "width": 1536,
+      "height": 1024
+    },
+    {
+      "path": "ДревДом_ уют и надежность деревянного дома.png",
+      "bytes": 2647621,
+      "sha256": "8d587edbff8fba5b41664e86b64c9907e37a6359981ff4e16df8826e4bf6a38e",
+      "width": 1024,
+      "height": 1536
+    }
+  ]
+}

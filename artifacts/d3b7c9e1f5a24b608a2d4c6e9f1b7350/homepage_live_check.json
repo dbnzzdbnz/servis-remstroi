@@ -1,0 +1,36 @@
+{
+  "status": "completed",
+  "server_files": [
+    {
+      "path": "index.html",
+      "size": 17117,
+      "sha256": "c2703bfc3ade83ff1ab8e1b0de057175b0c749f3e044f0e1ebad206034222f65",
+      "expected_sha256": "c2703bfc3ade83ff1ab8e1b0de057175b0c749f3e044f0e1ebad206034222f65",
+      "matches_expected": true
+    },
+    {
+      "path": "servis-logo-6.png",
+      "size": 206570,
+      "sha256": "9a92d8773681f3ba2a5a0d1524659e7e4f8bf3113294256848343d00e0a51d46",
+      "expected_sha256": "9a92d8773681f3ba2a5a0d1524659e7e4f8bf3113294256848343d00e0a51d46",
+      "matches_expected": true
+    },
+    {
+      "path": "servis-hero-house.png",
+      "size": 889508,
+      "sha256": "7112f72ae4765981ae62567d6d67186c0f5a672b62c37e6de7be2048351ef8a1",
+      "expected_sha256": "7112f72ae4765981ae62567d6d67186c0f5a672b62c37e6de7be2048351ef8a1",
+      "matches_expected": true
+    }
+  ],
+  "http_check": {
+    "url_configured": true,
+    "status_code": 200,
+    "content_type": "text/html; charset=utf-8",
+    "url_host": "servis-remstroi.ru",
+    "has_glass_header": true,
+    "has_hero_glow": true,
+    "has_consultation": true,
+    "has_five_services": true
+  }
+}

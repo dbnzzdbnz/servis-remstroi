@@ -1,0 +1,59 @@
+{
+  "schema": "chat-cloud-result/v2",
+  "job_id": "b4c6d8e0f2a14375a9c1e3b5d7f90426",
+  "stream_id": "stream_22036b923f",
+  "stream_name": "ОТ ФУНДАМЕНТА ДА КРОВЛИ",
+  "repository": "dbnzzdbnz/servis-remstroi",
+  "branch": "main",
+  "status": "completed",
+  "local_sandbox_job_id": "1b33edbebc60497f8f2b952ace7eaf6e",
+  "duration_seconds": 19.476,
+  "started_at": "2026-11-30T17:58:20Z",
+  "finished_at": "2026-11-30T17:58:20Z",
+  "source_sha": "03151a6d6bef7d8a22518775765d615b0eac9c5c",
+  "input_files": [
+    {
+      "name": "photolist-foundation-roof.png",
+      "size": 2266464,
+      "sha256": "b2146f650112b1c4d7954189024cddba14813eaac3f20f05acaba4fd0653df4d",
+      "repository_path": "uploads/b4c6d8e0f2a14375a9c1e3b5d7f90426/photolist-foundation-roof.png"
+    }
+  ],
+  "output_files": [
+    {
+      "name": "extraction-report.json",
+      "path": "artifacts/b4c6d8e0f2a14375a9c1e3b5d7f90426/extraction-report.json",
+      "size": 996,
+      "sha256": "3adfe7d8026f0a3aed37eef093111054437865bc28c184e0ce130d55fb0ed1e0"
+    },
+    {
+      "name": "foundation-roof-preview.png",
+      "path": "artifacts/b4c6d8e0f2a14375a9c1e3b5d7f90426/foundation-roof-preview.png",
+      "size": 281781,
+      "sha256": "4b40a1a684ea37664dc38c3d83cb6519f5e24478f40002555bd7942e332b9e4a"
+    },
+    {
+      "name": "service-foundation.png",
+      "path": "artifacts/b4c6d8e0f2a14375a9c1e3b5d7f90426/service-foundation.png",
+      "size": 1387590,
+      "sha256": "ce9720acc4342d7114e01144d8257ef7e9b7f98377b4e8fdb80692ef75d8e992"
+    },
+    {
+      "name": "service-roof.png",
+      "path": "artifacts/b4c6d8e0f2a14375a9c1e3b5d7f90426/service-roof.png",
+      "size": 1289745,
+      "sha256": "acadef6e35aee6889d70a92425f90452d644de0c01dfa526b1ddb77a594f46bd"
+    }
+  ],
+  "output_warnings": [],
+  "report": {
+    "status": "ok",
+    "exit_code": 0,
+    "stdout": "{\r\n  \"status\": \"ok\",\r\n  \"source\": {\r\n    \"name\": \"photolist-foundation-roof.png\",\r\n    \"size\": 2266464,\r\n    \"sha256\": \"b2146f650112b1c4d7954189024cddba14813eaac3f20f05acaba4fd0653df4d\",\r\n    \"dimensions\": [\r\n      1024,\r\n      1024\r\n    ]\r\n  },\r\n  \"outputs\": [\r\n    {\r\n      \"name\": \"service-foundation.png\",\r\n      \"size\": 1387590,\r\n      \"sha256\": \"ce9720acc4342d7114e01144d8257ef7e9b7f98377b4e8fdb80692ef75d8e992\",\r\n      \"dimensions\": [\r\n        1024,\r\n        512\r\n      ],\r\n      \"source_y\": [\r\n        0,\r\n        512\r\n      ]\r\n    },\r\n    {\r\n      \"name\": \"service-roof.png\",\r\n      \"size\": 1289745,\r\n      \"sha256\": \"acadef6e35aee6889d70a92425f90452d644de0c01dfa526b1ddb77a594f46bd\",\r\n      \"dimensions\": [\r\n        1024,\r\n        512\r\n      ],\r\n      \"source_y\": [\r\n        512,\r\n        1024\r\n      ]\r\n    }\r\n  ],\r\n  \"preview\": {\r\n    \"name\": \"foundation-roof-preview.png\",\r\n    \"size\": 281781,\r\n    \"sha256\": \"4b40a1a684ea37664dc38c3d83cb6519f5e24478f40002555bd7942e332b9e4a\"\r\n  }\r\n}\r\n",
+    "stderr": "",
+    "duration_sec": 8.438,
+    "files": [],
+    "files_skipped": [],
+    "job": "1b33edbebc60497f8f2b952ace7eaf6e"
+  }
+}

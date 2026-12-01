@@ -1,0 +1,10 @@
+{
+  "schema": "chat-cloud-job/v2",
+  "job_id": "inspect_cleanup_api_and_reverify_20261201_1840",
+  "stream_id": "stream_22036b923f",
+  "operation": "python",
+  "filename": "task.py",
+  "timeout_seconds": 1800,
+  "input_files": [],
+  "python_code": "import sbx,json,inspect,urllib.request,urllib.error\napi=sbx.files_v2\nout={\"api_type\":str(type(api)),\"legacy_type\":str(type(getattr(api,\"_legacy\",None)))}\nfor name,obj in [(\"api\",api),(\"legacy\",getattr(api,\"_legacy\",None))]:\n    if obj is None: continue\n    methods=[]\n    for n in dir(obj):\n        if not n.startswith(\"_\") or n in [\"_call\",\"_path\"]:\n            try: v=getattr(obj,n)\n            except Exception: continue\n            if callable(v):\n                try: sig=str(inspect.signature(v))\n                except Exception: sig=\"?\"\n                methods.append({\"name\":n,\"sig\":sig})\n    out[name+\"_methods\"]=methods\ntry: out[\"capabilities\"]=api.capabilities()\nexcept Exception as e: out[\"capabilities_error\"]=repr(e)\np=\"__page_hero_preview_qa_83f2.php\"\ntry:\n    st=api.stat(p)\n    out[\"preview_file_stat\"]=st\n    tmp=\"/tmp/check_stale_preview.php\"\n    api.read_to_file(p,tmp)\n    b=open(tmp,\"rb\").read()\n    out[\"preview_file_content\"]=b.decode(\"utf-8\",\"replace\")[:200]\nexcept Exception as e: out[\"preview_file_stat_error\"]=repr(e)\ndef get(url):\n    try:\n        req=urllib.request.Request(url,headers={\"Accept\":\"text/html\"})\n        with urllib.request.urlopen(req,timeout=15) as r: return {\"status\":r.status,\"body\":r.read(500).decode(\"utf-8\",\"replace\")}\n    except urllib.error.HTTPError as e:return {\"status\":e.code,\"body\":e.read(500).decode(\"utf-8\",\"replace\")}\n    except Exception as e:return {\"error\":repr(e)}\nout[\"preview_http\"]=get(\"https://servis-remstroi.ru/\"+p)\nout[\"home_http\"]=get(\"https://servis-remstroi.ru/\")\nprint(json.dumps(out,ensure_ascii=False,default=str))\n"
+}

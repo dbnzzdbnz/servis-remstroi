@@ -1,0 +1,27 @@
+{
+  "schema": "chat-cloud-result/v2",
+  "job_id": "e8b3c5a1d7f24960a4c6e8f2b1d73590",
+  "stream_id": "stream_22036b923f",
+  "stream_name": "ОТ ФУНДАМЕНТА ДА КРОВЛИ",
+  "repository": "dbnzzdbnz/servis-remstroi",
+  "branch": "main",
+  "status": "completed",
+  "local_sandbox_job_id": "ab643fd7a8994e73b74c78701f8193dc",
+  "duration_seconds": 16.186,
+  "started_at": "2026-12-01T11:39:25Z",
+  "finished_at": "2026-12-01T11:39:25Z",
+  "source_sha": "222e0323d83f5d7a2dae70149c74c78c6ef9db26",
+  "input_files": [],
+  "output_files": [],
+  "output_warnings": [],
+  "report": {
+    "status": "ok",
+    "exit_code": 0,
+    "stdout": "{\"status\": \"browser_qa_ok\", \"http_status\": 200, \"desktop_initial\": {\"header_class\": \"site-header\", \"background\": \"rgba(255, 255, 255, 0.6)\", \"backdrop\": \"blur(24px) saturate(1.7)\", \"webkit_backdrop\": \"\"}, \"desktop_sticky\": {\"header_class\": \"site-header\", \"background\": \"rgba(255, 255, 255, 0.6)\", \"backdrop\": \"blur(24px) saturate(1.7)\", \"filter_parent\": \"none\", \"box_shadow\": \"rgba(35, 65, 18, 0.14) 0px 14px 34px 0px, rgba(255, 255, 255, 0.82) 0px 1px 0px 0px inset\"}, \"cta_rects\": {\"button\": {\"bottom\": 3069.5625, \"center\": 3041.5625, \"fontSize\": \"13.44px\", \"height\": 56, \"marginTop\": \"0px\", \"top\": 3013.5625}, \"phone\": {\"bottom\": 3063.0625, \"center\": 3041.5625, \"fontSize\": \"12.32px\", \"height\": 43, \"marginTop\": \"0px\", \"top\": 3020.0625}, \"email\": {\"bottom\": 3124.5625, \"center\": 3103.0625, \"fontSize\": \"12.32px\", \"height\": 43, \"marginTop\": \"0px\", \"top\": 3081.5625}}, \"cta_before_display\": \"none\", \"cta_background_image\": \"linear-gradient(101deg, rgb(33, 106, 19) 0%, rgba(32, 101, 16, 0.99) 38%, rgba(29, 90, 16, 0.9) 52%, rgba(25, 72, 14, 0.58) 70%, rgba(21, 57, 12, 0.18) 100%), url(\\\"https://servis-remstroi.ru/servis-hero-house-hq.png\\\")\", \"computed_font_sizes\": {\"body\": \"17px\", \".nav\": \"15.68px\", \".cta-description\": \"17.92px\", \".cta h2\": \"42.54px\", \".hero h1\": \"59.556px\", \".footer-nav a\": \"14.56px\"}, \"desktop_width\": {\"sw\": 1403, \"w\": 1403}, \"mobile_width\": {\"sw\": 497, \"w\": 497}, \"mobile_email\": {\"bottom\": 2293.65625, \"fontSize\": \"11.2px\", \"height\": 41, \"marginTop\": \"0px\", \"top\": 2252.65625, \"visible\": true, \"width\": 248.59375}, \"checks\": {\"sticky_class_added\": false, \"sticky_glass_present\": true, \"sticky_filter_removed\": true, \"email_margin_zero\": true, \"email_aligned_with_phone\": false, \"cta_before_hidden\": true, \"no_radial_cta_background\": true, \"no_desktop_overflow\": true, \"no_mobile_overflow\": true, \"mobile_email_visible\": true}}\r\n",
+    "stderr": "",
+    "duration_sec": 13.452,
+    "files": [],
+    "files_skipped": [],
+    "job": "ab643fd7a8994e73b74c78701f8193dc"
+  }
+}

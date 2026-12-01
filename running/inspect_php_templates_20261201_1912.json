@@ -1,0 +1,11 @@
+{
+  "job_id": "inspect_php_templates_20261201_1912",
+  "status": "running",
+  "started_at": "2026-12-01T15:07:12Z",
+  "source_repository": "dbnzzdbnz/servis-remstroi",
+  "source_branch": "main",
+  "source_sha": "b7d51f5c841d0c78c40340707d44888f131e12d6",
+  "stream_id": "stream_22036b923f",
+  "worker_session_id": "8eb17fdf83aa4338835db0d9ec24c0a4",
+  "claim_id": "a5c0ecebacca4b02a49983be4c6e869f"
+}

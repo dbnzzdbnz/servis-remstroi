@@ -1,0 +1,9 @@
+{
+  "job_id": "correct_zalivka_digit_count_20261201_2350",
+  "stream_id": "stream_22036b923f",
+  "status": "completed",
+  "source_sha": "056612ea1768aeebf908e612404d3758f53a01ee",
+  "result_path": "results/correct_zalivka_digit_count_20261201_2350.json",
+  "output_files": 0,
+  "finished_at": "2026-12-01T16:26:34Z"
+}

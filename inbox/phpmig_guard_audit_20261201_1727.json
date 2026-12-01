@@ -1,0 +1,10 @@
+{
+  "schema": "chat-cloud-job/v2",
+  "job_id": "phpmig_guard_audit_20261201_1727",
+  "stream_id": "stream_22036b923f",
+  "operation": "python",
+  "filename": "task.py",
+  "timeout_seconds": 1800,
+  "input_files": [],
+  "python_code": "import sbx,json,hashlib,urllib.request,urllib.error\napi=sbx.files_v2\nout={}\nfor p in [\"includes/.htaccess\",\"pages/.htaccess\",\"index.html\",\"cloud-agent/updater.php\",\"config/.htaccess\",\".htaccess\",\"index.php\"]:\n    try:\n        tmp=\"/tmp/read_\"+p.replace(\"/\",\"_\")\n        api.read_to_file(p,tmp)\n        b=open(tmp,\"rb\").read()\n        out[p]={\"sha256\":hashlib.sha256(b).hexdigest(),\"bytes\":len(b),\"content_repr\":repr(b[:400]) if p.endswith(\".htaccess\") else None}\n    except Exception as e: out[p]={\"error\":repr(e)}\nfor p in [\"https://servis-remstroi.ru/includes/.htaccess\",\"https://servis-remstroi.ru/pages/.htaccess\"]:\n    try:\n        with urllib.request.urlopen(p,timeout=15) as r: out[p]={\"status\":r.status,\"body\":r.read(300).decode(\"utf-8\",\"replace\")}\n    except urllib.error.HTTPError as e: out[p]={\"status\":e.code,\"body\":e.read(300).decode(\"utf-8\",\"replace\")}\n    except Exception as e: out[p]={\"error\":repr(e)}\nprint(json.dumps(out,ensure_ascii=False))\n"
+}

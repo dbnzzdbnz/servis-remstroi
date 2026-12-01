@@ -1,0 +1,27 @@
+{
+  "schema": "chat-cloud-result/v2",
+  "job_id": "qa_mobile_header_visual_20261201_2004",
+  "stream_id": "stream_22036b923f",
+  "stream_name": "ОТ ФУНДАМЕНТА ДА КРОВЛИ",
+  "repository": "dbnzzdbnz/servis-remstroi",
+  "branch": "main",
+  "status": "completed",
+  "local_sandbox_job_id": "3b3ad35e065e450faa396368322f09bf",
+  "duration_seconds": 23.792,
+  "started_at": "2026-12-01T15:30:55Z",
+  "finished_at": "2026-12-01T15:30:55Z",
+  "source_sha": "2849d6f2fb77f5476e2c4322601cc8df6b5ab217",
+  "input_files": [],
+  "output_files": [],
+  "output_warnings": [],
+  "report": {
+    "status": "ok",
+    "exit_code": 0,
+    "stdout": "{\r\n  \"job_id\": \"qa_mobile_header_visual_20261201_2004\",\r\n  \"status\": \"ok\",\r\n  \"browser_available\": true,\r\n  \"checks\": {\r\n    \"all_crumbs_clear_header\": true,\r\n    \"socials_hidden_at_360_390_420\": true,\r\n    \"socials_visible_above_420\": true,\r\n    \"phone_visible_all_widths\": true,\r\n    \"drawer_max_white\": true\r\n  },\r\n  \"browser_error\": null,\r\n  \"responsive_results\": [\r\n    {\r\n      \"breadcrumbs\": {\r\n        \"bottom\": 165,\r\n        \"height\": 17,\r\n        \"top\": 148\r\n      },\r\n      \"crumbBelowHeader\": true,\r\n      \"header\": {\r\n        \"bottom\": 92,\r\n        \"height\": 82,\r\n        \"top\": 10\r\n      },\r\n      \"phoneDisplay\": \"flex\",\r\n      \"socialDisplays\": [\r\n        \"flex\",\r\n        \"flex\"\r\n      ],\r\n      \"width\": 512,\r\n      \"status\": \"complete\"\r\n    },\r\n    {\r\n      \"breadcrumbs\": {\r\n        \"bottom\": 165,\r\n        \"height\": 17,\r\n        \"top\": 148\r\n      },\r\n      \"crumbBelowHeader\": true,\r\n      \"header\": {\r\n        \"bottom\": 92,\r\n        \"height\": 82,\r\n        \"top\": 10\r\n      },\r\n      \"phoneDisplay\": \"flex\",\r\n      \"socialDisplays\": [\r\n        \"flex\",\r\n        \"flex\"\r\n      ],\r\n      \"width\": 512,\r\n      \"status\": \"complete\"\r\n    },\r\n    {\r\n      \"breadcrumbs\": {\r\n        \"bottom\": 165,\r\n        \"height\": 17,\r\n        \"top\": 148\r\n      },\r\n      \"crumbBelowHeader\": true,\r\n      \"header\": {\r\n        \"bottom\": 92,\r\n        \"height\": 82,\r\n        \"top\": 10\r\n      },\r\n      \"phoneDisplay\": \"flex\",\r\n      \"socialDisplays\": [\r\n        \"flex\",\r\n        \"flex\"\r\n      ],\r\n      \"width\": 512,\r\n      \"status\": \"complete\"\r\n    },\r\n    {\r\n      \"breadcrumbs\": {\r\n        \"bottom\": 165,\r\n        \"height\": 17,\r\n        \"top\": 148\r\n      },\r\n      \"crumbBelowHeader\": true,\r\n      \"header\": {\r\n        \"bottom\": 92,\r\n        \"height\": 82,\r\n        \"top\": 10\r\n      },\r\n      \"phoneDisplay\": \"flex\",\r\n      \"socialDisplays\": [\r\n        \"flex\",\r\n        \"flex\"\r\n      ],\r\n      \"width\": 512,\r\n      \"status\": \"complete\"\r\n    },\r\n    {\r\n      \"breadcrumbs\": {\r\n        \"bottom\": 165,\r\n        \"height\": 17,\r\n        \"top\": 148\r\n      },\r\n      \"crumbBelowHeader\": true,\r\n      \"header\": {\r\n        \"bottom\": 92,\r\n        \"height\": 82,\r\n        \"top\": 10\r\n      },\r\n      \"phoneDisplay\": \"flex\",\r\n      \"socialDisplays\": [\r\n        \"flex\",\r\n        \"flex\"\r\n      ],\r\n      \"width\": 746,\r\n      \"status\": \"complete\"\r\n    },\r\n    {\r\n      \"breadcrumbs\": {\r\n        \"bottom\": 183,\r\n        \"height\": 19,\r\n        \"top\": 164\r\n      },\r\n      \"crumbBelowHeader\": true,\r\n      \"header\": {\r\n        \"bottom\": 118,\r\n        \"height\": 104,\r\n        \"top\": 14\r\n      },\r\n      \"phoneDisplay\": \"flex\",\r\n      \"socialDisplays\": [\r\n        \"flex\",\r\n        \"flex\"\r\n      ],\r\n      \"width\": 1343,\r\n      \"status\": \"complete\"\r\n    }\r\n  ],\r\n  \"drawer_max\": {\r\n    \"background\": \"rgb(255, 255, 255)\",\r\n    \"display\": \"flex\"\r\n  }\r\n}\r\n",
+    "stderr": "",
+    "duration_sec": 21.925,
+    "files": [],
+    "files_skipped": [],
+    "job": "3b3ad35e065e450faa396368322f09bf"
+  }
+}

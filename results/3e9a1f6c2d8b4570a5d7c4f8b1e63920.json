@@ -1,0 +1,27 @@
+{
+  "schema": "chat-cloud-result/v2",
+  "job_id": "3e9a1f6c2d8b4570a5d7c4f8b1e63920",
+  "stream_id": "stream_22036b923f",
+  "stream_name": "ОТ ФУНДАМЕНТА ДА КРОВЛИ",
+  "repository": "dbnzzdbnz/servis-remstroi",
+  "branch": "main",
+  "status": "completed",
+  "local_sandbox_job_id": "cb025b080c0e492486d10c6a96375a7d",
+  "duration_seconds": 25.177,
+  "started_at": "2026-12-01T09:16:31Z",
+  "finished_at": "2026-12-01T09:16:31Z",
+  "source_sha": "f56d20b6a70c032f1c2561fe93121f81bec755ef",
+  "input_files": [],
+  "output_files": [],
+  "output_warnings": [],
+  "report": {
+    "status": "ok",
+    "exit_code": 0,
+    "stdout": "{\"status\": \"published_and_qa\", \"before_sha256\": \"d29f408a607b4003225902b1f2dc2d10d66e5aaaf8f13327c454c145df5a00cf\", \"prepared_sha256\": \"810ebb5352284b3f5bbe4c2f4616db4e59d0f38b9823f6fda11cef9805ea9618\", \"readback_sha256\": \"810ebb5352284b3f5bbe4c2f4616db4e59d0f38b9823f6fda11cef9805ea9618\", \"bytes\": 140456, \"browser_qa\": {\"desktop\": {\"buttonAnimation\": \"ctaButtonPulse\", \"clientWidth\": 743, \"emailColor\": \"rgb(255, 255, 255)\", \"oldReviewPresent\": true, \"overflow\": false, \"scrollWidth\": 743, \"slides\": 1}, \"mobile\": {\"buttonWidth\": 314, \"clientWidth\": 390, \"ctaWidth\": 354, \"emailColor\": \"rgb(255, 255, 255)\", \"emailVisible\": true, \"headerInnerOverflow\": \"clip\", \"headerRight\": 383.578125, \"overflow\": false, \"pageRight\": 390, \"reviewWidth\": 354, \"scrollWidth\": 390, \"stepBadge\": {\"front\": false, \"hit\": {\"cls\": \"step\", \"tag\": \"DIV\", \"text\": \"1Консультацияи выезд на объект\"}, \"iconZ\": \"1\", \"left\": 138, \"top\": 249.75, \"z\": \"9\"}, \"viewport\": 390}}, \"backup\": [{\"schema\": \"cloud-agent-site-file-backup/v1\", \"remote_path\": \"index.html\", \"backup_path\": \"C:\\\\Users\\\\dbnzd\\\\OneDrive\\\\Рабочий стол\\\\CloudAgent_4\\\\backups\\\\site_files\\\\20261201T091610153610Z-388f19\\\\index.html.bak\", \"created_at\": \"2026-12-01T09:16:10.698609+00:00\", \"size_bytes\": 148453, \"sha256\": \"82fbf6b0acff025636f6df8959649eca30693d798ffdb66ff620bc7f64ff7727\", \"verified\": true}, {\"schema\": \"cloud-agent-site-file-backup/v1\", \"remote_path\": \"sitemap.xml\", \"backup_path\": \"C:\\\\Users\\\\dbnzd\\\\OneDrive\\\\Рабочий стол\\\\CloudAgent_4\\\\backups\\\\site_files\\\\20261201T091533604451Z-72dfe9\\\\sitemap.xml.bak\", \"created_at\": \"2026-12-01T09:15:34.066062+00:00\", \"size_bytes\": 17426, \"sha256\": \"fa4a87df79d0d3f7f085bd1090f55dbf92dea9a8203f7b514f779c7b131dfb9b\", \"verified\": true}, {\"schema\": \"cloud-agent-site-file-backup/v1\", \"remote_path\": \"site-page-router.php\", \"backup_path\": \"C:\\\\Users\\\\dbnzd\\\\OneDrive\\\\Рабочий стол\\\\CloudAgent_4\\\\backups\\\\site_files\\\\20261201T091527624766Z-247f8f\\\\site-page-router.php.bak\", \"created_at\": \"2026-12-01T09:15:28.683230+00:00\", \"size_bytes\": 1610983, \"sha256\": \"616e5262e3b3a0fc4496c7b61ae4caba3f5b5a10072c09bcca9c3044a1235ee2\", \"verified\": true}, {\"schema\": \"cloud-agent-site-file-backup/v1\", \"remote_path\": \"sitemap.xml\", \"backup_path\": \"C:\\\\Users\\\\dbnzd\\\\OneDrive\\\\Рабочий стол\\\\CloudAgent_4\\\\backups\\\\site_files\\\\20261201T091203203045Z-0d3fcf\\\\sitemap.xml.bak\", \"created_at\": \"2026-12-01T09:12:04.514061+00:00\", \"size_bytes\": 17064, \"sha256\": \"7e37d0d1845e1c7bc86c10ea748be43527fe3be511b65d65c91bb8da9dd6df96\", \"verified\": true}, {\"schema\": \"cloud-agent-site-file-backup/v1\", \"remote_path\": \"site-page-router.php\", \"backup_path\": \"C:\\\\Users\\\\dbnzd\\\\OneDrive\\\\Рабочий стол\\\\CloudAgent_4\\\\backups\\\\site_files\\\\20261201T091157889005Z-cb8d8e\\\\site-page-router.php.bak\", \"created_at\": \"2026-12-01T09:11:59.116977+00:00\", \"size_bytes\": 1578999, \"sha256\": \"7716250867e0265848407ab33060cf18e9bb20a12a6a1b328a9448d7b8ec757b\", \"verified\": true}, {\"schema\": \"cloud-agent-site-file-backup/v1\", \"remote_path\": \"index.html\", \"backup_path\": \"C:\\\\Users\\\\dbnzd\\\\OneDrive\\\\Рабочий стол\\\\CloudAgent_4\\\\backups\\\\site_files\\\\20261201T090905978067Z-aa0a86\\\\index.html.bak\", \"created_at\": \"2026-12-01T09:09:06.439310+00:00\", \"size_bytes\": 119245, \"sha256\": \"b4efaff45afb2d3fbc2fc1eacabd1499a35ffb6955f5e181906f656c13d863eb\", \"verified\": true}]}\r\n",
+    "stderr": "",
+    "duration_sec": 22.554,
+    "files": [],
+    "files_skipped": [],
+    "job": "cb025b080c0e492486d10c6a96375a7d"
+  }
+}

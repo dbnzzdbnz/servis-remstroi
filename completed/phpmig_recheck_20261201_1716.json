@@ -1,0 +1,9 @@
+{
+  "job_id": "phpmig_recheck_20261201_1716",
+  "stream_id": "stream_22036b923f",
+  "status": "completed",
+  "source_sha": "0462950fa6c907e58c7ca4f7e5704463b90a92bf",
+  "result_path": "results/phpmig_recheck_20261201_1716.json",
+  "output_files": 0,
+  "finished_at": "2026-12-01T14:15:02Z"
+}

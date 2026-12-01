@@ -1,0 +1,27 @@
+{
+  "schema": "chat-cloud-result/v2",
+  "job_id": "phpmig_fix_guards_20261201_1729",
+  "stream_id": "stream_22036b923f",
+  "stream_name": "ОТ ФУНДАМЕНТА ДА КРОВЛИ",
+  "repository": "dbnzzdbnz/servis-remstroi",
+  "branch": "main",
+  "status": "completed",
+  "local_sandbox_job_id": "96d92a2f8aa0476db9757615ef6431c8",
+  "duration_seconds": 5.284,
+  "started_at": "2026-12-01T14:23:15Z",
+  "finished_at": "2026-12-01T14:23:15Z",
+  "source_sha": "7ef3e4a66132cc9dceecedbc9494e9ffd3555128",
+  "input_files": [],
+  "output_files": [],
+  "output_warnings": [],
+  "report": {
+    "status": "ok",
+    "exit_code": 0,
+    "stdout": "{\"includes/.htaccess\": {\"write\": {\"upload_id\": \"4be28d17a53aedcbd3755d000e0b7c3f\", \"path\": \"includes/.htaccess\", \"bytes\": 131, \"sha256\": \"bfc3d0d13359d43b1720c1dd6f66363a3c8475293ca5b1f17aed1f2785b23000\", \"backup\": {\"schema\": \"cloud-agent-site-file-backup/v1\", \"remote_path\": \"includes/.htaccess\", \"backup_path\": \"C:\\\\Users\\\\dbnzd\\\\OneDrive\\\\Рабочий стол\\\\CloudAgent_4\\\\backups\\\\site_files\\\\20261201T142312518098Z-f47ec8\\\\includes\\\\.htaccess.bak\", \"created_at\": \"2026-12-01T14:23:12.978996+00:00\", \"size_bytes\": 138, \"sha256\": \"5f24b4477aa372c2ea47bc908ec07c9732f0354e30d48013e3eef25567ddf92d\"}, \"committed\": true}, \"bytes\": 131, \"sha256\": \"bfc3d0d13359d43b1720c1dd6f66363a3c8475293ca5b1f17aed1f2785b23000\", \"exact\": true, \"content\": \"<IfModule mod_authz_core.c>\\nRequire all denied\\n</IfModule>\\n<IfModule !mod_authz_core.c>\\nOrder allow,deny\\nDeny from all\\n</IfModule>\\n\"}, \"pages/.htaccess\": {\"write\": {\"upload_id\": \"bff3ef2539e7708f34f95a7bafd19b92\", \"path\": \"pages/.htaccess\", \"bytes\": 131, \"sha256\": \"bfc3d0d13359d43b1720c1dd6f66363a3c8475293ca5b1f17aed1f2785b23000\", \"backup\": {\"schema\": \"cloud-agent-site-file-backup/v1\", \"remote_path\": \"pages/.htaccess\", \"backup_path\": \"C:\\\\Users\\\\dbnzd\\\\OneDrive\\\\Рабочий стол\\\\CloudAgent_4\\\\backups\\\\site_files\\\\20261201T142313870552Z-ae1355\\\\pages\\\\.htaccess.bak\", \"created_at\": \"2026-12-01T14:23:14.289605+00:00\", \"size_bytes\": 138, \"sha256\": \"5f24b4477aa372c2ea47bc908ec07c9732f0354e30d48013e3eef25567ddf92d\"}, \"committed\": true}, \"bytes\": 131, \"sha256\": \"bfc3d0d13359d43b1720c1dd6f66363a3c8475293ca5b1f17aed1f2785b23000\", \"exact\": true, \"content\": \"<IfModule mod_authz_core.c>\\nRequire all denied\\n</IfModule>\\n<IfModule !mod_authz_core.c>\\nOrder allow,deny\\nDeny from all\\n</IfModule>\\n\"}, \"https://servis-remstroi.ru/includes/\": {\"status\": 403, \"content_type\": \"text/html; charset=iso-8859-1\", \"body\": \"<!DOCTYPE HTML PUBLIC \\\"-//IETF//DTD HTML 2.0//EN\\\">\\n<html><head>\\n<title>403 Forbidden</title>\\n</head><body>\\n<h1>Forbidden</h1>\\n<p>You don't have permission to access this resource.</p>\\n</body></html>\\n\"}, \"https://servis-remstroi.ru/pages/\": {\"status\": 403, \"content_type\": \"text/html; charset=iso-8859-1\", \"body\": \"<!DOCTYPE HTML PUBLIC \\\"-//IETF//DTD HTML 2.0//EN\\\">\\n<html><head>\\n<title>403 Forbidden</title>\\n</head><body>\\n<h1>Forbidden</h1>\\n<p>You don't have permission to access this resource.</p>\\n</body></html>\\n\"}, \"status\": \"ok\"}\r\n",
+    "stderr": "",
+    "duration_sec": 3.414,
+    "files": [],
+    "files_skipped": [],
+    "job": "96d92a2f8aa0476db9757615ef6431c8"
+  }
+}

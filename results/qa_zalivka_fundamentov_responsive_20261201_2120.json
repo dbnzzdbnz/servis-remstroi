@@ -1,0 +1,27 @@
+{
+  "schema": "chat-cloud-result/v2",
+  "job_id": "qa_zalivka_fundamentov_responsive_20261201_2120",
+  "stream_id": "stream_22036b923f",
+  "stream_name": "ОТ ФУНДАМЕНТА ДА КРОВЛИ",
+  "repository": "dbnzzdbnz/servis-remstroi",
+  "branch": "main",
+  "status": "completed",
+  "local_sandbox_job_id": "ac05227953084fe1a9addb7414fe0470",
+  "duration_seconds": 22.858,
+  "started_at": "2026-12-01T15:52:32Z",
+  "finished_at": "2026-12-01T15:52:32Z",
+  "source_sha": "7d5dcf846bdcc2f75bfefd76de6fe04b740a2b41",
+  "input_files": [],
+  "output_files": [],
+  "output_warnings": [],
+  "report": {
+    "status": "ok",
+    "exit_code": 0,
+    "stdout": "{\"status\": \"error\", \"error\": \"ElementClickInterceptedException()\", \"traceback\": \"Traceback (most recent call last):\\n  File \\\"C:\\\\Users\\\\dbnzd\\\\AppData\\\\Local\\\\Temp\\\\sandbox_k0fartxh\\\\task.py\\\", line 84, in <module>\\n    next_button.click()\\n    ~~~~~~~~~~~~~~~~~^^\\n  File \\\"C:\\\\Users\\\\dbnzd\\\\OneDrive\\\\Рабочий стол\\\\CloudAgent_4\\\\sandbox\\\\libs\\\\selenium\\\\webdriver\\\\remote\\\\webelement.py\\\", line 117, in click\\n    self._execute(Command.CLICK_ELEMENT)\\n    ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^\\n  File \\\"C:\\\\Users\\\\dbnzd\\\\OneDrive\\\\Рабочий стол\\\\CloudAgent_4\\\\sandbox\\\\libs\\\\selenium\\\\webdriver\\\\remote\\\\webelement.py\\\", line 532, in _execute\\n    return self._parent.execute(command, params)\\n           ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^\\n  File \\\"C:\\\\Users\\\\dbnzd\\\\OneDrive\\\\Рабочий стол\\\\CloudAgent_4\\\\sandbox\\\\libs\\\\selenium\\\\webdriver\\\\remote\\\\webdriver.py\\\", line 569, in execute\\n    self.error_handler.check_response(response)\\n    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^\\n  File \\\"C:\\\\Users\\\\dbnzd\\\\OneDrive\\\\Рабочий стол\\\\CloudAgent_4\\\\sandbox\\\\libs\\\\selenium\\\\webdriver\\\\remote\\\\errorhandler.py\\\", line 234, in check_response\\n    raise exception_class(message, screen, stacktrace)\\nselenium.common.exceptions.ElementClickInterceptedException: Message: element click intercepted: Element is not clickable at point (334, 7981)\\n  (Session info: chrome=158.0.8127.38); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#elementclickinterceptedexception\\nStacktrace:\\nSymbols not available. Dumping unresolved backtrace:\\n\\t(No symbol) [0x7ff725590f05]\\n\\t(No symbol) [0x7ff725491db0]\\n\\t(No symbol) [0x7ff725313433]\\n\\t(No symbol) [0x7ff725b5bf22]\\n\\t(No symbol) [0x7ff725b5a53a]\\n\\t(No symbol) [0x7ff725b5842f]\\n\\t(No symbol) [0x7ff725b57bc0]\\n\\t(No symbol) [0x7ff725b4c842]\\n\\t(No symbol) [0x7ff725b6902a]\\n\\t(No symbol) [0x7ff725b4c289]\\n\\t(No symbol) [0x7ff725b4c220]\\n\\t(No symbol) [0x7ff725345b01]\\n\\t(No symbol) [0x7ff72532bea1]\\n\\t(No symbol) [0x7ff72532d1d3]\\n\\t(No symbol) [0x7ff725a30f4f]\\n\\t(No symbol) [0x7ff725a57678]\\n\\t(No symbol) [0x7ff725a4af68]\\n\\t(No symbol) [0x7ff7256ae62e]\\n\\t(No symbol) [0x7ff7254a16f3]\\n\\t(No symbol) [0x7ff72549c304]\\n\\t(No symbol) [0x7ff72549c494]\\n\\t(No symbol) [0x7ff72548509c]\\n\\t(No symbol) [0x7ffaa4867374]\\n\\t(No symbol) [0x7ffaa4a1cc91]\\n\\n\"}\r\n",
+    "stderr": "",
+    "duration_sec": 19.621,
+    "files": [],
+    "files_skipped": [],
+    "job": "ac05227953084fe1a9addb7414fe0470"
+  }
+}

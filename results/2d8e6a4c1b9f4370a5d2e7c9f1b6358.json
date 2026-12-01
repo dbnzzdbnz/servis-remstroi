@@ -1,0 +1,27 @@
+{
+  "schema": "chat-cloud-result/v2",
+  "job_id": "2d8e6a4c1b9f4370a5d2e7c9f1b6358",
+  "stream_id": "stream_22036b923f",
+  "stream_name": "ОТ ФУНДАМЕНТА ДА КРОВЛИ",
+  "repository": "dbnzzdbnz/servis-remstroi",
+  "branch": "main",
+  "status": "completed",
+  "local_sandbox_job_id": "1435254ca93946228766b36135ab8233",
+  "duration_seconds": 16.178,
+  "started_at": "2026-12-01T08:10:29Z",
+  "finished_at": "2026-12-01T08:10:29Z",
+  "source_sha": "34c9c9b994a2f27ac4d647584c2cb8109057e871",
+  "input_files": [],
+  "output_files": [],
+  "output_warnings": [],
+  "report": {
+    "status": "ok",
+    "exit_code": 0,
+    "stdout": "{\"status\": \"qa_ok\", \"index_sha256\": \"b34e3b4c48e4b4574f54153d660c3e09a4194724c92d96936ee2d5d087c03113\", \"asset\": {\"path\": \"servis-footer-wood-sunburst.jpg\", \"type\": \"file\", \"size\": 231527, \"modified\": 1796112547, \"permissions\": \"644\"}, \"desktop\": {\"aboutImage\": {\"loaded\": true, \"src\": \"servis-about-house-sunburst.jpg\"}, \"docWidth\": 1403, \"footerBackground\": \"linear-gradient(110deg, rgba(20, 37, 11, 0.94) 0%, rgba(33, 38, 16, 0.91) 46%, rgba(39, 23, 11, 0.94) 100%), url(\\\"https://servis-remstroi.ru/footer-pattern.svg\\\"), url(\\\"https://servis-remstroi.ru/servis-footer-wood-sunburst.jpg\\\")\", \"innerWidth\": 1418, \"overflow\": false, \"wave\": \"url(\\\"https://servis-remstroi.ru/footer-wave.svg\\\")\", \"footerImage\": {\"height\": 640, \"loaded\": true, \"width\": 1536}}, \"mobile\": {\"background\": \"linear-gradient(110deg, rgba(20, 37, 11, 0.94) 0%, rgba(33, 38, 16, 0.91) 46%, rgba(39, 23, 11, 0.94) 100%), url(\\\"https://servis-remstroi.ru/footer-pattern.svg\\\"), url(\\\"https://servis-remstroi.ru/servis-footer-wood-sunburst.jpg\\\")\", \"docWidth\": 405, \"footerGrid\": \"170px 170px\", \"innerWidth\": 405, \"overflow\": false, \"wave\": \"url(\\\"https://servis-remstroi.ru/footer-wave.svg\\\")\"}, \"sticky\": {\"active\": false, \"background\": \"rgba(255, 255, 255, 0.62)\", \"blur\": \"blur(20px) saturate(1.55)\"}}\r\n",
+    "stderr": "",
+    "duration_sec": 14.329,
+    "files": [],
+    "files_skipped": [],
+    "job": "1435254ca93946228766b36135ab8233"
+  }
+}

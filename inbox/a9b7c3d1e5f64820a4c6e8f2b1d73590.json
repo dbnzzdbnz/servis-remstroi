@@ -1,0 +1,10 @@
+{
+  "schema": "chat-cloud-job/v2",
+  "stream_id": "stream_22036b923f",
+  "job_id": "a9b7c3d1e5f64820a4c6e8f2b1d73590",
+  "operation": "python",
+  "filename": "task.py",
+  "timeout_seconds": 1800,
+  "input_files": [],
+  "python_code": "import os, re, json, hashlib\nfrom pathlib import Path\nimport sbx\n\napi = sbx.files_v2\ncaps = api.capabilities()\napi.read_to_file('index.html', '/tmp/index.html')\nhtml = Path('/tmp/index.html').read_text(encoding='utf-8')\nstyles = re.findall(r'<style\\b[^>]*>(.*?)</style\\s*>', html, flags=re.I|re.S)\ncss = '\\n'.join(styles)\nreport = {\n    'status': 'read_ok',\n    'html_bytes': len(html.encode('utf-8')),\n    'sha256': hashlib.sha256(html.encode('utf-8')).hexdigest(),\n    'style_blocks': len(styles),\n    'button_tags': len(re.findall(r'<button\\b', html, flags=re.I)),\n    'anchor_btn_classes': len(re.findall(r'<a\\b[^>]*class=[\"\\'][^\"\\']*\\bbtn\\b', html, flags=re.I)),\n    'existing_shine_markers': bool(re.search(r'(?:shine|shimmer|glint|button-sheen)', css, flags=re.I)),\n    'button_css_context': [\n        css[max(0,m.start()-120):min(len(css),m.start()+520)].replace('\\n',' ')[:700]\n        for m in list(re.finditer(r'(?:(?:^|[}\\s])(?:button|\\.btn|a\\.btn)[^{]*\\{)', css, flags=re.I))[:12]\n    ],\n    'site_url_present': bool(os.environ.get('CLOUD_AGENT_SITE_URL')),\n    'capabilities_received': isinstance(caps, dict)\n}\nprint(json.dumps(report, ensure_ascii=False))\n"
+}

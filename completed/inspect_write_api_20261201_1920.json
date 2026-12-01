@@ -1,0 +1,9 @@
+{
+  "job_id": "inspect_write_api_20261201_1920",
+  "stream_id": "stream_22036b923f",
+  "status": "completed",
+  "source_sha": "b08009a37efa2ade9bdf7e62c7513a54ecfd0d24",
+  "result_path": "results/inspect_write_api_20261201_1920.json",
+  "output_files": 0,
+  "finished_at": "2026-12-01T15:09:19Z"
+}

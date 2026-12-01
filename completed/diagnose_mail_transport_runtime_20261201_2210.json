@@ -1,0 +1,9 @@
+{
+  "job_id": "diagnose_mail_transport_runtime_20261201_2210",
+  "stream_id": "stream_22036b923f",
+  "status": "completed",
+  "source_sha": "65940cb736670e64d093c6dea22e8fa0f76eb53b",
+  "result_path": "results/diagnose_mail_transport_runtime_20261201_2210.json",
+  "output_files": 0,
+  "finished_at": "2026-12-01T18:11:05Z"
+}

@@ -1,0 +1,27 @@
+{
+  "schema": "chat-cloud-result/v2",
+  "job_id": "implement_soft_inner_hero_wave_v3_20261202",
+  "stream_id": "stream_22036b923f",
+  "stream_name": "ОТ ФУНДАМЕНТА ДА КРОВЛИ",
+  "repository": "dbnzzdbnz/servis-remstroi",
+  "branch": "main",
+  "status": "completed",
+  "local_sandbox_job_id": "f85a9ecbd2a240beba438b38592f2a37",
+  "duration_seconds": 6.387,
+  "started_at": "2026-12-01T17:14:59Z",
+  "finished_at": "2026-12-01T17:14:59Z",
+  "source_sha": "78c3c27c237eb3910758a9e6a3ef22cd07f726dd",
+  "input_files": [],
+  "output_files": [],
+  "output_warnings": [],
+  "report": {
+    "status": "ok",
+    "exit_code": 0,
+    "stdout": "{\"status\": \"ok\", \"asset\": {\"path\": \"assets/images/hero/inner-page-wave.svg\", \"sha256\": \"55be0011cd077345f36a203fc90cc30f5d4964d496295681a5a9f001cbc1ae9b\", \"bytes\": 2031, \"visible_wave_layers\": 3}, \"head\": {\"before_sha256\": \"b1e71f00c64c71ef09154e5f76a2f30a417fc3e37462b5b5ae4c3dbe98122ff9\", \"after_sha256\": \"bbb696aead58bd8738eb0173bab26837f69db84df3733302b4334ed205337259\", \"bytes\": 118046, \"write\": \"{'upload_id': 'bf5b8d0c476a71078372c758fc12c077', 'path': 'includes/head.php', 'bytes': 118046, 'sha256': 'bbb696aead58bd8738eb0173bab26837f69db84df3733302b4334ed205337259', 'backup': {'schema': 'cloud-agent-site-file-backup/v1', 'remote_path': 'includes/head.php', 'backup_path': 'C:\\\\\\\\Users\\\\\\\\dbnzd\\\\\\\\OneDrive\\\\\\\\Рабочий стол\\\\\\\\CloudAgent_4\\\\\\\\backups\\\\\\\\site_files\\\\\\\\20261201T171456561867Z-1c4637\\\\\\\\includes\\\\\\\\head.php.bak', 'created_at': '2026-12-01T17:14:57.106208+00:00', 'size_bytes': 117850, 'sha256': 'b1e71f00c64c71ef09154e5f76a2f30a417fc3e37462b5b5ae4c3dbe98122ff9'}, 'committed': True}\"}, \"asset_write\": \"{'upload_id': 'e30e01cdaaf15b1b18ff5f80a1ec4f81', 'path': 'assets/images/hero/inner-page-wave.svg', 'bytes': 2031, 'sha256': '55be0011cd077345f36a203fc90cc30f5d4964d496295681a5a9f001cbc1ae9b', 'backup': None, 'committed': True}\", \"design\": {\"three_translucent_layers\": true, \"soft_vertical_blend\": true, \"heights\": {\"desktop\": 112, \"tablet\": 96, \"small_phone\": 84}, \"homepage_wave_preserved\": true, \"inner_pages_only\": true}, \"http\": {\"https://servis-remstroi.ru/assets/images/hero/inner-page-wave.svg\": {\"status\": 200, \"type\": \"image/svg+xml\", \"bytes\": 2031}, \"https://servis-remstroi.ru/assets/images/hero/hero-wave.svg\": {\"status\": 200, \"type\": \"image/svg+xml\", \"bytes\": 438}, \"https://servis-remstroi.ru/uslugi/fundamentnye-raboty/zalivka-fundamentov/\": {\"status\": 200, \"type\": \"text/html; charset=UTF-8\", \"bytes\": 262610}}}\r\n",
+    "stderr": "",
+    "duration_sec": 4.545,
+    "files": [],
+    "files_skipped": [],
+    "job": "f85a9ecbd2a240beba438b38592f2a37"
+  }
+}

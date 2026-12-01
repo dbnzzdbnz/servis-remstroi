@@ -1,0 +1,11 @@
+{
+  "job_id": "phpmig_final_qa_20261201_1740",
+  "status": "running",
+  "started_at": "2026-12-01T14:27:08Z",
+  "source_repository": "dbnzzdbnz/servis-remstroi",
+  "source_branch": "main",
+  "source_sha": "8e96566fb6a1d424b961fd6689f0501cbe1cb332",
+  "stream_id": "stream_22036b923f",
+  "worker_session_id": "8eb17fdf83aa4338835db0d9ec24c0a4",
+  "claim_id": "fbb68a96008c43078827ca6e1e3363ae"
+}

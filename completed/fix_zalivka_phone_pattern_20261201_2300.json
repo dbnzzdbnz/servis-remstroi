@@ -1,0 +1,9 @@
+{
+  "job_id": "fix_zalivka_phone_pattern_20261201_2300",
+  "stream_id": "stream_22036b923f",
+  "status": "completed",
+  "source_sha": "59fea34f61f7f816b532b16880375bb45b426a1a",
+  "result_path": "results/fix_zalivka_phone_pattern_20261201_2300.json",
+  "output_files": 0,
+  "finished_at": "2026-12-01T16:21:25Z"
+}

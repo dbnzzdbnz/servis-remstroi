@@ -1,0 +1,27 @@
+{
+  "schema": "chat-cloud-result/v2",
+  "job_id": "inspect_legacy_dir_api_20261201_1923",
+  "stream_id": "stream_22036b923f",
+  "stream_name": "ОТ ФУНДАМЕНТА ДА КРОВЛИ",
+  "repository": "dbnzzdbnz/servis-remstroi",
+  "branch": "main",
+  "status": "completed",
+  "local_sandbox_job_id": "9bf60c1b3b3340af88c9e43e0447455e",
+  "duration_seconds": 3.144,
+  "started_at": "2026-12-01T15:09:45Z",
+  "finished_at": "2026-12-01T15:09:45Z",
+  "source_sha": "adb498ea79b83cb382305e4772f3948104b981b5",
+  "input_files": [],
+  "output_files": [],
+  "output_warnings": [],
+  "report": {
+    "status": "ok",
+    "exit_code": 0,
+    "stdout": "{\r\n  \"job_id\": \"inspect_legacy_dir_api_20261201_1923\",\r\n  \"legacy_type\": \"<class 'sbx._SiteFiles'>\",\r\n  \"methods\": [\r\n    {\r\n      \"name\": \"__dir__\",\r\n      \"callable\": true,\r\n      \"signature\": \"()\"\r\n    },\r\n    {\r\n      \"name\": \"_path\",\r\n      \"callable\": true,\r\n      \"signature\": \"(path, allow_root=False)\"\r\n    },\r\n    {\r\n      \"name\": \"delete\",\r\n      \"callable\": true,\r\n      \"signature\": \"(path)\"\r\n    },\r\n    {\r\n      \"name\": \"mkdir\",\r\n      \"callable\": true,\r\n      \"signature\": \"(path, parents=True)\"\r\n    },\r\n    {\r\n      \"name\": \"rmdir\",\r\n      \"callable\": true,\r\n      \"signature\": \"(path)\"\r\n    }\r\n  ]\r\n}\r\n",
+    "stderr": "",
+    "duration_sec": 0.565,
+    "files": [],
+    "files_skipped": [],
+    "job": "9bf60c1b3b3340af88c9e43e0447455e"
+  }
+}

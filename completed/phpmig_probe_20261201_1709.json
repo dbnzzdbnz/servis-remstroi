@@ -1,0 +1,9 @@
+{
+  "job_id": "phpmig_probe_20261201_1709",
+  "stream_id": "stream_22036b923f",
+  "status": "completed",
+  "source_sha": "802a0db68a096bb830e6a715436b02b534495772",
+  "result_path": "results/phpmig_probe_20261201_1709.json",
+  "output_files": 0,
+  "finished_at": "2026-12-01T14:10:08Z"
+}

@@ -1,0 +1,27 @@
+{
+  "schema": "chat-cloud-result/v2",
+  "job_id": "diagnose_mail_transport_runtime_20261201_2210",
+  "stream_id": "stream_22036b923f",
+  "stream_name": "ОТ ФУНДАМЕНТА ДА КРОВЛИ",
+  "repository": "dbnzzdbnz/servis-remstroi",
+  "branch": "main",
+  "status": "completed",
+  "local_sandbox_job_id": "e8910178cf5d4f4694113239d178a5b3",
+  "duration_seconds": 3.786,
+  "started_at": "2026-12-01T18:11:03Z",
+  "finished_at": "2026-12-01T18:11:03Z",
+  "source_sha": "65940cb736670e64d093c6dea22e8fa0f76eb53b",
+  "input_files": [],
+  "output_files": [],
+  "output_warnings": [],
+  "report": {
+    "status": "ok",
+    "exit_code": 0,
+    "stdout": "{\"http_status\": 200, \"body\": \"{\\\"php_version\\\":\\\"8.5.13\\\",\\\"os_family\\\":\\\"Linux\\\",\\\"sapi\\\":\\\"apache2handler\\\",\\\"mail_function_exists\\\":true,\\\"mail_disabled\\\":false,\\\"smtp_host_configured\\\":true,\\\"smtp_host\\\":\\\"localhost\\\",\\\"smtp_port\\\":25,\\\"smtp_tcp\\\":{\\\"tested\\\":true,\\\"ok\\\":false,\\\"errno\\\":111,\\\"error\\\":\\\"Connection refused\\\"},\\\"sendmail_path_configured\\\":true,\\\"sendmail_executable_path\\\":\\\"/usr/sbin/sendmail\\\",\\\"sendmail_path_exists\\\":true,\\\"sendmail_path_executable\\\":true,\\\"sendmail_from_set\\\":false,\\\"openssl_loaded\\\":true,\\\"mbstring_loaded\\\":true,\\\"mail_log_configured\\\":false,\\\"mail_error_log_configured\\\":false}\", \"temporary_file_deleted\": true}\r\n",
+    "stderr": "",
+    "duration_sec": 1.953,
+    "files": [],
+    "files_skipped": [],
+    "job": "e8910178cf5d4f4694113239d178a5b3"
+  }
+}

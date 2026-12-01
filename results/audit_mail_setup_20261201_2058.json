@@ -1,0 +1,13 @@
+{
+  "schema": "chat-cloud-result/v2",
+  "job_id": "audit_mail_setup_20261201_2058",
+  "stream_id": "stream_22036b923f",
+  "stream_name": "ОТ ФУНДАМЕНТА ДА КРОВЛИ",
+  "repository": "dbnzzdbnz/servis-remstroi",
+  "branch": "main",
+  "status": "failed",
+  "error": "ValueError: job_id in JSON must match its filename",
+  "finished_at": "2026-12-01T17:57:57Z",
+  "source_sha": "5ebc2c2e5040e5d00c759c8ad867a4da4eb341b4",
+  "output_files": []
+}

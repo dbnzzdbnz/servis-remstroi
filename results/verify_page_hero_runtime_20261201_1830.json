@@ -1,0 +1,27 @@
+{
+  "schema": "chat-cloud-result/v2",
+  "job_id": "verify_page_hero_runtime_20261201_1830",
+  "stream_id": "stream_22036b923f",
+  "stream_name": "ОТ ФУНДАМЕНТА ДА КРОВЛИ",
+  "repository": "dbnzzdbnz/servis-remstroi",
+  "branch": "main",
+  "status": "completed",
+  "local_sandbox_job_id": "72134e67be5144d19e2b4b5028e17b67",
+  "duration_seconds": 5.599,
+  "started_at": "2026-12-01T14:47:07Z",
+  "finished_at": "2026-12-01T14:47:07Z",
+  "source_sha": "5cd78035a6c52e318155d30520c2dc83c72f7690",
+  "input_files": [],
+  "output_files": [],
+  "output_warnings": [],
+  "report": {
+    "status": "ok",
+    "exit_code": 0,
+    "stdout": "{\"phase\": \"live_php_render_check\", \"live_response\": {\"status\": 200, \"content_type\": \"text/html; charset=UTF-8\", \"bytes\": 177141}, \"render_checks\": {\"http_200\": true, \"title\": true, \"home_crumb\": true, \"parent_crumb\": true, \"current_crumb\": true, \"consult_button\": true, \"free_visit\": true, \"page_hero_css\": true, \"background_url\": true, \"php_not_exposed\": true}, \"browser_check\": {\"available\": false, \"reason\": \"ModuleNotFoundError(\\\"No module named 'playwright'\\\")\"}, \"delete_methods\": [{\"name\": \"db_backup_delete\", \"signature\": \"(backup_id)\"}], \"cleanup_errors\": [\"db_backup_delete: SbxError('db_backup_delete: Защищённый файл config/db.php не найден, недоступен или расположен небезопасно.')\"], \"cleanup_verified\": false, \"status\": \"failed\"}\r\n",
+    "stderr": "",
+    "duration_sec": 3.1,
+    "files": [],
+    "files_skipped": [],
+    "job": "72134e67be5144d19e2b4b5028e17b67"
+  }
+}

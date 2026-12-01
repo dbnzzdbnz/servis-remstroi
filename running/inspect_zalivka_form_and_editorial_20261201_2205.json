@@ -1,0 +1,11 @@
+{
+  "job_id": "inspect_zalivka_form_and_editorial_20261201_2205",
+  "status": "running",
+  "started_at": "2026-12-01T16:15:37Z",
+  "source_repository": "dbnzzdbnz/servis-remstroi",
+  "source_branch": "main",
+  "source_sha": "2bc10a9bad8d0a97c1513fb8c4c80cfee63af274",
+  "stream_id": "stream_22036b923f",
+  "worker_session_id": "8eb17fdf83aa4338835db0d9ec24c0a4",
+  "claim_id": "16bb3f6fd39c455e8a8e7a3c71bc97a2"
+}

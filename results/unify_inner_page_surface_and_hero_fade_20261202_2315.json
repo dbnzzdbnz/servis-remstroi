@@ -1,0 +1,27 @@
+{
+  "schema": "chat-cloud-result/v2",
+  "job_id": "unify_inner_page_surface_and_hero_fade_20261202_2315",
+  "stream_id": "stream_22036b923f",
+  "stream_name": "ОТ ФУНДАМЕНТА ДА КРОВЛИ",
+  "repository": "dbnzzdbnz/servis-remstroi",
+  "branch": "main",
+  "status": "completed",
+  "local_sandbox_job_id": "3c6cac46cce543e7be9c1b52c6b54fd3",
+  "duration_seconds": 6.777,
+  "started_at": "2026-12-01T18:39:26Z",
+  "finished_at": "2026-12-01T18:39:26Z",
+  "source_sha": "78902c93d492707789fedf49de3cda92c1ab4eb1",
+  "input_files": [],
+  "output_files": [],
+  "output_warnings": [],
+  "report": {
+    "status": "ok",
+    "exit_code": 0,
+    "stdout": "{\"status\": \"ok\", \"files\": {\"includes/head.php\": {\"bytes\": 118046, \"sha256\": \"d2b8b37abb483e22b39ceed1162bf2bd53158121927f4d79ac60268a569ea85d\", \"write\": {\"upload_id\": \"62e5f7f2b304f0c45edd5239f18ec179\", \"path\": \"includes/head.php\", \"bytes\": 118046, \"sha256\": \"d2b8b37abb483e22b39ceed1162bf2bd53158121927f4d79ac60268a569ea85d\", \"backup\": {\"schema\": \"cloud-agent-site-file-backup/v1\", \"remote_path\": \"includes/head.php\", \"backup_path\": \"C:\\\\Users\\\\dbnzd\\\\OneDrive\\\\Рабочий стол\\\\CloudAgent_4\\\\backups\\\\site_files\\\\20261201T183922716434Z-1ae92a\\\\includes\\\\head.php.bak\", \"created_at\": \"2026-12-01T18:39:23.303965+00:00\", \"size_bytes\": 118046, \"sha256\": \"bbb696aead58bd8738eb0173bab26837f69db84df3733302b4334ed205337259\"}, \"committed\": true}, \"readback_equal\": true}, \"assets/images/hero/inner-page-wave.svg\": {\"bytes\": 2031, \"sha256\": \"df8ea25d7d8751c3a22d275d1ce1365b112e8e9d8c98ef8ea82166d514dbce0b\", \"write\": {\"upload_id\": \"4f92ca4d5f118b4a73453e43e996e4ab\", \"path\": \"assets/images/hero/inner-page-wave.svg\", \"bytes\": 2031, \"sha256\": \"df8ea25d7d8751c3a22d275d1ce1365b112e8e9d8c98ef8ea82166d514dbce0b\", \"backup\": {\"schema\": \"cloud-agent-site-file-backup/v1\", \"remote_path\": \"assets/images/hero/inner-page-wave.svg\", \"backup_path\": \"C:\\\\Users\\\\dbnzd\\\\OneDrive\\\\Рабочий стол\\\\CloudAgent_4\\\\backups\\\\site_files\\\\20261201T183924881551Z-0c716e\\\\assets\\\\images\\\\hero\\\\inner-page-wave.svg.bak\", \"created_at\": \"2026-12-01T18:39:25.285876+00:00\", \"size_bytes\": 2031, \"sha256\": \"55be0011cd077345f36a203fc90cc30f5d4964d496295681a5a9f001cbc1ae9b\"}, \"committed\": true}, \"readback_equal\": true}}, \"background\": \"#fff9e8\", \"homepage_hero_untouched\": true}\r\n",
+    "stderr": "",
+    "duration_sec": 4.951,
+    "files": [],
+    "files_skipped": [],
+    "job": "3c6cac46cce543e7be9c1b52c6b54fd3"
+  }
+}

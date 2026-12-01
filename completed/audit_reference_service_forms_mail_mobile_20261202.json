@@ -1,0 +1,9 @@
+{
+  "job_id": "audit_reference_service_forms_mail_mobile_20261202",
+  "stream_id": "stream_22036b923f",
+  "status": "failed",
+  "source_sha": "8c2b04ef644a7d584ff62a69a615d44e3822112f",
+  "result_path": "results/audit_reference_service_forms_mail_mobile_20261202.json",
+  "output_files": 0,
+  "finished_at": "2026-12-01T17:22:09Z"
+}

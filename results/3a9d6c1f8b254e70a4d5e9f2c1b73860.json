@@ -1,0 +1,27 @@
+{
+  "schema": "chat-cloud-result/v2",
+  "job_id": "3a9d6c1f8b254e70a4d5e9f2c1b73860",
+  "stream_id": "stream_22036b923f",
+  "stream_name": "ОТ ФУНДАМЕНТА ДА КРОВЛИ",
+  "repository": "dbnzzdbnz/servis-remstroi",
+  "branch": "main",
+  "status": "completed",
+  "local_sandbox_job_id": "e4e1a4b4d9934f4396bb71f10836bee8",
+  "duration_seconds": 17.012,
+  "started_at": "2026-12-01T12:30:05Z",
+  "finished_at": "2026-12-01T12:30:05Z",
+  "source_sha": "6d5079d806a53fafa3d3d23e720b35a4b6dacfea",
+  "input_files": [],
+  "output_files": [],
+  "output_warnings": [],
+  "report": {
+    "status": "ok",
+    "exit_code": 0,
+    "stdout": "{\"status\": \"browser_qa_failed\", \"error\": \"Message: element click intercepted: Element is not clickable at point (1322, 2766)\\n  (Session info: chrome=158.0.8127.38); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#elementclickinterceptedexception\\nStacktrace:\\nSymbols not available. Dumping unresolved backtrace:\\n\\t(No symbol) [0x7ff6406b0f05]\\n\\t(No symbol) [0x7ff6405b1db0]\\n\\t(No symbol) [0x7ff640433433]\\n\\t(No symbol) [0x7ff640c7bf22]\\n\\t(No symbol) [0x7ff640c7a53a]\\n\\t(No symbol) [0x7ff640c7842f]\\n\\t(No symbol) [0x7ff640c77bc0]\\n\\t(No symbol) [0x7ff640c6c842]\\n\\t(No symbol) [0x7ff640c8902a]\\n\\t(No symbol) [0x7ff640c6c289]\\n\\t(No symbol) [0x7ff640c6c220]\\n\\t(No symbol) [0x7ff640465b01]\\n\\t(No symbol) [0x7ff64044bea1]\\n\\t(No symbol) [0x7ff64044d1d3]\\n\\t(No symbol) [0x7ff640b50f4f]\\n\\t(No symbol) [0x7ff640b77678]\\n\\t(No symbol) [0x7ff640b6af68]\\n\\t(No symbol) [0x7ff6407ce62e]\\n\\t(No symbol) [0x7ff6405c16f3]\\n\\t(No symbol) [0x7ff6405bc304]\\n\\t(No symbol) [0x7ff6405bc494]\\n\\t(No symbol) [0x7ff6405a509c]\\n\\t(No symbol) [0x7ffaa4867374]\\n\\t(No symbol) [0x7ffaa4a1cc91]\\n\", \"trace\": \"Traceback (most recent call last):\\n  File \\\"C:\\\\Users\\\\dbnzd\\\\AppData\\\\Local\\\\Temp\\\\sandbox_8lfzi9za\\\\task.py\\\", line 64, in <module>\\n    sec.find_element(By.CSS_SELECTOR,'[data-works-next]').click()\\n    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^\\n  File \\\"C:\\\\Users\\\\dbnzd\\\\OneDrive\\\\Рабочий стол\\\\CloudAgent_4\\\\sandbox\\\\libs\\\\selenium\\\\webdriver\\\\remote\\\\webelement.py\\\", line 117, in click\\n    self._execute(Command.CLICK_ELEMENT)\\n    ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^\\n  File \\\"C:\\\\Users\\\\dbnzd\\\\OneDrive\\\\Рабочий стол\\\\CloudAgent_4\\\\sandbox\\\\libs\\\\selenium\\\\webdriver\\\\remote\\\\webelement.py\\\", line 532, in _execute\\n    return self._parent.execute(command, params)\\n           ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^\\n  File \\\"C:\\\\Users\\\\dbnzd\\\\OneDrive\\\\Рабочий стол\\\\CloudAgent_4\\\\sandbox\\\\libs\\\\selenium\\\\webdriver\\\\remote\\\\webdriver.py\\\", line 569, in execute\\n    self.error_handler.check_response(response)\\n    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^\\n  File \\\"C:\\\\Users\\\\dbnzd\\\\OneDrive\\\\Рабочий стол\\\\CloudAgent_4\\\\sandbox\\\\libs\\\\selenium\\\\webdriver\\\\remote\\\\errorhandler.py\\\", line 234, in check_response\\n    raise exception_class(message, screen, stacktrace)\\nselenium.common.exceptions.ElementClickInterceptedException: Message: element click intercepted: Element is not clickable at point (1322, 2766)\\n  (Session info: chrome=158.0.8127.38); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#elementclickinterceptedexception\\nStacktrace:\\nSymbols not available. Dumping unresolved backtrace:\\n\\t(No symbol) [0x7ff6406b0f05]\\n\\t(No symbol) [0x7ff6405b1db0]\\n\\t(No symbol) [0x7ff640433433]\\n\\t(No symbol) [0x7ff640c7bf22]\\n\\t(No symbol) [0x7ff640c7a53a]\\n\\t(No symbol) [0x7ff640c7842f]\\n\\t(No symbol) [0x7ff640c77bc0]\\n\\t(No symbol) [0x7ff640c6c842]\\n\\t(No symbol) [0x7ff640c8902a]\\n\\t(No symbol) [0x7ff640c6c289]\\n\\t(No symbol) [0x7ff640c6c220]\\n\\t(No symbol) [0x7ff640465b01]\\n\\t(No symbol) [0x7ff64044bea1]\\n\\t(No symbol) [0x7ff64044d1d3]\\n\\t(No symbol) [0x7ff640b50f4f]\\n\\t(No symbol) [0x7ff640b77678]\\n\\t(No symbol) [0x7ff640b6af68]\\n\\t(No symbol) [0x7ff6407ce62e]\\n\\t(No symbol) [0x7ff6405c16f3]\\n\\t(No symbol) [0x7ff6405bc304]\\n\\t(No symbol) [0x7ff6405bc494]\\n\\t(No symbol) [0x7ff6405a509c]\\n\\t(No symbol) [0x7ffaa4867374]\\n\\t(No symbol) [0x7ffaa4a1cc91]\\n\\n\"}\r\n",
+    "stderr": "",
+    "duration_sec": 15.095,
+    "files": [],
+    "files_skipped": [],
+    "job": "e4e1a4b4d9934f4396bb71f10836bee8"
+  }
+}

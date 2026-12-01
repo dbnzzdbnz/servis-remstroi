@@ -1,0 +1,9 @@
+{
+  "job_id": "phpmig_dirs_probe_20261201_1723",
+  "stream_id": "stream_22036b923f",
+  "status": "completed",
+  "source_sha": "b3e15d9ae4194ac13ae3c1a362088cd0528eff96",
+  "result_path": "results/phpmig_dirs_probe_20261201_1723.json",
+  "output_files": 0,
+  "finished_at": "2026-12-01T14:19:20Z"
+}

@@ -1,0 +1,27 @@
+{
+  "schema": "chat-cloud-result/v2",
+  "job_id": "6a2f9d4c8b1e4370a5d7e2c9f3b61480",
+  "stream_id": "stream_22036b923f",
+  "stream_name": "ОТ ФУНДАМЕНТА ДА КРОВЛИ",
+  "repository": "dbnzzdbnz/servis-remstroi",
+  "branch": "main",
+  "status": "completed",
+  "local_sandbox_job_id": "343d871cce9545e984e41a41a96f1b97",
+  "duration_seconds": 14.498,
+  "started_at": "2026-12-01T09:09:15Z",
+  "finished_at": "2026-12-01T09:09:15Z",
+  "source_sha": "e148a093eca5ab60b67dab3e0f3e992b07c036bf",
+  "input_files": [],
+  "output_files": [],
+  "output_warnings": [],
+  "report": {
+    "status": "ok",
+    "exit_code": 0,
+    "stdout": "{\"status\": \"published\", \"before_sha256\": \"ce21f660d3ef1abbe97e91151ad463cde146fb0815d28d20b94add359aa331a4\", \"prepared_sha256\": \"d29f408a607b4003225902b1f2dc2d10d66e5aaaf8f13327c454c145df5a00cf\", \"readback_sha256\": \"d29f408a607b4003225902b1f2dc2d10d66e5aaaf8f13327c454c145df5a00cf\", \"bytes\": 140303, \"review_section_count\": 2, \"published_review_count\": 2, \"modal_count\": 2, \"cta_shine\": true, \"step_num_z_index\": true, \"backup\": [{\"schema\": \"cloud-agent-site-file-backup/v1\", \"remote_path\": \"index.html\", \"backup_path\": \"C:\\\\Users\\\\dbnzd\\\\OneDrive\\\\Рабочий стол\\\\CloudAgent_4\\\\backups\\\\site_files\\\\20261201T090905978067Z-aa0a86\\\\index.html.bak\", \"created_at\": \"2026-12-01T09:09:06.439310+00:00\", \"size_bytes\": 119245, \"sha256\": \"b4efaff45afb2d3fbc2fc1eacabd1499a35ffb6955f5e181906f656c13d863eb\", \"verified\": true}, {\"schema\": \"cloud-agent-site-file-backup/v1\", \"remote_path\": \"sitemap.xml\", \"backup_path\": \"C:\\\\Users\\\\dbnzd\\\\OneDrive\\\\Рабочий стол\\\\CloudAgent_4\\\\backups\\\\site_files\\\\20261201T090826543151Z-fd8859\\\\sitemap.xml.bak\", \"created_at\": \"2026-12-01T09:08:27.006339+00:00\", \"size_bytes\": 16722, \"sha256\": \"654b7630bb666bafb3f32be6f63e7ac717d47493c07029c85bea1aeeb486bc04\", \"verified\": true}, {\"schema\": \"cloud-agent-site-file-backup/v1\", \"remote_path\": \"site-page-router.php\", \"backup_path\": \"C:\\\\Users\\\\dbnzd\\\\OneDrive\\\\Рабочий стол\\\\CloudAgent_4\\\\backups\\\\site_files\\\\20261201T090821037857Z-7eb546\\\\site-page-router.php.bak\", \"created_at\": \"2026-12-01T09:08:22.248068+00:00\", \"size_bytes\": 1544855, \"sha256\": \"142c07dd2a726085a3d4aaffa43f95f7640ba89b5b4f2dc81f258785b4d7adef\", \"verified\": true}, {\"schema\": \"cloud-agent-site-file-backup/v1\", \"remote_path\": \"sitemap.xml\", \"backup_path\": \"C:\\\\Users\\\\dbnzd\\\\OneDrive\\\\Рабочий стол\\\\CloudAgent_4\\\\backups\\\\site_files\\\\20261201T090256503922Z-6b8695\\\\sitemap.xml.bak\", \"created_at\": \"2026-12-01T09:02:57.151744+00:00\", \"size_bytes\": 16332, \"sha256\": \"c3a48566ea791b8b8f2d395c1776d6266a1a8bee42dd0852c6edea2bcfcc8a52\", \"verified\": true}, {\"schema\": \"cloud-agent-site-file-backup/v1\", \"remote_path\": \"site-page-router.php\", \"backup_path\": \"C:\\\\Users\\\\dbnzd\\\\OneDrive\\\\Рабочий стол\\\\CloudAgent_4\\\\backups\\\\site_files\\\\20261201T090250340210Z-e4afae\\\\site-page-router.php.bak\", \"created_at\": \"2026-12-01T09:02:51.584229+00:00\", \"size_bytes\": 1505975, \"sha256\": \"e81d6fd41503271847c6f77cfcb0ece1907145f9b0ec2f3e62c8808bf28fd687\", \"verified\": true}, {\"schema\": \"cloud-agent-site-file-backup/v1\", \"remote_path\": \"sitemap.xml\", \"backup_path\": \"C:\\\\Users\\\\dbnzd\\\\OneDrive\\\\Рабочий стол\\\\CloudAgent_4\\\\backups\\\\site_files\\\\20261201T090049155703Z-114f36\\\\sitemap.xml.bak\", \"created_at\": \"2026-12-01T09:00:50.052753+00:00\", \"size_bytes\": 15934, \"sha256\": \"7a91e285645e021568125745660d88cf2b4a17b0a2e4ba563ab23545c0815776\", \"verified\": true}]}\r\n",
+    "stderr": "",
+    "duration_sec": 11.817,
+    "files": [],
+    "files_skipped": [],
+    "job": "343d871cce9545e984e41a41a96f1b97"
+  }
+}

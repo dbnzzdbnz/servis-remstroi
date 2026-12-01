@@ -1,0 +1,11 @@
+{
+  "job_id": "enhance_zalivka_editorial_form_retry_20261201_2240",
+  "status": "running",
+  "started_at": "2026-12-01T16:19:08Z",
+  "source_repository": "dbnzzdbnz/servis-remstroi",
+  "source_branch": "main",
+  "source_sha": "dc761d08e77dce5588c8e7e9ee3d3a30a0e7057d",
+  "stream_id": "stream_22036b923f",
+  "worker_session_id": "8eb17fdf83aa4338835db0d9ec24c0a4",
+  "claim_id": "4bdca8291db64d6aaf9c85ccbf85d3af"
+}

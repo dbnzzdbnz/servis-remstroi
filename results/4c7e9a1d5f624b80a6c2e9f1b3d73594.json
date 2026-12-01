@@ -1,0 +1,27 @@
+{
+  "schema": "chat-cloud-result/v2",
+  "job_id": "4c7e9a1d5f624b80a6c2e9f1b3d73594",
+  "stream_id": "stream_22036b923f",
+  "stream_name": "ОТ ФУНДАМЕНТА ДА КРОВЛИ",
+  "repository": "dbnzzdbnz/servis-remstroi",
+  "branch": "main",
+  "status": "completed",
+  "local_sandbox_job_id": "9e4453c24b8a476e8b802992106ce9ce",
+  "duration_seconds": 19.488,
+  "started_at": "2026-12-01T09:12:49Z",
+  "finished_at": "2026-12-01T09:12:49Z",
+  "source_sha": "cdb4b4a5da12dce79fb11c0797e4929e271db50a",
+  "input_files": [],
+  "output_files": [],
+  "output_warnings": [],
+  "report": {
+    "status": "ok",
+    "exit_code": 0,
+    "stdout": "{\"mobile\": {\"clientWidth\": 390, \"ctaButtonWidth\": 314, \"ctaWidth\": 354, \"emailColor\": \"rgb(255, 255, 255)\", \"emailVisible\": true, \"modalHidden\": true, \"overflow\": true, \"reviewCounter\": \"01 / 01\", \"reviewWidth\": 354, \"scrollWidth\": 391, \"stepBadgeHit\": null, \"stepBadgeZ\": \"9\", \"stepIconZ\": \"1\", \"viewport\": 391}}\r\n",
+    "stderr": "",
+    "duration_sec": 16.836,
+    "files": [],
+    "files_skipped": [],
+    "job": "9e4453c24b8a476e8b802992106ce9ce"
+  }
+}

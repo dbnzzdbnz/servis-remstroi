@@ -1,0 +1,9 @@
+{
+  "job_id": "verify_zalivka_final_live_20261201_2405",
+  "stream_id": "stream_22036b923f",
+  "status": "completed",
+  "source_sha": "41c3271f97b6d5e7e1f6e1500c34fcb3b85431d8",
+  "result_path": "results/verify_zalivka_final_live_20261201_2405.json",
+  "output_files": 0,
+  "finished_at": "2026-12-01T16:27:48Z"
+}

@@ -1,0 +1,9 @@
+{
+  "job_id": "test_https_mail_api_egress_20261201_2230",
+  "stream_id": "stream_22036b923f",
+  "status": "completed",
+  "source_sha": "da123a74c8ab4316a6f031f1071d6f5be9ed6099",
+  "result_path": "results/test_https_mail_api_egress_20261201_2230.json",
+  "output_files": 0,
+  "finished_at": "2026-12-01T18:12:41Z"
+}

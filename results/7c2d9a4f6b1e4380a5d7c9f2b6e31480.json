@@ -1,0 +1,27 @@
+{
+  "schema": "chat-cloud-result/v2",
+  "job_id": "7c2d9a4f6b1e4380a5d7c9f2b6e31480",
+  "stream_id": "stream_22036b923f",
+  "stream_name": "ОТ ФУНДАМЕНТА ДА КРОВЛИ",
+  "repository": "dbnzzdbnz/servis-remstroi",
+  "branch": "main",
+  "status": "completed",
+  "local_sandbox_job_id": "a1db2792adc942309acc60f21e5bdded",
+  "duration_seconds": 4.968,
+  "started_at": "2026-12-01T09:05:03Z",
+  "finished_at": "2026-12-01T09:05:03Z",
+  "source_sha": "bf1f59aa62a47cbeaa9d89655a7954ecc10ac427",
+  "input_files": [],
+  "output_files": [],
+  "output_warnings": [],
+  "report": {
+    "status": "ok",
+    "exit_code": 0,
+    "stdout": "{\"agent_id\": \"\", \"agent_name\": \"\", \"agent_role\": \"\", \"sbx_file\": \"C:\\\\Users\\\\dbnzd\\\\OneDrive\\\\Рабочий стол\\\\CloudAgent_4\\\\sandbox\\\\sbx.py\", \"sbx_attrs\": [\"BASE\", \"MAX_TEXT\", \"SbxError\", \"SbxFileNotFoundError\", \"base64\", \"files\", \"files_v2\", \"http\", \"json\", \"list_local_file_backups\", \"os\", \"pathlib\", \"php\", \"restore_local_file_backup\", \"screenshot\", \"site\", \"time\", \"urllib\", \"write_local_file\"], \"api_attrs\": [\"backup_list\", \"backup_restore\", \"capabilities\", \"db_backup_delete\", \"db_backup_list\", \"db_backup_restore\", \"db_backup_restore_group\", \"db_execute\", \"db_export_create\", \"db_export_to_file\", \"db_ping\", \"db_query\", \"db_schema\", \"exists\", \"hash\", \"list_all\", \"read_to_file\", \"restore_site_file_backup\", \"site_file_backups\", \"stat\", \"upload_abort\", \"upload_status\", \"walk_all\", \"write_file\", \"zip_create\", \"zip_extract\", \"zip_list\", \"zip_test\"], \"commands\": {\"crazyrouter-image\": null, \"crazyrouter\": null, \"agent\": null, \"python\": \"C:\\\\Users\\\\dbnzd\\\\AppData\\\\Local\\\\Programs\\\\Python\\\\Python313\\\\python.EXE\", \"node\": \"C:\\\\Program Files\\\\nodejs\\\\node.EXE\"}}\r\n",
+    "stderr": "",
+    "duration_sec": 1.625,
+    "files": [],
+    "files_skipped": [],
+    "job": "a1db2792adc942309acc60f21e5bdded"
+  }
+}

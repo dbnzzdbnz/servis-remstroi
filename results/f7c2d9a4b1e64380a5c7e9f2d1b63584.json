@@ -1,0 +1,27 @@
+{
+  "schema": "chat-cloud-result/v2",
+  "job_id": "f7c2d9a4b1e64380a5c7e9f2d1b63584",
+  "stream_id": "stream_22036b923f",
+  "stream_name": "ОТ ФУНДАМЕНТА ДА КРОВЛИ",
+  "repository": "dbnzzdbnz/servis-remstroi",
+  "branch": "main",
+  "status": "completed",
+  "local_sandbox_job_id": "28c4933b29bd4bea8c57229c1c34b677",
+  "duration_seconds": 3.388,
+  "started_at": "2026-12-01T13:01:17Z",
+  "finished_at": "2026-12-01T13:01:17Z",
+  "source_sha": "8761cca72654cb9578b296b39223845272a59216",
+  "input_files": [],
+  "output_files": [],
+  "output_warnings": [],
+  "report": {
+    "status": "ok",
+    "exit_code": 0,
+    "stdout": "{\"total_entries\": 57, \"raw_return_type\": \"list\", \"raw_keys\": null, \"top_level_counts\": {\"(root)\": {\"file\": 53, \"directory\": 2}, \"(root-files)\": {\"svg\": 8, \"[no extension]\": 2, \"html\": 1, \"png\": 23, \"jpg\": 19, \"webp\": 1, \"json\": 1}, \"cloud-agent\": {\"file\": 1}, \"config\": {\"file\": 1}}, \"extensions\": {\"png\": 23, \"jpg\": 19, \"svg\": 8, \"php\": 1, \"htaccess\": 1, \"html\": 1, \"webp\": 1, \"json\": 1}, \"directories\": [\"cloud-agent\", \"config\"], \"important_paths\": [{\"path\": \"config/.htaccess\", \"type\": \"file\", \"size\": 208}, {\"path\": \"index.html\", \"type\": \"file\", \"size\": 219916}, {\"path\": \"servis-review-couple.png\", \"type\": \"file\", \"size\": 15753}, {\"path\": \"works-01.webp\", \"type\": \"file\", \"size\": 168258}, {\"path\": \"works-02.jpg\", \"type\": \"file\", \"size\": 289712}, {\"path\": \"works-03.jpg\", \"type\": \"file\", \"size\": 138662}, {\"path\": \"works-04.jpg\", \"type\": \"file\", \"size\": 139698}, {\"path\": \"works-05.jpg\", \"type\": \"file\", \"size\": 272420}, {\"path\": \"works-06.jpg\", \"type\": \"file\", \"size\": 92149}, {\"path\": \"works-07.jpg\", \"type\": \"file\", \"size\": 153568}, {\"path\": \"works-08.jpg\", \"type\": \"file\", \"size\": 95401}, {\"path\": \"works-09.jpg\", \"type\": \"file\", \"size\": 248124}, {\"path\": \"works-10.png\", \"type\": \"file\", \"size\": 673695}, {\"path\": \"works-11.jpg\", \"type\": \"file\", \"size\": 342337}, {\"path\": \"works-12.jpg\", \"type\": \"file\", \"size\": 193390}, {\"path\": \"works-13.jpg\", \"type\": \"file\", \"size\": 237408}, {\"path\": \"works-14.jpg\", \"type\": \"file\", \"size\": 60234}, {\"path\": \"works-15.jpg\", \"type\": \"file\", \"size\": 313206}, {\"path\": \"works-16.jpg\", \"type\": \"file\", \"size\": 232481}, {\"path\": \"works-17.jpg\", \"type\": \"file\", \"size\": 297930}, {\"path\": \"works-18.png\", \"type\": \"file\", \"size\": 297331}, {\"path\": \"works-19.jpg\", \"type\": \"file\", \"size\": 1111904}, {\"path\": \"works-20.jpg\", \"type\": \"file\", \"size\": 1075402}, {\"path\": \"works-gallery-sources.json\", \"type\": \"file\", \"size\": 14126}], \"sample_paths\": [\"benefits-ornament.svg\", \"benefits-quality.svg\", \"cloud-agent\", \"cloud-agent/updater.php\", \"config\", \"config/.htaccess\", \"footer-atmosphere.svg\", \"footer-pattern.svg\", \"footer-wave.svg\", \"hero-wave.svg\", \"index.html\", \"service-exterior.png\", \"service-foundation.png\", \"service-interior.png\", \"service-renovation.png\", \"service-roof.png\", \"service-terrace.png\", \"servis-about-house-sunburst.jpg\", \"servis-about-house.png\", \"servis-cta-house.png\", \"servis-footer-wood-sunburst.jpg\", \"servis-footer-wood.png\", \"servis-foundation.png\", \"servis-hero-house-hq.png\", \"servis-hero-house.png\", \"servis-insulation.png\", \"servis-logo-6-transparent.png\", \"servis-logo-6.png\", \"servis-logs.png\", \"servis-review-couple.png\", \"servis-roof.png\", \"servis-terrace.png\", \"social-max.svg\", \"social-whatsapp.svg\", \"works-01.webp\", \"works-02.jpg\", \"works-03.jpg\", \"works-04.jpg\", \"works-05.jpg\", \"works-06.jpg\", \"works-07.jpg\", \"works-08.jpg\", \"works-09.jpg\", \"works-10.png\", \"works-11.jpg\", \"works-12.jpg\", \"works-13.jpg\", \"works-14.jpg\", \"works-15.jpg\", \"works-16.jpg\", \"works-17.jpg\", \"works-18.png\", \"works-19.jpg\", \"works-20.jpg\", \"works-gallery-sources.json\", \"Варианты логотипов Servis-Remstroi.png\", \"ДревДом_ уют и надежность деревянного дома.png\"], \"site_url_configured\": true}\r\n",
+    "stderr": "",
+    "duration_sec": 0.807,
+    "files": [],
+    "files_skipped": [],
+    "job": "28c4933b29bd4bea8c57229c1c34b677"
+  }
+}

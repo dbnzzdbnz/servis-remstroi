@@ -1,0 +1,9 @@
+{
+  "job_id": "read_callback_handler_probe_20261202",
+  "stream_id": "stream_22036b923f",
+  "status": "completed",
+  "source_sha": "0891dfa0eb7240580ac81563a0a5eef447206acb",
+  "result_path": "results/read_callback_handler_probe_20261202.json",
+  "output_files": 0,
+  "finished_at": "2026-12-01T17:24:15Z"
+}

@@ -1,0 +1,27 @@
+{
+  "schema": "chat-cloud-result/v2",
+  "job_id": "fix_mobile_inner_hero_20261201_2000",
+  "stream_id": "stream_22036b923f",
+  "stream_name": "ОТ ФУНДАМЕНТА ДА КРОВЛИ",
+  "repository": "dbnzzdbnz/servis-remstroi",
+  "branch": "main",
+  "status": "completed",
+  "local_sandbox_job_id": "1be300efbb6c4a4ea98bc477206ecca3",
+  "duration_seconds": 6.309,
+  "started_at": "2026-12-01T15:29:42Z",
+  "finished_at": "2026-12-01T15:29:42Z",
+  "source_sha": "3a98d11d69a1eea02ecb9e3728ac80ad51edc54d",
+  "input_files": [],
+  "output_files": [],
+  "output_warnings": [],
+  "report": {
+    "status": "ok",
+    "exit_code": 0,
+    "stdout": "{\r\n  \"job_id\": \"fix_mobile_inner_hero_20261201_2000\",\r\n  \"status\": \"ok\",\r\n  \"file\": \"includes/head.php\",\r\n  \"before_sha256\": \"c80b387eed6c8e1fd817fbc4c9cba3263cf2edd70cce3a59fdfb20d5c44a3f7f\",\r\n  \"after_sha256\": \"deff28d15537d16d8b67b4e5cfd910c9e7d8bf153e0cbe6c543e1524f07f365a\",\r\n  \"bytes_before\": 116763,\r\n  \"bytes_after\": 117452,\r\n  \"backup\": {\r\n    \"schema\": \"cloud-agent-site-file-backup/v1\",\r\n    \"remote_path\": \"includes/head.php\",\r\n    \"backup_path\": \"C:\\\\Users\\\\dbnzd\\\\OneDrive\\\\Рабочий стол\\\\CloudAgent_4\\\\backups\\\\site_files\\\\20261201T152940163123Z-dbb557\\\\includes\\\\head.php.bak\",\r\n    \"created_at\": \"2026-12-01T15:29:40.799384+00:00\",\r\n    \"size_bytes\": 116763,\r\n    \"sha256\": \"c80b387eed6c8e1fd817fbc4c9cba3263cf2edd70cce3a59fdfb20d5c44a3f7f\"\r\n  },\r\n  \"committed\": true,\r\n  \"style_marker_count\": 1,\r\n  \"rules\": {\r\n    \"desktop_inner_hero_padding_top\": \"164px\",\r\n    \"mobile_760_inner_hero_padding_top\": \"148px\",\r\n    \"mobile_420_inner_hero_padding_top\": \"142px\",\r\n    \"max_420_hide_selector\": \".header-contact > .header-social\",\r\n    \"phone_control_preserved\": true,\r\n    \"drawer_max_background\": \"#fff\"\r\n  },\r\n  \"live_checks\": {\r\n    \"/\": {\r\n      \"status\": 200,\r\n      \"hero_present\": true,\r\n      \"new_styles_present\": true,\r\n      \"breadcrumbs_present\": true,\r\n      \"callback_button_present\": true,\r\n      \"php_source_exposed\": false\r\n    },\r\n    \"/uslugi/fundamentnye-raboty/zalivka-fundamentov/\": {\r\n      \"status\": 200,\r\n      \"hero_present\": true,\r\n      \"new_styles_present\": true,\r\n      \"breadcrumbs_present\": true,\r\n      \"callback_button_present\": true,\r\n      \"php_source_exposed\": false\r\n    }\r\n  }\r\n}\r\n",
+    "stderr": "",
+    "duration_sec": 3.809,
+    "files": [],
+    "files_skipped": [],
+    "job": "1be300efbb6c4a4ea98bc477206ecca3"
+  }
+}

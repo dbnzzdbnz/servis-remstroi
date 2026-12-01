@@ -1,0 +1,11 @@
+{
+  "job_id": "repair_mail_handler_php_and_hero_breadcrumbs_20261201_2145",
+  "status": "running",
+  "started_at": "2026-12-01T18:09:16Z",
+  "source_repository": "dbnzzdbnz/servis-remstroi",
+  "source_branch": "main",
+  "source_sha": "fa31b6bbc5c76bd961f1d7574fb5b88ba7003242",
+  "stream_id": "stream_22036b923f",
+  "worker_session_id": "8eb17fdf83aa4338835db0d9ec24c0a4",
+  "claim_id": "d01e71e4a1714a149ed4cf7bc6fed673"
+}

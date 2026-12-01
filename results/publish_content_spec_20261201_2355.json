@@ -1,0 +1,27 @@
+{
+  "schema": "chat-cloud-result/v2",
+  "job_id": "publish_content_spec_20261201_2355",
+  "stream_id": "stream_22036b923f",
+  "stream_name": "ОТ ФУНДАМЕНТА ДА КРОВЛИ",
+  "repository": "dbnzzdbnz/servis-remstroi",
+  "branch": "main",
+  "status": "completed",
+  "local_sandbox_job_id": "619f7c81bdcc48db983c5c2802a25b08",
+  "duration_seconds": 4.296,
+  "started_at": "2026-12-01T20:36:16Z",
+  "finished_at": "2026-12-01T20:36:16Z",
+  "source_sha": "7e7ad08114c8d821646ef52d784046d9461c7fdc",
+  "input_files": [],
+  "output_files": [],
+  "output_warnings": [],
+  "report": {
+    "status": "ok",
+    "exit_code": 0,
+    "stdout": "{\"status\": \"readback_mismatch\", \"path\": \"TZ-NAPOLNENIE-STRANITS.html\", \"bytes\": 61066, \"sha256\": \"399bf6ae42378bb2bca68eff168080583376577d3a031372184842a7603dad6b\", \"readback_equal\": false, \"write_result\": \"{'upload_id': '21b590e9a19adb4f6ff8c0f1bcede463', 'path': 'TZ-NAPOLNENIE-STRANITS.html', 'bytes': 61066, 'sha256': '399bf6ae42378bb2bca68eff168080583376577d3a031372184842a7603dad6b', 'backup': None, 'committed': True}\", \"http\": {\"status\": 200, \"content_type\": \"text/html; charset=utf-8\", \"bytes\": 61066, \"has_title\": true, \"has_inventory\": true}}\r\n",
+    "stderr": "",
+    "duration_sec": 2.532,
+    "files": [],
+    "files_skipped": [],
+    "job": "619f7c81bdcc48db983c5c2802a25b08"
+  }
+}

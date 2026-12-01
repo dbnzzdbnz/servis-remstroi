@@ -1,0 +1,41 @@
+{
+  "schema": "chat-cloud-result/v2",
+  "job_id": "89d3b5f1a7c44e209e6b8d2f3a5c7160",
+  "stream_id": "stream_22036b923f",
+  "stream_name": "ОТ ФУНДАМЕНТА ДА КРОВЛИ",
+  "repository": "dbnzzdbnz/servis-remstroi",
+  "branch": "main",
+  "status": "completed",
+  "local_sandbox_job_id": "c139a2bf857a4eca98ae688b4cac9adc",
+  "duration_seconds": 12.834,
+  "started_at": "2026-12-01T08:06:37Z",
+  "finished_at": "2026-12-01T08:06:37Z",
+  "source_sha": "4698728639b4e4ae7e716e7941c4d3b7d2e73ccc",
+  "input_files": [
+    {
+      "name": "footer-sunburst.png",
+      "size": 2012530,
+      "sha256": "ef4eea35d90de81c56ba8bbe0a9ee702ed3cfb8d9ccace1238692c6ed72247db",
+      "repository_path": "uploads/89d3b5f1a7c44e209e6b8d2f3a5c7160/footer-sunburst.png"
+    }
+  ],
+  "output_files": [
+    {
+      "name": "servis-footer-wood-sunburst.jpg",
+      "path": "artifacts/89d3b5f1a7c44e209e6b8d2f3a5c7160/servis-footer-wood-sunburst.jpg",
+      "size": 239756,
+      "sha256": "c8e378f151befeba7b3753df40bb42ba305ec323b8d3c09efcbf9d7baf2ddd44"
+    }
+  ],
+  "output_warnings": [],
+  "report": {
+    "status": "ok",
+    "exit_code": 0,
+    "stdout": "{\"status\": \"compressed\", \"source\": {\"bytes\": 2012530, \"sha256\": \"ef4eea35d90de81c56ba8bbe0a9ee702ed3cfb8d9ccace1238692c6ed72247db\"}, \"output\": {\"name\": \"servis-footer-wood-sunburst.jpg\", \"bytes\": 239756, \"sha256\": \"c8e378f151befeba7b3753df40bb42ba305ec323b8d3c09efcbf9d7baf2ddd44\", \"dimensions\": [1536, 1024], \"quality\": 0.86}}\r\n",
+    "stderr": "",
+    "duration_sec": 6.343,
+    "files": [],
+    "files_skipped": [],
+    "job": "c139a2bf857a4eca98ae688b4cac9adc"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "job_id": "audit_zalivka_ui_20261201",
+  "status": "failed",
+  "result_path": "results/audit_zalivka_ui_20261201.json",
+  "output_files": 0,
+  "finished_at": "2026-12-01T16:35:58Z",
+  "stream_id": "stream_22036b923f",
+  "source_sha": "1787cdfc8659ad70cfaaa0568a1bff0394e8a443"
+}

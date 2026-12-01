@@ -1,0 +1,34 @@
+{
+  "schema": "chat-cloud-result/v2",
+  "job_id": "cf18a2e7d4b64930a5f1c8e2b7d96311",
+  "stream_id": "stream_22036b923f",
+  "stream_name": "ОТ ФУНДАМЕНТА ДА КРОВЛИ",
+  "repository": "dbnzzdbnz/servis-remstroi",
+  "branch": "main",
+  "status": "completed",
+  "local_sandbox_job_id": "d57c6172df9f48319fbcc53aab6fafd4",
+  "duration_seconds": 13.334,
+  "started_at": "2026-12-01T07:58:09Z",
+  "finished_at": "2026-12-01T07:58:09Z",
+  "source_sha": "745079adfccd6b860fe93228cfab8f26d5838dd9",
+  "input_files": [],
+  "output_files": [
+    {
+      "name": "servis-footer-wood-source.jpg",
+      "path": "artifacts/cf18a2e7d4b64930a5f1c8e2b7d96311/servis-footer-wood-source.jpg",
+      "size": 47370,
+      "sha256": "b320cc268ee4b88f629e12cb5e133c40187ae03b1ec72031d88552ab90b9be69"
+    }
+  ],
+  "output_warnings": [],
+  "report": {
+    "status": "ok",
+    "exit_code": 0,
+    "stdout": "{\"original\": {\"bytes\": 440103, \"sha256\": \"92c2ae6f8ea5f307be14776b56157de9aeea21643c9e1846917095771066f48a\"}, \"jpeg_reference\": {\"name\": \"servis-footer-wood-source.jpg\", \"bytes\": 47370, \"sha256\": \"b320cc268ee4b88f629e12cb5e133c40187ae03b1ec72031d88552ab90b9be69\", \"dimensions\": [1024, 218], \"under_1mb\": true}}\r\n",
+    "stderr": "",
+    "duration_sec": 7.365,
+    "files": [],
+    "files_skipped": [],
+    "job": "d57c6172df9f48319fbcc53aab6fafd4"
+  }
+}

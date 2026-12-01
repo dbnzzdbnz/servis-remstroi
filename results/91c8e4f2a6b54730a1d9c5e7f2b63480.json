@@ -1,0 +1,27 @@
+{
+  "schema": "chat-cloud-result/v2",
+  "job_id": "91c8e4f2a6b54730a1d9c5e7f2b63480",
+  "stream_id": "stream_22036b923f",
+  "stream_name": "ОТ ФУНДАМЕНТА ДА КРОВЛИ",
+  "repository": "dbnzzdbnz/servis-remstroi",
+  "branch": "main",
+  "status": "failed",
+  "local_sandbox_job_id": "b70ecdd909464605878ec88720f39c9c",
+  "duration_seconds": 3.183,
+  "started_at": "2026-12-01T09:01:21Z",
+  "finished_at": "2026-12-01T09:01:21Z",
+  "source_sha": "129714821f22316d533eab8c6490b5e880fd1a98",
+  "input_files": [],
+  "output_files": [],
+  "output_warnings": [],
+  "report": {
+    "status": "error",
+    "exit_code": 1,
+    "stdout": "",
+    "stderr": "  File \"C:\\Users\\dbnzd\\AppData\\Local\\Temp\\sandbox_m8h9mngy\\task.py\", line 24\r\n    pat=rf'<{tag}\\\\b[^>]*class=[\"\\\\'][^\"\\\\']*{re.escape(sel)}[^\"\\\\']*[\"\\\\'][^>]*>'\r\n                                    ^\r\nSyntaxError: unmatched ']'\r\n",
+    "duration_sec": 0.533,
+    "files": [],
+    "files_skipped": [],
+    "job": "b70ecdd909464605878ec88720f39c9c"
+  }
+}

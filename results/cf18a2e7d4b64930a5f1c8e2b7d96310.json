@@ -1,0 +1,27 @@
+{
+  "schema": "chat-cloud-result/v2",
+  "job_id": "cf18a2e7d4b64930a5f1c8e2b7d96310",
+  "stream_id": "stream_22036b923f",
+  "stream_name": "ОТ ФУНДАМЕНТА ДА КРОВЛИ",
+  "repository": "dbnzzdbnz/servis-remstroi",
+  "branch": "main",
+  "status": "failed",
+  "local_sandbox_job_id": "0a3ed4683c2f4381b4fd91a043f394eb",
+  "duration_seconds": 8.112,
+  "started_at": "2026-12-01T07:57:22Z",
+  "finished_at": "2026-12-01T07:57:22Z",
+  "source_sha": "40d358443cebcd4b73d566254b9646bf5b81502f",
+  "input_files": [],
+  "output_files": [],
+  "output_warnings": [],
+  "report": {
+    "status": "error",
+    "exit_code": 1,
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\r\n  File \"C:\\Users\\dbnzd\\AppData\\Local\\Temp\\sandbox_zdj1xl8_\\task.py\", line 40, in <module>\r\n    driver.get(html.as_uri())\r\n               ~~~~~~~~~~~^^\r\n  File \"pathlib\\_local.py\", line 431, in as_uri\r\nValueError: relative path can't be expressed as a file URI\r\n",
+    "duration_sec": 6.307,
+    "files": [],
+    "files_skipped": [],
+    "job": "0a3ed4683c2f4381b4fd91a043f394eb"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "job_id": "phpmig_asset_audit_20261201_1743",
+  "stream_id": "stream_22036b923f",
+  "status": "completed",
+  "source_sha": "c513fccb694807617e29265ed8e4161d975d2ece",
+  "result_path": "results/phpmig_asset_audit_20261201_1743.json",
+  "output_files": 0,
+  "finished_at": "2026-12-01T14:28:37Z"
+}

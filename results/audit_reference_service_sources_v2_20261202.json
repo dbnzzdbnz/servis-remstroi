@@ -1,0 +1,13 @@
+{
+  "schema": "chat-cloud-result/v2",
+  "job_id": "audit_reference_service_sources_v2_20261202",
+  "stream_id": "stream_22036b923f",
+  "stream_name": "ОТ ФУНДАМЕНТА ДА КРОВЛИ",
+  "repository": "dbnzzdbnz/servis-remstroi",
+  "branch": "main",
+  "status": "failed",
+  "error": "GitHubError: GitHub resource not found: running/audit_reference_service_sources_v2_20261202.json",
+  "finished_at": "2026-12-01T17:22:42Z",
+  "source_sha": "fa5f80afdb1d318e7503d300b2a748e5716b5462",
+  "output_files": []
+}

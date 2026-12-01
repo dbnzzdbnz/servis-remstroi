@@ -1,0 +1,27 @@
+{
+  "schema": "chat-cloud-result/v2",
+  "job_id": "inspect_existing_mail_config_and_smtp_connectivity_20261201_2220",
+  "stream_id": "stream_22036b923f",
+  "stream_name": "ОТ ФУНДАМЕНТА ДА КРОВЛИ",
+  "repository": "dbnzzdbnz/servis-remstroi",
+  "branch": "main",
+  "status": "completed",
+  "local_sandbox_job_id": "1ac4de4528ee4ad7b84bea3a8620d0f4",
+  "duration_seconds": 5.25,
+  "started_at": "2026-12-01T18:11:47Z",
+  "finished_at": "2026-12-01T18:11:47Z",
+  "source_sha": "9485f4443391fbcce79beb602bbefb72ad325ebe",
+  "input_files": [],
+  "output_files": [],
+  "output_warnings": [],
+  "report": {
+    "status": "ok",
+    "exit_code": 0,
+    "stdout": "{\"config_inventory\": [{\"name\": \".htaccess\", \"path\": \"config/.htaccess\", \"type\": \"file\", \"size\": 208, \"modified\": 1796039480, \"depth\": 1}], \"matching_env_names\": [], \"connectivity_http\": {\"status\": 200, \"body\": \"{\\\"php_smtp_host\\\":\\\"localhost\\\",\\\"php_smtp_port\\\":\\\"25\\\",\\\"outbound_smtp\\\":[{\\\"host\\\":\\\"smtp.mail.ru\\\",\\\"port\\\":465,\\\"scheme\\\":\\\"ssl\\\",\\\"ok\\\":false,\\\"errno\\\":111,\\\"error\\\":\\\"Connection refused\\\"},{\\\"host\\\":\\\"smtp.mail.ru\\\",\\\"port\\\":587,\\\"scheme\\\":\\\"tcp\\\",\\\"ok\\\":false,\\\"errno\\\":111,\\\"error\\\":\\\"Connection refused\\\"},{\\\"host\\\":\\\"smtp.mail.ru\\\",\\\"port\\\":25,\\\"scheme\\\":\\\"tcp\\\",\\\"ok\\\":false,\\\"errno\\\":111,\\\"error\\\":\\\"Connection refused\\\"},{\\\"host\\\":\\\"smtp.yandex.ru\\\",\\\"port\\\":465,\\\"scheme\\\":\\\"ssl\\\",\\\"ok\\\":false,\\\"errno\\\":111,\\\"error\\\":\\\"Connection refused\\\"},{\\\"host\\\":\\\"smtp.yandex.ru\\\",\\\"port\\\":587,\\\"scheme\\\":\\\"tcp\\\",\\\"ok\\\":false,\\\"errno\\\":111,\\\"error\\\":\\\"Connection refused\\\"}]}\"}, \"temp_deleted\": true}\r\n",
+    "stderr": "",
+    "duration_sec": 3.316,
+    "files": [],
+    "files_skipped": [],
+    "job": "1ac4de4528ee4ad7b84bea3a8620d0f4"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "schema": "chat-cloud-result/v2",
+  "job_id": "82f4b6a1d9e34750a8c2f6e1b5d73920",
+  "stream_id": "stream_22036b923f",
+  "stream_name": "ОТ ФУНДАМЕНТА ДА КРОВЛИ",
+  "repository": "dbnzzdbnz/servis-remstroi",
+  "branch": "main",
+  "status": "completed",
+  "local_sandbox_job_id": "e0072dbf3a074c93bdba35917454bc98",
+  "duration_seconds": 5.605,
+  "started_at": "2026-12-01T11:49:19Z",
+  "finished_at": "2026-12-01T11:49:19Z",
+  "source_sha": "6a4058bbc463a1d47fcc58cd842501e23178cc46",
+  "input_files": [],
+  "output_files": [],
+  "output_warnings": [],
+  "report": {
+    "status": "ok",
+    "exit_code": 0,
+    "stdout": "{\"roof\": {\"error\": \"HTTPSConnectionPool(host='stroydom-servise.ru', port=443): Max retries exceeded with url: /assets/images/roofing/our-work-1.jpg (Caused by NameResolutionError(\\\"HTTPSConnection(host='stroydom-servise.ru', port=443): Failed to resolve 'stroydom-servise.ru' ([Errno 11001] getaddrinfo failed)\\\"))\"}, \"roof-frame\": {\"error\": \"HTTPSConnectionPool(host='api.delfi.lt', port=443): Max retries exceeded with url: /media-api-image-cropper/v1/715caf50-6434-11ed-8275-53f6173c4970.jpg?fx=0.5&fy=0.25&h=711&noup=&w=1200 (Caused by SSLError(SSLCertVerificationError(1, \\\"[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'api.delfi.lt'. (_ssl.c:1032)\\\")))\"}, \"base\": {\"error\": \"('Connection aborted.', ConnectionResetError(10054, 'Удаленный хост принудительно разорвал существующее подключение', None, 10054, None))\"}, \"facade\": {\"error\": \"HTTPSConnectionPool(host='fasad-38.ru', port=443): Max retries exceeded with url: /assets/img/service-repair.webp (Caused by SSLError(SSLCertVerificationError(1, \\\"[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'fasad-38.ru'. (_ssl.c:1032)\\\")))\"}, \"insulation\": {\"status\": 200, \"type\": \"image/jpeg\", \"bytes\": 133564, \"final\": \"https://fswho.fra1.cdn.digitaloceanspaces.com/text_task_result/1681313897gPCEEL7D1S.jpg\"}, \"roof-old\": {\"status\": 200, \"type\": \"image/jpeg\", \"bytes\": 103927, \"final\": \"https://ireland.apollo.olxcdn.com/v1/files/30lbs147bs9v-UA/image%3Bs%3D1200x672\"}, \"drain\": {\"status\": 200, \"type\": \"image/webp\", \"bytes\": 348742, \"final\": \"https://static.tildacdn.com/tild6533-3635-4665-b839-343431663430/drenazh-vokrug-doma.webp\"}, \"renovation\": {\"status\": 200, \"type\": \"image/png\", \"bytes\": 2810010, \"final\": \"https://cdn1.tenchat.ru/static/vbc-gostinder/2026-05-01/e8f16dd2-f678-46da-bc3d-f7ba3c435796.png?fmt=webp&height=1179&width=2094\"}, \"window\": {\"status\": 200, \"type\": \"image/jpeg\", \"bytes\": 128667, \"final\": \"https://vekdom.ru/netcat_files/userfiles/dop/okno.jpg\"}, \"foundation\": {\"status\": 200, \"type\": \"image/jpeg\", \"bytes\": 84818, \"final\": \"https://placczarnieckiego10.net/user_files/info/675/IMG_7845_%28Medium%29.JPG\"}, \"paint-red\": {\"status\": 200, \"type\": \"image/jpeg\", \"bytes\": 203513, \"final\": \"https://ratgeber.proma-farben.de/images/articles/holzschutzfarbe-auftragen.jpg\"}, \"extension\": {\"status\": 200, \"type\": \"image/jpeg\", \"bytes\": 233748, \"final\": \"https://woodstar.com.ua/images/pristroykakdomuizkarkasakrasiviydomisad_4A584C83.jpg\"}, \"foundation-brick\": {\"status\": 200, \"type\": \"image/webp\", \"bytes\": 82804, \"final\": \"https://venec-zamena.ru/images/top_5.webp\"}, \"paint-grey\": {\"status\": 200, \"type\": \"image/jpeg\", \"bytes\": 351163, \"final\": \"https://tikkurila.fi/sites/default/files/cumulus/tikkurila_pro_club_exterior_painters_21.jpg\"}, \"veranda\": {\"status\": 200, \"type\": \"image/jpeg\", \"bytes\": 1010067, \"final\": \"https://bigfoto.name/uploads/posts/2021-11/1637584376_16-bigfoto-name-p-veranda-pristroennaya-k-domu-iz-dereva-zak-20.jpg\"}, \"floor\": {\"status\": 404, \"type\": \"text/html; charset=iso-8859-1\", \"bytes\": 278, \"final\": \"https://doska-parket.com/images/remont-polov.jpg\"}, \"porch\": {\"status\": 200, \"type\": \"image/jpeg\", \"bytes\": 326622, \"final\": \"https://bigfoto.name/uploads/posts/2021-11/1637973000_9-bigfoto-name-p-derevenskoe-kriltso-k-domu-svoimi-rukami-p-10.jpg\"}, \"window-frame\": {\"status\": 200, \"type\": \"image/jpeg\", \"bytes\": 586588, \"final\": \"https://fd5802bd-0ab2-47c6-bee5-dee1baa58c13.selstorage.ru/1_041f4eee8d.jpg\"}, \"gutter\": {\"status\": 200, \"type\": \"image/jpeg\", \"bytes\": 143369, \"final\": \"https://www.domoweklimaty.pl/pubonline/cms/images/montaz-rynien-do-elewacji.jpg\"}, \"deck\": {\"status\": 200, \"type\": \"image/webp\", \"bytes\": 128526, \"final\": \"https://www.westclotures.fr/images/services/method_terrasse_v2.webp\"}, \"yandex\": {\"status\": 200, \"type\": \"text/html; charset=utf-8, text/html; charset=utf-8\", \"bytes\": 507014, \"final\": \"https://yandex.by/images/search?text=%D1%80%D0%B5%D0%BC%D0%BE%D0%BD%D1%82%20%D1%84%D1%83%D0%BD%D0%B4%D0%B0%D0%BC%D0%B5%D0%BD%D1%82%D0%B0%20%D0%B4%D0%B5%D1%80%D0%B5%D0%B2%D1%8F%D0%B\"}}\r\n",
+    "stderr": "",
+    "duration_sec": 3.095,
+    "files": [],
+    "files_skipped": [],
+    "job": "e0072dbf3a074c93bdba35917454bc98"
+  }
+}

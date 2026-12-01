@@ -1,0 +1,11 @@
+{
+  "job_id": "inspect_zalivka_sections_css_20261201",
+  "status": "running",
+  "started_at": "2026-12-01T16:37:53Z",
+  "source_repository": "dbnzzdbnz/servis-remstroi",
+  "source_branch": "main",
+  "source_sha": "7fecd82db48ed246aa77072c341c346260815945",
+  "stream_id": "stream_22036b923f",
+  "worker_session_id": "8eb17fdf83aa4338835db0d9ec24c0a4",
+  "claim_id": "d599692462c743efa89abb04731b8951"
+}

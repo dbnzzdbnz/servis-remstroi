@@ -1,0 +1,11 @@
+{
+  "job_id": "phpmig_guard_audit_20261201_1727",
+  "status": "running",
+  "started_at": "2026-12-01T14:22:26Z",
+  "source_repository": "dbnzzdbnz/servis-remstroi",
+  "source_branch": "main",
+  "source_sha": "32128447294d79bcdf15cfcce5921d9fd8aecf6c",
+  "stream_id": "stream_22036b923f",
+  "worker_session_id": "8eb17fdf83aa4338835db0d9ec24c0a4",
+  "claim_id": "5d93328472ce4c82b6259f89a5ef5ca7"
+}

@@ -1,0 +1,27 @@
+{
+  "schema": "chat-cloud-result/v2",
+  "job_id": "cleanup_hero_preview_20261201_1844",
+  "stream_id": "stream_22036b923f",
+  "stream_name": "ОТ ФУНДАМЕНТА ДА КРОВЛИ",
+  "repository": "dbnzzdbnz/servis-remstroi",
+  "branch": "main",
+  "status": "completed",
+  "local_sandbox_job_id": "504ef91490ee4ea6badefa9ab6625c47",
+  "duration_seconds": 4.749,
+  "started_at": "2026-12-01T14:48:33Z",
+  "finished_at": "2026-12-01T14:48:33Z",
+  "source_sha": "0f149a70482d17fc35462db91d8028c3031fada3",
+  "input_files": [],
+  "output_files": [],
+  "output_warnings": [],
+  "report": {
+    "status": "ok",
+    "exit_code": 0,
+    "stdout": "{\"before\": {\"path\": \"__page_hero_preview_qa_83f2.php\", \"type\": \"file\", \"size\": 39, \"modified\": 1796136425, \"permissions\": \"644\"}, \"delete_result\": {\"status\": 200, \"ok\": true, \"text\": \"{\\n    \\\"ok\\\": true,\\n    \\\"outcome\\\": \\\"success\\\",\\n    \\\"request_id\\\": \\\"57dd9a313418d3c230962a8f9406a368\\\",\\n    \\\"message\\\": \\\"Файловая операция выполнена.\\\",\\n    \\\"site_files_api\\\": 1,\\n    \\\"site_files_api_version\\\": 2,\\n    \\\"handler_version\\\": \\\"2.4.1\\\",\\n    \\\"fs\\\": {\\n        \\\"path\\\": \\\"__page_hero_preview_qa_83f2.php\\\",\\n        \\\"operation\\\": \\\"delete\\\",\\n        \\\"backup\\\": \\\"private-backups/__page_hero_preview_qa_83f2.20261201_174830.3b631625.php.bak\\\"\\n    }\\n}\", \"seconds\": 0.16, \"headers\": {\"Server\": \"nginx/1.30.7\", \"Date\": \"Tue, 01 Dec 2026 14:48:30 GMT\", \"Content-Type\": \"application/json; charset=utf-8\", \"Content-Length\": \"458\", \"Connection\": \"close\", \"X-Content-Type-Options\": \"nosniff\", \"Cache-Control\": \"no-store\"}, \"truncated\": false, \"json\": {\"ok\": true, \"outcome\": \"success\", \"request_id\": \"57dd9a313418d3c230962a8f9406a368\", \"message\": \"Файловая операция выполнена.\", \"site_files_api\": 1, \"site_files_api_version\": 2, \"handler_version\": \"2.4.1\", \"fs\": {\"path\": \"__page_hero_preview_qa_83f2.php\", \"operation\": \"delete\", \"backup\": \"private-backups/__page_hero_preview_qa_83f2.20261201_174830.3b631625.php.bak\"}}}, \"deleted\": true, \"preview_http\": {\"status\": 404, \"body\": \"<!DOCTYPE HTML PUBLIC \\\"-//IETF//DTD HTML 2.0//EN\\\">\\n<html><head>\\n<title>404 Not Found</title>\\n</head><body>\\n<h1>Not Found</h1>\\n<p>The requested URL was not found on this server.</p>\\n</body></html>\\n\"}, \"home_http\": {\"status\": 200, \"body\": \"<!doctype html>\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n<html lang=\\\"ru\\\"><head><meta charset=\\\"utf-8\\\">\\n<base href=\\\"/\\\"><meta name=\\\"viewport\\\" content=\\\"width=device-width, initial-scale=1\\\"><meta name=\\\"theme-color\\\" content=\\\"#245c\"}, \"files\": {\"includes/page-hero.php\": {\"bytes\": 3794, \"sha256\": \"4536061cf6b5425607272db3a1dab411bdc5e0893662d8ec3881f8e23e762164\", \"hero_marker\": true}, \"includes/head.php\": {\"bytes\": 112465, \"sha256\": \"0e7318350ff1160296a937e3ac9239cfb5b9cf041232e8b96517e6b32652cf2e\", \"hero_marker\": true}}, \"status\": \"ok\"}\r\n",
+    "stderr": "",
+    "duration_sec": 2.131,
+    "files": [],
+    "files_skipped": [],
+    "job": "504ef91490ee4ea6badefa9ab6625c47"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "schema": "chat-cloud-result/v2",
+  "job_id": "phpmig_apply_20261201_1725",
+  "stream_id": "stream_22036b923f",
+  "stream_name": "ОТ ФУНДАМЕНТА ДА КРОВЛИ",
+  "repository": "dbnzzdbnz/servis-remstroi",
+  "branch": "main",
+  "status": "failed",
+  "local_sandbox_job_id": "d9530ab65dd844ce8b09c5eefc4c360e",
+  "duration_seconds": 15.949,
+  "started_at": "2026-12-01T14:21:16Z",
+  "finished_at": "2026-12-01T14:21:16Z",
+  "source_sha": "213bd996893713dcd059a7b08035374f0b5d60e9",
+  "input_files": [],
+  "output_files": [],
+  "output_warnings": [],
+  "report": {
+    "status": "error",
+    "exit_code": 1,
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\r\n  File \"C:\\Users\\dbnzd\\AppData\\Local\\Temp\\sandbox_ovmldmqc\\task.py\", line 109, in <module>\r\n    if ht.decode(\"utf-8\")!=include_ht: raise RuntimeError(\"Непредвиденное содержимое \"+folder+\"/.htaccess\")\r\n                                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\r\nRuntimeError: Непредвиденное содержимое includes/.htaccess\r\n",
+    "duration_sec": 5.455,
+    "files": [],
+    "files_skipped": [],
+    "job": "d9530ab65dd844ce8b09c5eefc4c360e"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "schema": "chat-cloud-result/v2",
+  "job_id": "e6a1d9c4b8f24370a5d7e2c9f1b63480",
+  "stream_id": "stream_22036b923f",
+  "stream_name": "ОТ ФУНДАМЕНТА ДА КРОВЛИ",
+  "repository": "dbnzzdbnz/servis-remstroi",
+  "branch": "main",
+  "status": "completed",
+  "local_sandbox_job_id": "35759076a64a4b17b6e481240a1bea53",
+  "duration_seconds": 14.572,
+  "started_at": "2026-12-01T08:40:03Z",
+  "finished_at": "2026-12-01T08:40:03Z",
+  "source_sha": "8bf52d77955abca4d45ac3100207740cde2713d2",
+  "input_files": [],
+  "output_files": [],
+  "output_warnings": [],
+  "report": {
+    "status": "ok",
+    "exit_code": 0,
+    "stdout": "{\"rect\": {\"cx\": 489.4140625, \"cy\": 2667.640625, \"h\": 36, \"w\": 97.609375, \"x\": 440.609375, \"y\": 2649.640625}, \"state\": {\"after\": \"0\", \"before\": \"0\", \"bg\": \"none\", \"border\": \"rgba(0, 0, 0, 0)\", \"color\": \"rgba(255, 255, 255, 0.82)\", \"hover\": false, \"pointerElement\": \"A.\", \"transform\": \"none\", \"underPointer\": true}}\r\n",
+    "stderr": "",
+    "duration_sec": 12.794,
+    "files": [],
+    "files_skipped": [],
+    "job": "35759076a64a4b17b6e481240a1bea53"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "schema": "chat-cloud-result/v2",
+  "job_id": "c4e8a1d6b3f74920a5c7e9f1d2b63580",
+  "stream_id": "stream_22036b923f",
+  "stream_name": "ОТ ФУНДАМЕНТА ДА КРОВЛИ",
+  "repository": "dbnzzdbnz/servis-remstroi",
+  "branch": "main",
+  "status": "completed",
+  "local_sandbox_job_id": "b0b3a19ea40a4340a39549ca6dc0c3e9",
+  "duration_seconds": 6.148,
+  "started_at": "2026-12-01T12:52:14Z",
+  "finished_at": "2026-12-01T12:52:14Z",
+  "source_sha": "da4911190f3f97e3f6f422d4859180d097e0455f",
+  "input_files": [],
+  "output_files": [],
+  "output_warnings": [],
+  "report": {
+    "status": "ok",
+    "exit_code": 0,
+    "stdout": "{\"status\": \"published_readback_ok\", \"before_sha256\": \"8b7d7aea52896e0cd399fe53be278c88c2c6a5dd2d5063cfe8fb2e9d96459436\", \"after_sha256\": \"32076d9cc8ea1ca4e072529f2ed5a87ca212295775ed65bf787fdaa0508acf94\", \"bytes_before\": 208852, \"bytes_after\": 210776, \"button_tags\": 45, \"button_links\": 1, \"checks\": {\"style_once\": true, \"script_once\": true, \"selector_all_buttons\": true, \"reduced_motion\": true, \"hover_only\": true, \"observer\": true, \"same_button_count\": true, \"same_btn_anchor_count\": true}, \"site_url_configured\": true}\r\n",
+    "stderr": "",
+    "duration_sec": 5.717,
+    "files": [],
+    "files_skipped": [],
+    "job": "b0b3a19ea40a4340a39549ca6dc0c3e9"
+  }
+}

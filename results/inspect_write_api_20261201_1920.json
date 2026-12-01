@@ -1,0 +1,27 @@
+{
+  "schema": "chat-cloud-result/v2",
+  "job_id": "inspect_write_api_20261201_1920",
+  "stream_id": "stream_22036b923f",
+  "stream_name": "ОТ ФУНДАМЕНТА ДА КРОВЛИ",
+  "repository": "dbnzzdbnz/servis-remstroi",
+  "branch": "main",
+  "status": "completed",
+  "local_sandbox_job_id": "ea2fa0d08f7c4add8d254a63eca29a85",
+  "duration_seconds": 4.98,
+  "started_at": "2026-12-01T15:09:18Z",
+  "finished_at": "2026-12-01T15:09:18Z",
+  "source_sha": "b08009a37efa2ade9bdf7e62c7513a54ecfd0d24",
+  "input_files": [],
+  "output_files": [],
+  "output_warnings": [],
+  "report": {
+    "status": "ok",
+    "exit_code": 0,
+    "stdout": "{\r\n  \"job_id\": \"inspect_write_api_20261201_1920\",\r\n  \"capabilities\": {\r\n    \"handler_version\": \"2.4.1\",\r\n    \"api_version\": 2,\r\n    \"php_version\": \"8.5.13\",\r\n    \"sapi\": \"apache2handler\",\r\n    \"extensions\": {\r\n      \"pdo_drivers\": [\r\n        \"dblib\",\r\n        \"firebird\",\r\n        \"mysql\",\r\n        \"odbc\",\r\n        \"pgsql\",\r\n        \"sqlite\"\r\n      ],\r\n      \"zip\": true,\r\n      \"curl\": true,\r\n      \"mbstring\": true,\r\n      \"mysqli\": true\r\n    },\r\n    \"features\": {\r\n      \"pagination\": true,\r\n      \"recursive_inventory\": true,\r\n      \"inventory_snapshots\": true,\r\n      \"sha256\": true,\r\n      \"resumable_upload\": true,\r\n      \"backup_list_restore\": true,\r\n      \"zip_create\": true,\r\n      \"zip_list_test_extract\": true,\r\n      \"database\": false,\r\n      \"database_export\": false,\r\n      \"database_table_backups\": false,\r\n      \"database_write\": false,\r\n      \"database_group_restore\": false,\r\n      \"database_idempotency\": false\r\n    },\r\n    \"limits\": {\r\n      \"list_page_max\": 1000,\r\n      \"walk_page_max\": 500,\r\n      \"read_write_chunk_bytes\": 1048576,\r\n      \"upload_chunk_bytes\": 1048576,\r\n      \"walk_scan_max_entries\": 500000,\r\n      \"upload_session_max_age_seconds\": 86400,\r\n      \"inventory_snapshot_max_age_seconds\": 3600\r\n    }\r\n  },\r\n  \"methods\": [\r\n    \"__dir__\",\r\n    \"__getstate__\",\r\n    \"__static_attributes__\",\r\n    \"_backup_remote_file\",\r\n    \"_backup_root\",\r\n    \"_load_resume_state\",\r\n    \"_save_resume_state\",\r\n    \"_verify_backup_record\",\r\n    \"backup_list\",\r\n    \"backup_restore\",\r\n    \"db_backup_delete\",\r\n    \"db_backup_list\",\r\n    \"db_backup_restore\",\r\n    \"db_backup_restore_group\",\r\n    \"db_export_create\",\r\n    \"read_to_file\",\r\n    \"restore_site_file_backup\",\r\n    \"site_file_backups\",\r\n    \"stat\",\r\n    \"upload_status\",\r\n    \"write_file\",\r\n    \"zip_create\"\r\n  ],\r\n  \"signatures\": {\r\n    \"write_file\": \"(path, source, overwrite=False, upload_id=None, chunk_size=1048576)\",\r\n    \"stat\": \"(path)\",\r\n    \"read_to_file\": \"(path, destination, chunk_size=1048576)\"\r\n  }\r\n}\r\n",
+    "stderr": "",
+    "duration_sec": 1.532,
+    "files": [],
+    "files_skipped": [],
+    "job": "ea2fa0d08f7c4add8d254a63eca29a85"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "schema": "chat-cloud-result/v2",
+  "job_id": "qa_zalivka_live_markup_20261201",
+  "stream_id": "stream_22036b923f",
+  "stream_name": "ОТ ФУНДАМЕНТА ДА КРОВЛИ",
+  "repository": "dbnzzdbnz/servis-remstroi",
+  "branch": "main",
+  "status": "failed",
+  "local_sandbox_job_id": "be6746e337e7434c91a81e7f39b36770",
+  "duration_seconds": 3.717,
+  "started_at": "2026-12-01T16:45:14Z",
+  "finished_at": "2026-12-01T16:45:14Z",
+  "source_sha": "33dadd23cc87ca9cc2411e6640c4f648544d73a3",
+  "input_files": [],
+  "output_files": [],
+  "output_warnings": [],
+  "report": {
+    "status": "error",
+    "exit_code": 1,
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\r\n  File \"C:\\Users\\dbnzd\\AppData\\Local\\Temp\\sandbox_flfyikv2\\task.py\", line 61, in <module>\r\n    assert not raw_frag,raw_frag\r\n           ^^^^^^^^^^^^\r\nAssertionError: ['top', 'contacts', 'advantages', 'process', 'about', 'reviews', 'contacts', 'top', 'advantages', 'process', 'about', 'reviews', 'contacts']\r\n",
+    "duration_sec": 1.933,
+    "files": [],
+    "files_skipped": [],
+    "job": "be6746e337e7434c91a81e7f39b36770"
+  }
+}

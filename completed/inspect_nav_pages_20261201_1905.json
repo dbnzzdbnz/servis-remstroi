@@ -1,0 +1,9 @@
+{
+  "job_id": "inspect_nav_pages_20261201_1905",
+  "status": "failed",
+  "result_path": "results/inspect_nav_pages_20261201_1905.json",
+  "output_files": 0,
+  "finished_at": "2026-12-01T15:00:09Z",
+  "stream_id": "stream_22036b923f",
+  "source_sha": "77624f494ae76b5eda0a5797997897c6465be74a"
+}

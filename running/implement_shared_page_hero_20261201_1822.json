@@ -1,0 +1,11 @@
+{
+  "job_id": "implement_shared_page_hero_20261201_1822",
+  "status": "running",
+  "started_at": "2026-12-01T14:45:22Z",
+  "source_repository": "dbnzzdbnz/servis-remstroi",
+  "source_branch": "main",
+  "source_sha": "9ed9b9bca9a7e2e1c0ad1f66712d0bead142b065",
+  "stream_id": "stream_22036b923f",
+  "worker_session_id": "8eb17fdf83aa4338835db0d9ec24c0a4",
+  "claim_id": "c9f266e6851d4f67929e822bb28f15ec"
+}

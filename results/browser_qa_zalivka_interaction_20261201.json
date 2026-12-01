@@ -1,0 +1,27 @@
+{
+  "schema": "chat-cloud-result/v2",
+  "job_id": "browser_qa_zalivka_interaction_20261201",
+  "stream_id": "stream_22036b923f",
+  "stream_name": "ОТ ФУНДАМЕНТА ДА КРОВЛИ",
+  "repository": "dbnzzdbnz/servis-remstroi",
+  "branch": "main",
+  "status": "completed",
+  "local_sandbox_job_id": "f0f5b835307843fe8b1caf887b7f7376",
+  "duration_seconds": 21.307,
+  "started_at": "2026-12-01T16:48:30Z",
+  "finished_at": "2026-12-01T16:48:30Z",
+  "source_sha": "8a549bd27e9d0faf43b9e73e8647b5a62628152b",
+  "input_files": [],
+  "output_files": [],
+  "output_warnings": [],
+  "report": {
+    "status": "ok",
+    "exit_code": 0,
+    "stdout": "{\"status\": \"failed\", \"result\": {\"browser\": \"chrome\", \"desktop\": {\"bodyFont\": \"18px\", \"bodyOverflow\": 0, \"cardWidth\": 401.84375, \"headingFont\": \"56px\", \"navHref\": \"https://servis-remstroi.ru/uslugi/fundamentnye-raboty/zalivka-fundamentov/#advantages\", \"sectionOrder\": [\"page-hero\", \"sf-intro sf-section\", \"sf-section sf-advantages\", \"sf-section sf-order-section sf-order-section-v2\", \"sf-editorial sf-editorial-prep\", \"sf-section sf-types\", \"sf-editorial sf-editorial-reverse sf-editorial-rebar\", \"sf-section sf-process\", \"sf-editorial-banner\", \"sf-section sf-quality\", \"sf-section sf-gallery-section\", \"sf-section sf-estimate\", \"sf-section sf-faq-section\"], \"title\": \"Заливка фундаментов в Москве и области — Servis-Remstroi\", \"trackScrollWidth\": 3749, \"trackWidth\": 1242}, \"navHover\": {\"background\": \"rgb(234, 244, 217)\", \"boxShadow\": \"none\", \"href\": \"https://servis-remstroi.ru/uslugi/fundamentnye-raboty/zalivka-fundamentov/#advantages\", \"shine\": \"sfQuickNavSheen\", \"transform\": \"none\"}, \"navClick\": {\"hash\": \"#advantages\", \"path\": \"/uslugi/fundamentnye-raboty/zalivka-fundamentov/\", \"target\": true}}, \"error\": \"Message: move target out of bounds\\n  (Session info: chrome=158.0.8127.38)\\nStacktrace:\\nSymbols not available. Dumping unresolved backtrace:\\n\\t(No symbol) [0x7ff63a520f05]\\n\\t(No symbol) [0x7ff63a421db0]\\n\\t(No symbol) [0x7ff63a7fa211]\\n\\t(No symbol) [0x7ff63ab19d16]\\n\\t(No symbol) [0x7ff63a2ccf5a]\\n\\t(No symbol) [0x7ff63a2d5b01]\\n\\t(No symbol) [0x7ff63a2bbea1]\\n\\t(No symbol) [0x7ff63a2bd1d3]\\n\\t(No symbol) [0x7ff63a9c0f4f]\\n\\t(No symbol) [0x7ff63a9e7678]\\n\\t(No symbol) [0x7ff63a9daf68]\\n\\t(No symbol) [0x7ff63a63e62e]\\n\\t(No symbol) [0x7ff63a4316f3]\\n\\t(No symbol) [0x7ff63a42c304]\\n\\t(No symbol) [0x7ff63a42c494]\\n\\t(No symbol) [0x7ff63a41509c]\\n\\t(No symbol) [0x7ffaa4867374]\\n\\t(No symbol) [0x7ffaa4a1cc91]\\n\", \"trace\": \"Traceback (most recent call last):\\n  File \\\"C:\\\\Users\\\\dbnzd\\\\AppData\\\\Local\\\\Temp\\\\sandbox_p0y_9pme\\\\task.py\\\", line 72, in <module>\\n    ActionChains(driver).move_by_offset(x,y).click_and_hold().pause(.15).move_by_offset(-220,0).pause(.12).release().perform()\\n    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^\\n  File \\\"C:\\\\Users\\\\dbnzd\\\\OneDrive\\\\Рабочий стол\\\\CloudAgent_4\\\\sandbox\\\\libs\\\\selenium\\\\webdriver\\\\common\\\\action_chains.py\\\", line 99, in perform\\n    self.w3c_actions.perform()\\n    ~~~~~~~~~~~~~~~~~~~~~~~~^^\\n  File \\\"C:\\\\Users\\\\dbnzd\\\\OneDrive\\\\Рабочий стол\\\\CloudAgent_4\\\\sandbox\\\\libs\\\\selenium\\\\webdriver\\\\common\\\\actions\\\\action_builder.py\\\", line 148, in perform\\n    self.driver.execute(Command.W3C_ACTIONS, enc)\\n    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^\\n  File \\\"C:\\\\Users\\\\dbnzd\\\\OneDrive\\\\Рабочий стол\\\\CloudAgent_4\\\\sandbox\\\\libs\\\\selenium\\\\webdriver\\\\remote\\\\webdriver.py\\\", line 569, in execute\\n    self.error_handler.check_response(response)\\n    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^\\n  File \\\"C:\\\\Users\\\\dbnzd\\\\OneDrive\\\\Рабочий стол\\\\CloudAgent_4\\\\sandbox\\\\libs\\\\selenium\\\\webdriver\\\\remote\\\\errorhandler.py\\\", line 234, in check_response\\n    raise exception_class(message, screen, stacktrace)\\nselenium.common.exceptions.MoveTargetOutOfBoundsException: Message: move target out of bounds\\n  (Session info: chrome=158.0.8127.38)\\nStacktrace:\\nSymbols not available. Dumping unresolved backtrace:\\n\\t(No symbol) [0x7ff63a520f05]\\n\\t(No symbol) [0x7ff63a421db0]\\n\\t(No symbol) [0x7ff63a7fa211]\\n\\t(No symbol) [0x7ff63ab19d16]\\n\\t(No symbol) [0x7ff63a2ccf5a]\\n\\t(No symbol) [0x7ff63a2d5b01]\\n\\t(No symbol) [0x7ff63a2bbea1]\\n\\t(No symbol) [0x7ff63a2bd1d3]\\n\\t(No symbol) [0x7ff63a9c0f4f]\\n\\t(No symbol) [0x7ff63a9e7678]\\n\\t(No symbol) [0x7ff63a9daf68]\\n\\t(No symbol) [0x7ff63a63e62e]\\n\\t(No symbol) [0x7ff63a4316f3]\\n\\t(No symbol) [0x7ff63a42c304]\\n\\t(No symbol) [0x7ff63a42c494]\\n\\t(No symbol) [0x7ff63a41509c]\\n\\t(No symbol) [0x7ffaa4867374]\\n\\t(No symbol) [0x7ffaa4a1cc91]\\n\\n\"}\r\n",
+    "stderr": "",
+    "duration_sec": 19.499,
+    "files": [],
+    "files_skipped": [],
+    "job": "f0f5b835307843fe8b1caf887b7f7376"
+  }
+}

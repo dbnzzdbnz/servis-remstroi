@@ -1,0 +1,27 @@
+{
+  "schema": "chat-cloud-result/v2",
+  "job_id": "test_https_mail_api_egress_20261201_2230",
+  "stream_id": "stream_22036b923f",
+  "stream_name": "ОТ ФУНДАМЕНТА ДА КРОВЛИ",
+  "repository": "dbnzzdbnz/servis-remstroi",
+  "branch": "main",
+  "status": "completed",
+  "local_sandbox_job_id": "bd2f7c0e9b2b481f82e4cd16b5d22c5d",
+  "duration_seconds": 4.182,
+  "started_at": "2026-12-01T18:12:39Z",
+  "finished_at": "2026-12-01T18:12:39Z",
+  "source_sha": "da123a74c8ab4316a6f031f1071d6f5be9ed6099",
+  "input_files": [],
+  "output_files": [],
+  "output_warnings": [],
+  "report": {
+    "status": "ok",
+    "exit_code": 0,
+    "stdout": "{\"status\": 200, \"body\": \"{\\\"https_egress\\\":[{\\\"host\\\":\\\"api.brevo.com\\\",\\\"connected\\\":true,\\\"errno\\\":0,\\\"error\\\":\\\"\\\",\\\"seconds\\\":0.16},{\\\"host\\\":\\\"api.smtp2go.com\\\",\\\"connected\\\":true,\\\"errno\\\":0,\\\"error\\\":\\\"\\\",\\\"seconds\\\":0.27},{\\\"host\\\":\\\"api.mailersend.com\\\",\\\"connected\\\":true,\\\"errno\\\":0,\\\"error\\\":\\\"\\\",\\\"seconds\\\":0.17}]}\", \"temp_deleted\": true}\r\n",
+    "stderr": "",
+    "duration_sec": 2.356,
+    "files": [],
+    "files_skipped": [],
+    "job": "bd2f7c0e9b2b481f82e4cd16b5d22c5d"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "job_id": "2d6f9a4c8b1e4370a5d9c2f6e1b83574",
+  "status": "running",
+  "started_at": "2026-12-01T07:24:02Z",
+  "source_repository": "dbnzzdbnz/servis-remstroi",
+  "source_branch": "main",
+  "source_sha": "8c74ad075ff370e69f566b70be990724329e5902",
+  "stream_id": "stream_22036b923f",
+  "worker_session_id": "3cbee3a5092b4e0bbb25b0a65a6ed2f5",
+  "claim_id": "63f8173c067c4068919012b3955ec4f1",
+  "agent_id": "crazyrouter-image",
+  "agent_name": "Специалист по изображениям — Crazyrouter",
+  "agent_role": "Генерация, создание и редактирование изображений"
+}

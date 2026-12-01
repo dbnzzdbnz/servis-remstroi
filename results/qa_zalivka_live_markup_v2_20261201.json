@@ -1,0 +1,27 @@
+{
+  "schema": "chat-cloud-result/v2",
+  "job_id": "qa_zalivka_live_markup_v2_20261201",
+  "stream_id": "stream_22036b923f",
+  "stream_name": "ОТ ФУНДАМЕНТА ДА КРОВЛИ",
+  "repository": "dbnzzdbnz/servis-remstroi",
+  "branch": "main",
+  "status": "failed",
+  "local_sandbox_job_id": "a4ac116a744f41f3a49fcf75db45dda8",
+  "duration_seconds": 6.201,
+  "started_at": "2026-12-01T16:45:54Z",
+  "finished_at": "2026-12-01T16:45:54Z",
+  "source_sha": "d6be4d490e8ee0649421c36a951c380fe0577632",
+  "input_files": [],
+  "output_files": [],
+  "output_warnings": [],
+  "report": {
+    "status": "error",
+    "exit_code": 1,
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\r\n  File \"C:\\Users\\dbnzd\\AppData\\Local\\Temp\\sandbox_51dpz80_\\task.py\", line 56, in <module>\r\n    assert not bad,bad\r\n           ^^^^^^^\r\nAssertionError: [('assets/images/branding/servis-logo-6-transparent.png', 404, 'text/html; charset=iso-8859-1'), ('assets/images/hero/servis-hero-house-hq.png', 404, 'text/html; charset=iso-8859-1'), ('assets/images/icons/social-max.svg', 404, 'text/html; charset=iso-8859-1'), ('assets/images/icons/social-whatsapp.svg', 404, 'text/html; charset=iso-8859-1')]\r\n",
+    "duration_sec": 4.429,
+    "files": [],
+    "files_skipped": [],
+    "job": "a4ac116a744f41f3a49fcf75db45dda8"
+  }
+}

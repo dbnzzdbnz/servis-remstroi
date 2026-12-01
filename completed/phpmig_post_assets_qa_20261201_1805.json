@@ -1,0 +1,9 @@
+{
+  "job_id": "phpmig_post_assets_qa_20261201_1805",
+  "stream_id": "stream_22036b923f",
+  "status": "completed",
+  "source_sha": "a063b9a813d1e3464660f162352c9f4230627862",
+  "result_path": "results/phpmig_post_assets_qa_20261201_1805.json",
+  "output_files": 0,
+  "finished_at": "2026-12-01T14:35:25Z"
+}

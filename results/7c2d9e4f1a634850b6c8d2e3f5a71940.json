@@ -1,0 +1,15 @@
+{
+  "schema": "chat-cloud-result/v2",
+  "job_id": "7c2d9e4f1a634850b6c8d2e3f5a71940",
+  "stream_id": "stream_22036b923f",
+  "stream_name": "ОТ ФУНДАМЕНТА ДА КРОВЛИ",
+  "repository": "dbnzzdbnz/servis-remstroi",
+  "branch": "main",
+  "status": "failed",
+  "error": "RuntimeError: Не удалось связаться с общим сервисом: TimeoutError: timed out",
+  "duration_seconds": 30.205,
+  "finished_at": "2026-12-01T11:47:44Z",
+  "source_sha": "0be44613f3aa8b3dae579b66e36a53a4a20030fa",
+  "output_files": [],
+  "output_warnings": []
+}

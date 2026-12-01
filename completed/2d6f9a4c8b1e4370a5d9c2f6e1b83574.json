@@ -1,0 +1,12 @@
+{
+  "job_id": "2d6f9a4c8b1e4370a5d9c2f6e1b83574",
+  "stream_id": "stream_22036b923f",
+  "status": "completed",
+  "source_sha": "8c74ad075ff370e69f566b70be990724329e5902",
+  "agent_id": "crazyrouter-image",
+  "agent_name": "Специалист по изображениям — Crazyrouter",
+  "agent_role": "Генерация, создание и редактирование изображений",
+  "result_path": "results/2d6f9a4c8b1e4370a5d9c2f6e1b83574.json",
+  "output_files": 1,
+  "finished_at": "2026-12-01T07:25:05Z"
+}

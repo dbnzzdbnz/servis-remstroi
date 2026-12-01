@@ -1,0 +1,27 @@
+{
+  "schema": "chat-cloud-result/v2",
+  "job_id": "fe74b1d3a9c245608e2f1d7b3c5a9608",
+  "stream_id": "stream_22036b923f",
+  "stream_name": "ОТ ФУНДАМЕНТА ДА КРОВЛИ",
+  "repository": "dbnzzdbnz/servis-remstroi",
+  "branch": "main",
+  "status": "completed",
+  "local_sandbox_job_id": "0410d01218e141498b70457c4a3401e0",
+  "duration_seconds": 2.179,
+  "started_at": "2026-12-01T08:01:01Z",
+  "finished_at": "2026-12-01T08:01:01Z",
+  "source_sha": "19e824578931fb0b8cf23355ea7fc35fee234405",
+  "input_files": [],
+  "output_files": [],
+  "output_warnings": [],
+  "report": {
+    "status": "ok",
+    "exit_code": 0,
+    "stdout": "{\"root\": \"C:\\\\Users\\\\dbnzd\\\\OneDrive\\\\Рабочий стол\\\\CloudAgent_4\", \"dirs\": [{\"name\": \"data\", \"exists\": true, \"items\": [{\"name\": \"config\", \"dir\": true, \"size\": null}, {\"name\": \"vault\", \"dir\": true, \"size\": null}]}, {\"name\": \"files\", \"exists\": true, \"items\": []}, {\"name\": \"cache\", \"exists\": true, \"items\": []}, {\"name\": \"agents\", \"exists\": true, \"items\": [{\"name\": \"crazyrouter-image\", \"dir\": true, \"size\": null}, {\"name\": \"gpt-image-25-genapi\", \"dir\": true, \"size\": null}]}, {\"name\": \"jobs\", \"exists\": true, \"items\": [{\"name\": \"retry_cache\", \"dir\": true, \"size\": null}, {\"name\": \"streams\", \"dir\": true, \"size\": null}, {\"name\": \"task_history.json\", \"dir\": false, \"size\": 132878}]}], \"hits\": {\"data\": [], \"files\": [], \"cache\": [], \"agents\": []}}\r\n",
+    "stderr": "",
+    "duration_sec": 0.296,
+    "files": [],
+    "files_skipped": [],
+    "job": "0410d01218e141498b70457c4a3401e0"
+  }
+}

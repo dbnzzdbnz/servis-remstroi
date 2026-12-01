@@ -1,0 +1,27 @@
+{
+  "schema": "chat-cloud-result/v2",
+  "job_id": "e2f6a8c1d4b94730a5c7e9f2b1d63580",
+  "stream_id": "stream_22036b923f",
+  "stream_name": "ОТ ФУНДАМЕНТА ДА КРОВЛИ",
+  "repository": "dbnzzdbnz/servis-remstroi",
+  "branch": "main",
+  "status": "completed",
+  "local_sandbox_job_id": "3a188da34e0c479883649068b8566f3a",
+  "duration_seconds": 4.445,
+  "started_at": "2026-12-01T13:00:33Z",
+  "finished_at": "2026-12-01T13:00:33Z",
+  "source_sha": "9e656b0a431887e1705fe5a1ee92bd15d6f88b84",
+  "input_files": [],
+  "output_files": [],
+  "output_warnings": [],
+  "report": {
+    "status": "ok",
+    "exit_code": 0,
+    "stdout": "{\"capabilities\": {\"handler_version\": \"2.4.1\", \"api_version\": 2, \"php_version\": \"8.5.13\", \"sapi\": \"apache2handler\", \"extensions\": {\"pdo_drivers\": [\"dblib\", \"firebird\", \"mysql\", \"odbc\", \"pgsql\", \"sqlite\"], \"zip\": true, \"curl\": true, \"mbstring\": true, \"mysqli\": true}, \"features\": {\"pagination\": true, \"recursive_inventory\": true, \"inventory_snapshots\": true, \"sha256\": true, \"resumable_upload\": true, \"backup_list_restore\": true, \"zip_create\": true, \"zip_list_test_extract\": true, \"database\": false, \"database_export\": false, \"database_table_backups\": false, \"database_write\": false, \"database_group_restore\": false, \"database_idempotency\": false}, \"limits\": {\"list_page_max\": 1000, \"walk_page_max\": 500, \"read_write_chunk_bytes\": 1048576, \"upload_chunk_bytes\": 1048576, \"walk_scan_max_entries\": 500000, \"upload_session_max_age_seconds\": 86400, \"inventory_snapshot_max_age_seconds\": 3600}}, \"site_url_configured\": true, \"domain_configured\": true, \"walk_all\": {\"signature\": \"(path='', limit=500, max_depth=64, max_entries=500000, include_hidden=True)\", \"doc\": \"Return a complete walk snapshot or raise instead of hiding truncation.\"}, \"read_to_file\": {\"signature\": \"(path, destination, chunk_size=1048576)\", \"doc\": \"Download to a .part file and resume after interruption; verify final SHA-256.\"}, \"write_file\": {\"signature\": \"(path, source, overwrite=False, upload_id=None, chunk_size=1048576)\", \"doc\": \"Upload with resume/SHA-256; overwrite first creates a verified local backup.\"}, \"stat\": {\"signature\": \"(path)\", \"doc\": \"Return path metadata or raise SbxFileNotFoundError when the path is absent.\"}}\r\n",
+    "stderr": "",
+    "duration_sec": 1.617,
+    "files": [],
+    "files_skipped": [],
+    "job": "3a188da34e0c479883649068b8566f3a"
+  }
+}

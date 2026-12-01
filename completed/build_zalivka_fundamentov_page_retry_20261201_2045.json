@@ -1,0 +1,9 @@
+{
+  "job_id": "build_zalivka_fundamentov_page_retry_20261201_2045",
+  "stream_id": "stream_22036b923f",
+  "status": "failed",
+  "source_sha": "1d0ba7e68199266ac0c1b6048d232c26c452017f",
+  "result_path": "results/build_zalivka_fundamentov_page_retry_20261201_2045.json",
+  "output_files": 0,
+  "finished_at": "2026-12-01T15:48:08Z"
+}

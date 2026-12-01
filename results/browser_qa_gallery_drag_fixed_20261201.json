@@ -1,0 +1,27 @@
+{
+  "schema": "chat-cloud-result/v2",
+  "job_id": "browser_qa_gallery_drag_fixed_20261201",
+  "stream_id": "stream_22036b923f",
+  "stream_name": "ОТ ФУНДАМЕНТА ДА КРОВЛИ",
+  "repository": "dbnzzdbnz/servis-remstroi",
+  "branch": "main",
+  "status": "completed",
+  "local_sandbox_job_id": "e7c6d9e25b844b12b2e53348a5a73b17",
+  "duration_seconds": 10.275,
+  "started_at": "2026-12-01T16:52:36Z",
+  "finished_at": "2026-12-01T16:52:36Z",
+  "source_sha": "3be7a134a36d2a41c8b245527a21a842b86d0099",
+  "input_files": [],
+  "output_files": [],
+  "output_warnings": [],
+  "report": {
+    "status": "ok",
+    "exit_code": 0,
+    "stdout": "{\"status\": \"failed\", \"result\": {\"rect\": {\"h\": 387.953125, \"w\": 1241.5625, \"x\": 80.71875, \"y\": 239.59375}, \"before\": 2}, \"error\": \"Message: move target out of bounds\\n  (Session info: chrome=158.0.8127.38)\\nStacktrace:\\nSymbols not available. Dumping unresolved backtrace:\\n\\t(No symbol) [0x7ff63a520f05]\\n\\t(No symbol) [0x7ff63a421db0]\\n\\t(No symbol) [0x7ff63a7fa211]\\n\\t(No symbol) [0x7ff63ab19d16]\\n\\t(No symbol) [0x7ff63a2ccf5a]\\n\\t(No symbol) [0x7ff63a2d5b01]\\n\\t(No symbol) [0x7ff63a2bbea1]\\n\\t(No symbol) [0x7ff63a2bd1d3]\\n\\t(No symbol) [0x7ff63a9c0f4f]\\n\\t(No symbol) [0x7ff63a9e7678]\\n\\t(No symbol) [0x7ff63a9daf68]\\n\\t(No symbol) [0x7ff63a63e62e]\\n\\t(No symbol) [0x7ff63a4316f3]\\n\\t(No symbol) [0x7ff63a42c304]\\n\\t(No symbol) [0x7ff63a42c494]\\n\\t(No symbol) [0x7ff63a41509c]\\n\\t(No symbol) [0x7ffaa4867374]\\n\\t(No symbol) [0x7ffaa4a1cc91]\\n\", \"trace\": \"Traceback (most recent call last):\\n  File \\\"C:\\\\Users\\\\dbnzd\\\\AppData\\\\Local\\\\Temp\\\\sandbox_5ay0u08i\\\\task.py\\\", line 41, in <module>\\n    ActionChains(d).move_to_element_with_offset(t,offx,offy).click_and_hold().pause(.15).move_by_offset(-250,0).pause(.1).release().perform()\\n    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^\\n  File \\\"C:\\\\Users\\\\dbnzd\\\\OneDrive\\\\Рабочий стол\\\\CloudAgent_4\\\\sandbox\\\\libs\\\\selenium\\\\webdriver\\\\common\\\\action_chains.py\\\", line 99, in perform\\n    self.w3c_actions.perform()\\n    ~~~~~~~~~~~~~~~~~~~~~~~~^^\\n  File \\\"C:\\\\Users\\\\dbnzd\\\\OneDrive\\\\Рабочий стол\\\\CloudAgent_4\\\\sandbox\\\\libs\\\\selenium\\\\webdriver\\\\common\\\\actions\\\\action_builder.py\\\", line 148, in perform\\n    self.driver.execute(Command.W3C_ACTIONS, enc)\\n    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^\\n  File \\\"C:\\\\Users\\\\dbnzd\\\\OneDrive\\\\Рабочий стол\\\\CloudAgent_4\\\\sandbox\\\\libs\\\\selenium\\\\webdriver\\\\remote\\\\webdriver.py\\\", line 569, in execute\\n    self.error_handler.check_response(response)\\n    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^\\n  File \\\"C:\\\\Users\\\\dbnzd\\\\OneDrive\\\\Рабочий стол\\\\CloudAgent_4\\\\sandbox\\\\libs\\\\selenium\\\\webdriver\\\\remote\\\\errorhandler.py\\\", line 234, in check_response\\n    raise exception_class(message, screen, stacktrace)\\nselenium.common.exceptions.MoveTargetOutOfBoundsException: Message: move target out of bounds\\n  (Session info: chrome=158.0.8127.38)\\nStacktrace:\\nSymbols not available. Dumping unresolved backtrace:\\n\\t(No symbol) [0x7ff63a520f05]\\n\\t(No symbol) [0x7ff63a421db0]\\n\\t(No symbol) [0x7ff63a7fa211]\\n\\t(No symbol) [0x7ff63ab19d16]\\n\\t(No symbol) [0x7ff63a2ccf5a]\\n\\t(No symbol) [0x7ff63a2d5b01]\\n\\t(No symbol) [0x7ff63a2bbea1]\\n\\t(No symbol) [0x7ff63a2bd1d3]\\n\\t(No symbol) [0x7ff63a9c0f4f]\\n\\t(No symbol) [0x7ff63a9e7678]\\n\\t(No symbol) [0x7ff63a9daf68]\\n\\t(No symbol) [0x7ff63a63e62e]\\n\\t(No symbol) [0x7ff63a4316f3]\\n\\t(No symbol) [0x7ff63a42c304]\\n\\t(No symbol) [0x7ff63a42c494]\\n\\t(No symbol) [0x7ff63a41509c]\\n\\t(No symbol) [0x7ffaa4867374]\\n\\t(No symbol) [0x7ffaa4a1cc91]\\n\\n\"}\r\n",
+    "stderr": "",
+    "duration_sec": 8.476,
+    "files": [],
+    "files_skipped": [],
+    "job": "e7c6d9e25b844b12b2e53348a5a73b17"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "job_id": "verify_zalivka_final_live_20261201_2405",
+  "status": "running",
+  "started_at": "2026-12-01T16:27:33Z",
+  "source_repository": "dbnzzdbnz/servis-remstroi",
+  "source_branch": "main",
+  "source_sha": "41c3271f97b6d5e7e1f6e1500c34fcb3b85431d8",
+  "stream_id": "stream_22036b923f",
+  "worker_session_id": "8eb17fdf83aa4338835db0d9ec24c0a4",
+  "claim_id": "a1347ac170a24aa2a03ca7cfd0468793"
+}

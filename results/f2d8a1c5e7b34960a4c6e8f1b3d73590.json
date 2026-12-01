@@ -1,0 +1,27 @@
+{
+  "schema": "chat-cloud-result/v2",
+  "job_id": "f2d8a1c5e7b34960a4c6e8f1b3d73590",
+  "stream_id": "stream_22036b923f",
+  "stream_name": "ОТ ФУНДАМЕНТА ДА КРОВЛИ",
+  "repository": "dbnzzdbnz/servis-remstroi",
+  "branch": "main",
+  "status": "completed",
+  "local_sandbox_job_id": "2636946378f040479d8b8898407cb2d6",
+  "duration_seconds": 16.54,
+  "started_at": "2026-12-01T11:40:37Z",
+  "finished_at": "2026-12-01T11:40:37Z",
+  "source_sha": "c0ab36136a3ed7e482782163caba096e153c039d",
+  "input_files": [],
+  "output_files": [],
+  "output_warnings": [],
+  "report": {
+    "status": "ok",
+    "exit_code": 0,
+    "stdout": "{\"status\": \"ok\", \"initial\": {\"inner\": {\"bg\": \"rgba(255, 255, 255, 0.6)\", \"blur\": \"blur(24px) saturate(1.7)\"}, \"width\": {\"client\": 1883, \"innerWidth\": 1898, \"scroll\": 1883}}, \"sticky\": {\"scrollY\": 500, \"class\": \"site-header is-sticky is-compact is-hidden\", \"bg\": \"rgba(255, 255, 255, 0.6)\", \"blur\": \"blur(24px) saturate(1.7)\", \"filter\": \"none\"}, \"cta_width\": {\"center\": 463.046875, \"flex\": \"0 1 auto\", \"fontSize\": \"17px\", \"height\": 674.1875, \"marginTop\": \"0px\", \"top\": 125.953125, \"width\": 883.671875, \"x\": 999.3125}, \"actions\": {\"center\": 604.078125, \"flex\": \"0 1 auto\", \"fontSize\": \"17px\", \"height\": 56, \"marginTop\": \"0px\", \"top\": 576.078125, \"width\": 787.671875, \"x\": 1047.3125}, \"items\": {\"button\": {\"center\": 604.078125, \"flex\": \"0 1 auto\", \"fontSize\": \"13.44px\", \"height\": 56, \"marginTop\": \"0px\", \"top\": 576.078125, \"width\": 254.015625, \"x\": 1047.3125}, \"phone\": {\"center\": 604.078125, \"flex\": \"0 1 auto\", \"fontSize\": \"12.32px\", \"height\": 43, \"marginTop\": \"0px\", \"top\": 582.578125, \"width\": 164.15625, \"x\": 1319.328125}, \"email\": {\"center\": 604.078125, \"flex\": \"0 1 auto\", \"fontSize\": \"12.32px\", \"height\": 43, \"marginTop\": \"0px\", \"top\": 582.578125, \"width\": 204.3125, \"x\": 1501.484375}}, \"desktop_horizontal\": false, \"email_margin_zero\": true, \"header_sticky_class\": true, \"sticky_blur_kept\": true, \"desktop_viewport\": {\"client\": 1883, \"innerWidth\": 1898, \"scroll\": 1883}, \"mobile_viewport\": {\"client\": 497, \"innerWidth\": 512, \"scroll\": 497}, \"mobile_email\": {\"center\": 2078.15625, \"flex\": \"1 1 0%\", \"fontSize\": \"11.2px\", \"height\": 41, \"marginTop\": \"0px\", \"top\": 2057.65625, \"width\": 248.59375, \"x\": 206.40625}}\r\n",
+    "stderr": "",
+    "duration_sec": 14.619,
+    "files": [],
+    "files_skipped": [],
+    "job": "2636946378f040479d8b8898407cb2d6"
+  }
+}

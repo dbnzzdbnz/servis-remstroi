@@ -1,0 +1,11 @@
+{
+  "job_id": "mobile_modal_drawer_audit_20261202",
+  "status": "running",
+  "started_at": "2026-12-01T17:28:14Z",
+  "source_repository": "dbnzzdbnz/servis-remstroi",
+  "source_branch": "main",
+  "source_sha": "0c07130259acd280d837e71e13380080e29ee37d",
+  "stream_id": "stream_22036b923f",
+  "worker_session_id": "8eb17fdf83aa4338835db0d9ec24c0a4",
+  "claim_id": "e107fc7fc62a45ee932970fb902576bc"
+}

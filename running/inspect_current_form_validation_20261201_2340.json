@@ -1,0 +1,11 @@
+{
+  "job_id": "inspect_current_form_validation_20261201_2340",
+  "status": "running",
+  "started_at": "2026-12-01T16:25:32Z",
+  "source_repository": "dbnzzdbnz/servis-remstroi",
+  "source_branch": "main",
+  "source_sha": "d86f02baaed4c9c1e4c793029c6711f57f17fd7b",
+  "stream_id": "stream_22036b923f",
+  "worker_session_id": "8eb17fdf83aa4338835db0d9ec24c0a4",
+  "claim_id": "b7d69e20d2d44273a672fa0f27288909"
+}

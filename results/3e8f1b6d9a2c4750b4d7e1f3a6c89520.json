@@ -1,0 +1,27 @@
+{
+  "schema": "chat-cloud-result/v2",
+  "job_id": "3e8f1b6d9a2c4750b4d7e1f3a6c89520",
+  "stream_id": "stream_22036b923f",
+  "stream_name": "ОТ ФУНДАМЕНТА ДА КРОВЛИ",
+  "repository": "dbnzzdbnz/servis-remstroi",
+  "branch": "main",
+  "status": "completed",
+  "local_sandbox_job_id": "33429c16071e4887a4a9076ad4bf4ad9",
+  "duration_seconds": 13.286,
+  "started_at": "2026-12-01T12:09:08Z",
+  "finished_at": "2026-12-01T12:09:08Z",
+  "source_sha": "e755fb9e458599208c3b8596853fbc6afa2f12e2",
+  "input_files": [],
+  "output_files": [],
+  "output_warnings": [],
+  "report": {
+    "status": "ok",
+    "exit_code": 0,
+    "stdout": "{\"status\": \"ok\", \"desktop\": {\"client\": 1403, \"contact\": {\"left\": 933.671875, \"right\": 1380, \"width\": 446.328125}, \"gallery\": {\"left\": 0, \"right\": 1403, \"width\": 1403}, \"header\": {\"left\": 0, \"right\": 1403, \"width\": 1403}, \"headerGap\": \"14px\", \"navGap\": \"11.344px\", \"scroll\": 1403, \"track\": {\"left\": 56.71875, \"right\": 1346.28125, \"width\": 1289.5625}}, \"gallery_cards\": 20, \"loaded_images\": 20, \"counter_after_next\": \"02–04\", \"mobile\": {\"card\": {\"width\": 360}, \"client\": 497, \"scroll\": 497}, \"checks\": {\"no_desktop_horizontal_overflow\": true, \"header_fits\": true, \"twenty_cards\": true, \"twenty_loaded\": true, \"counter_advanced\": true, \"no_mobile_horizontal_overflow\": true}}\r\n",
+    "stderr": "",
+    "duration_sec": 11.402,
+    "files": [],
+    "files_skipped": [],
+    "job": "33429c16071e4887a4a9076ad4bf4ad9"
+  }
+}

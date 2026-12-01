@@ -1,0 +1,27 @@
+{
+  "schema": "chat-cloud-result/v2",
+  "job_id": "d8f1a4c7b9e24360a5c6e8f2d1b73590",
+  "stream_id": "stream_22036b923f",
+  "stream_name": "ОТ ФУНДАМЕНТА ДА КРОВЛИ",
+  "repository": "dbnzzdbnz/servis-remstroi",
+  "branch": "main",
+  "status": "completed",
+  "local_sandbox_job_id": "e0d032a5388d41c3860a51573f483081",
+  "duration_seconds": 20.646,
+  "started_at": "2026-12-01T12:36:12Z",
+  "finished_at": "2026-12-01T12:36:12Z",
+  "source_sha": "bfeb0d3f8136af7cfadf2335810976146614e071",
+  "input_files": [],
+  "output_files": [],
+  "output_warnings": [],
+  "report": {
+    "status": "ok",
+    "exit_code": 0,
+    "stdout": "{\"status\": \"browser_qa_failed\", \"error\": \"Message: \\n\", \"trace\": \"Traceback (most recent call last):\\n  File \\\"C:\\\\Users\\\\dbnzd\\\\AppData\\\\Local\\\\Temp\\\\sandbox_j2lqhjxu\\\\task.py\\\", line 61, in <module>\\n    lb=d.find_element(By.CSS_SELECTOR,'[data-works-lightbox]');wait(lambda x:lb.get_attribute('hidden') is None,5)\\n                                                               ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\\n  File \\\"C:\\\\Users\\\\dbnzd\\\\AppData\\\\Local\\\\Temp\\\\sandbox_j2lqhjxu\\\\task.py\\\", line 24, in wait\\n    def wait(fn,t=8):return WebDriverWait(d,t).until(fn)\\n                            ~~~~~~~~~~~~~~~~~~~~~~~~^^^^\\n  File \\\"C:\\\\Users\\\\dbnzd\\\\OneDrive\\\\Рабочий стол\\\\CloudAgent_4\\\\sandbox\\\\libs\\\\selenium\\\\webdriver\\\\support\\\\wait.py\\\", line 121, in until\\n    raise TimeoutException(message, screen, stacktrace)\\nselenium.common.exceptions.TimeoutException: Message: \\n\\n\"}\r\n",
+    "stderr": "",
+    "duration_sec": 18.066,
+    "files": [],
+    "files_skipped": [],
+    "job": "e0d032a5388d41c3860a51573f483081"
+  }
+}

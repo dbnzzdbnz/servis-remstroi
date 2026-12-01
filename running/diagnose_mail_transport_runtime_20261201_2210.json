@@ -1,0 +1,11 @@
+{
+  "job_id": "diagnose_mail_transport_runtime_20261201_2210",
+  "status": "running",
+  "started_at": "2026-12-01T18:10:55Z",
+  "source_repository": "dbnzzdbnz/servis-remstroi",
+  "source_branch": "main",
+  "source_sha": "65940cb736670e64d093c6dea22e8fa0f76eb53b",
+  "stream_id": "stream_22036b923f",
+  "worker_session_id": "8eb17fdf83aa4338835db0d9ec24c0a4",
+  "claim_id": "c7e3be94a24147b3916ce89024ab803a"
+}

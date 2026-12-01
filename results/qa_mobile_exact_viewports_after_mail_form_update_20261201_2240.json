@@ -1,0 +1,27 @@
+{
+  "schema": "chat-cloud-result/v2",
+  "job_id": "qa_mobile_exact_viewports_after_mail_form_update_20261201_2240",
+  "stream_id": "stream_22036b923f",
+  "stream_name": "ОТ ФУНДАМЕНТА ДА КРОВЛИ",
+  "repository": "dbnzzdbnz/servis-remstroi",
+  "branch": "main",
+  "status": "completed",
+  "local_sandbox_job_id": "1b7148a94cc540e1a2a8c5c4f3faf689",
+  "duration_seconds": 33.354,
+  "started_at": "2026-12-01T18:14:45Z",
+  "finished_at": "2026-12-01T18:14:45Z",
+  "source_sha": "0146fcd8edcbf3f34f4b853ec09d71c2bf1dd963",
+  "input_files": [],
+  "output_files": [],
+  "output_warnings": [],
+  "report": {
+    "status": "ok",
+    "exit_code": 0,
+    "stdout": "{\"viewports\": {\"360\": {\"action\": \"/submit-application.php\", \"bodyWidth\": 360, \"consentVisible\": true, \"controlsLeft\": -9964, \"controlsRight\": 308, \"docWidth\": 360, \"formLeft\": 52, \"formRight\": 308, \"formVisible\": true, \"innerWidth\": 360, \"method\": \"post\", \"overflow\": false}, \"390\": {\"action\": \"/submit-application.php\", \"bodyWidth\": 390, \"consentVisible\": true, \"controlsLeft\": -9964, \"controlsRight\": 338, \"docWidth\": 390, \"formLeft\": 52, \"formRight\": 338, \"formVisible\": true, \"innerWidth\": 390, \"method\": \"post\", \"overflow\": false}, \"420\": {\"action\": \"/submit-application.php\", \"bodyWidth\": 420, \"consentVisible\": true, \"controlsLeft\": -9964, \"controlsRight\": 368, \"docWidth\": 420, \"formLeft\": 52, \"formRight\": 368, \"formVisible\": true, \"innerWidth\": 420, \"method\": \"post\", \"overflow\": false}, \"768\": {\"action\": \"/submit-application.php\", \"bodyWidth\": 768, \"consentVisible\": true, \"controlsLeft\": -9935, \"controlsRight\": 680, \"docWidth\": 768, \"formLeft\": 88, \"formRight\": 680, \"formVisible\": true, \"innerWidth\": 768, \"method\": \"post\", \"overflow\": false}, \"1024\": {\"action\": \"/submit-application.php\", \"bodyWidth\": 1009, \"consentVisible\": true, \"controlsLeft\": -9488, \"controlsRight\": 860, \"docWidth\": 1009, \"formLeft\": 543, \"formRight\": 860, \"formVisible\": true, \"innerWidth\": 1024, \"method\": \"post\", \"overflow\": false}, \"1440\": {\"action\": \"/submit-application.php\", \"bodyWidth\": 1425, \"consentVisible\": true, \"controlsLeft\": -9218, \"controlsRight\": 1275, \"docWidth\": 1425, \"formLeft\": 816, \"formRight\": 1275, \"formVisible\": true, \"innerWidth\": 1440, \"method\": \"post\", \"overflow\": false}}, \"callback_390\": {\"action\": \"https://servis-remstroi.ru/submit-application.php\", \"docWidth\": 390, \"formWidth\": 326, \"innerWidth\": 390, \"method\": \"post\", \"modalLeft\": 0, \"modalWidth\": 390, \"opened\": true, \"overflow\": false}, \"console_errors\": [\"https://servis-remstroi.ru/favicon.ico - Failed to load resource: the server responded with a status of 404 ()\"]}\r\n",
+    "stderr": "",
+    "duration_sec": 30.557,
+    "files": [],
+    "files_skipped": [],
+    "job": "1b7148a94cc540e1a2a8c5c4f3faf689"
+  }
+}

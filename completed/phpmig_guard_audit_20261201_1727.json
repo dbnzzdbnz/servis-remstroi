@@ -1,0 +1,9 @@
+{
+  "job_id": "phpmig_guard_audit_20261201_1727",
+  "stream_id": "stream_22036b923f",
+  "status": "completed",
+  "source_sha": "32128447294d79bcdf15cfcce5921d9fd8aecf6c",
+  "result_path": "results/phpmig_guard_audit_20261201_1727.json",
+  "output_files": 0,
+  "finished_at": "2026-12-01T14:22:38Z"
+}

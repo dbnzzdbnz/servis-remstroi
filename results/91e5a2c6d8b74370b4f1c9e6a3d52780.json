@@ -1,0 +1,27 @@
+{
+  "schema": "chat-cloud-result/v2",
+  "job_id": "91e5a2c6d8b74370b4f1c9e6a3d52780",
+  "stream_id": "stream_22036b923f",
+  "stream_name": "ОТ ФУНДАМЕНТА ДА КРОВЛИ",
+  "repository": "dbnzzdbnz/servis-remstroi",
+  "branch": "main",
+  "status": "completed",
+  "local_sandbox_job_id": "552b344d38ee4cc094caca127924ffa0",
+  "duration_seconds": 22.429,
+  "started_at": "2026-12-01T11:09:18Z",
+  "finished_at": "2026-12-01T11:09:18Z",
+  "source_sha": "f82f8365a3f19c2408dc06cf1d48bf5bfe2a9b43",
+  "input_files": [],
+  "output_files": [],
+  "output_warnings": [],
+  "report": {
+    "status": "ok",
+    "exit_code": 0,
+    "stdout": "{\"assets\": [{\"bytes\": 3415998, \"ok\": true, \"status\": 200, \"type\": \"image/png\", \"url\": \"/servis-hero-house-hq.png\"}, {\"bytes\": 1387590, \"ok\": true, \"status\": 200, \"type\": \"image/png\", \"url\": \"/service-foundation.png\"}, {\"bytes\": 1289745, \"ok\": true, \"status\": 200, \"type\": \"image/png\", \"url\": \"/service-roof.png\"}, {\"bytes\": 1433082, \"ok\": true, \"status\": 200, \"type\": \"image/png\", \"url\": \"/service-exterior.png\"}, {\"bytes\": 1345620, \"ok\": true, \"status\": 200, \"type\": \"image/png\", \"url\": \"/service-interior.png\"}, {\"bytes\": 1429956, \"ok\": true, \"status\": 200, \"type\": \"image/png\", \"url\": \"/service-renovation.png\"}, {\"bytes\": 1479760, \"ok\": true, \"status\": 200, \"type\": \"image/png\", \"url\": \"/service-terrace.png\"}], \"mobileCta\": {\"background\": \"rgba(10, 45, 7, 0.32)\", \"clientWidth\": 390, \"color\": \"rgb(255, 255, 255)\", \"ctaInView\": false, \"emailHref\": \"mailto:alex_stroy2015@mail.ru\", \"emailText\": \"✉\\nalex_stroy2015@mail.ru\", \"height\": 41, \"overflow\": false, \"scrollWidth\": 390, \"viewport\": 390, \"visible\": false, \"width\": 314}}\r\n",
+    "stderr": "",
+    "duration_sec": 19.591,
+    "files": [],
+    "files_skipped": [],
+    "job": "552b344d38ee4cc094caca127924ffa0"
+  }
+}

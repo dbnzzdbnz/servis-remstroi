@@ -1,0 +1,27 @@
+{
+  "schema": "chat-cloud-result/v2",
+  "job_id": "c9d4e7a1b3f54860a2c6d9e1f4b73580",
+  "stream_id": "stream_22036b923f",
+  "stream_name": "ОТ ФУНДАМЕНТА ДА КРОВЛИ",
+  "repository": "dbnzzdbnz/servis-remstroi",
+  "branch": "main",
+  "status": "failed",
+  "local_sandbox_job_id": "09183a1f9b0b4631b955ce3fe577e237",
+  "duration_seconds": 1.987,
+  "started_at": "2026-12-01T08:03:25Z",
+  "finished_at": "2026-12-01T08:03:25Z",
+  "source_sha": "0b513cbc872d14610eda110f5ad837c6f8d2d455",
+  "input_files": [],
+  "output_files": [],
+  "output_warnings": [],
+  "report": {
+    "status": "error",
+    "exit_code": 1,
+    "stdout": "",
+    "stderr": "  File \"C:\\Users\\dbnzd\\AppData\\Local\\Temp\\sandbox__8z48s28\\task.py\", line 32\r\n    e.setdefault(\"dirs\",[]).append({\"path\":str(p),\"items\":[{\"name\":x.name,\"size\":x.stat().st_size if x.is_file() else None,\"dir\":x.is_dir()} for x in list(p.iterdir())[:100]})\r\n                                                                                                                                                                             ^\r\nSyntaxError: closing parenthesis '}' does not match opening parenthesis '['\r\n",
+    "duration_sec": 0.227,
+    "files": [],
+    "files_skipped": [],
+    "job": "09183a1f9b0b4631b955ce3fe577e237"
+  }
+}

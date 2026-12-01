@@ -1,0 +1,27 @@
+{
+  "schema": "chat-cloud-result/v2",
+  "job_id": "qa_service_navigation_20261201_1940",
+  "stream_id": "stream_22036b923f",
+  "stream_name": "ОТ ФУНДАМЕНТА ДА КРОВЛИ",
+  "repository": "dbnzzdbnz/servis-remstroi",
+  "branch": "main",
+  "status": "completed",
+  "local_sandbox_job_id": "55e3dce6bb0c491ca4b231f659e42124",
+  "duration_seconds": 5.043,
+  "started_at": "2026-12-01T15:16:42Z",
+  "finished_at": "2026-12-01T15:16:42Z",
+  "source_sha": "9057aa3e25770d08c1f66a3576a82a3285735f32",
+  "input_files": [],
+  "output_files": [],
+  "output_warnings": [],
+  "report": {
+    "status": "ok",
+    "exit_code": 0,
+    "stdout": "{\r\n  \"job_id\": \"qa_service_navigation_20261201_1940\",\r\n  \"status\": \"ok\",\r\n  \"checks\": {\r\n    \"home_status_200\": true,\r\n    \"header_menu_has_6_category_entries\": true,\r\n    \"header_menu_has_47_child_links\": true,\r\n    \"footer_has_6_category_links\": true,\r\n    \"homepage_has_6_category_cards\": true,\r\n    \"callback_button_present\": true,\r\n    \"callback_modal_present\": true,\r\n    \"shared_header_present\": true,\r\n    \"shared_footer_present\": true,\r\n    \"sample_pages_ok\": true,\r\n    \"shared_hero_asset_200\": true\r\n  },\r\n  \"menu_counts\": {\r\n    \"header_categories\": 6,\r\n    \"header_child_links\": 47,\r\n    \"footer_categories\": 6,\r\n    \"homepage_cards\": 6\r\n  },\r\n  \"samples\": [\r\n    {\r\n      \"path\": \"/uslugi/\",\r\n      \"status\": 200,\r\n      \"title_ok\": true,\r\n      \"hero\": true,\r\n      \"breadcrumbs\": true,\r\n      \"php_leak\": false\r\n    },\r\n    {\r\n      \"path\": \"/uslugi/fundamentnye-raboty/\",\r\n      \"status\": 200,\r\n      \"title_ok\": true,\r\n      \"hero\": true,\r\n      \"breadcrumbs\": true,\r\n      \"php_leak\": false\r\n    },\r\n    {\r\n      \"path\": \"/uslugi/fundamentnye-raboty/zalivka-fundamentov/\",\r\n      \"status\": 200,\r\n      \"title_ok\": true,\r\n      \"hero\": true,\r\n      \"breadcrumbs\": true,\r\n      \"php_leak\": false\r\n    }\r\n  ],\r\n  \"hero_asset\": {\r\n    \"status\": 200,\r\n    \"content_type\": \"image/png\"\r\n  }\r\n}\r\n",
+    "stderr": "",
+    "duration_sec": 2.472,
+    "files": [],
+    "files_skipped": [],
+    "job": "55e3dce6bb0c491ca4b231f659e42124"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "job_id": "phpmig_assets_move_20261201_1752",
+  "status": "running",
+  "started_at": "2026-12-01T14:31:06Z",
+  "source_repository": "dbnzzdbnz/servis-remstroi",
+  "source_branch": "main",
+  "source_sha": "91d7c247f44f0426a127670a28f77d92a2573b4a",
+  "stream_id": "stream_22036b923f",
+  "worker_session_id": "8eb17fdf83aa4338835db0d9ec24c0a4",
+  "claim_id": "a8578c9d94044541a79076984491f77b"
+}

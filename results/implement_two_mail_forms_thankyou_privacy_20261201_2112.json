@@ -1,0 +1,27 @@
+{
+  "schema": "chat-cloud-result/v2",
+  "job_id": "implement_two_mail_forms_thankyou_privacy_20261201_2112",
+  "stream_id": "stream_22036b923f",
+  "stream_name": "ОТ ФУНДАМЕНТА ДА КРОВЛИ",
+  "repository": "dbnzzdbnz/servis-remstroi",
+  "branch": "main",
+  "status": "failed",
+  "local_sandbox_job_id": "69738c45e4db4810a292a5bf5a1dd3d7",
+  "duration_seconds": 2.956,
+  "started_at": "2026-12-01T18:02:53Z",
+  "finished_at": "2026-12-01T18:02:53Z",
+  "source_sha": "6fcafa41bc1e69e5cb2099853dabb0a2b1267ed6",
+  "input_files": [],
+  "output_files": [],
+  "output_warnings": [],
+  "report": {
+    "status": "error",
+    "exit_code": 1,
+    "stdout": "",
+    "stderr": "  File \"C:\\Users\\dbnzd\\AppData\\Local\\Temp\\sandbox_vz__kzso\\task.py\", line 278\r\n    exit;\r\nIndentationError: unexpected indent\r\n",
+    "duration_sec": 0.383,
+    "files": [],
+    "files_skipped": [],
+    "job": "69738c45e4db4810a292a5bf5a1dd3d7"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "schema": "chat-cloud-result/v2",
+  "job_id": "qa_zalivka_mobile_viewports_20261201",
+  "stream_id": "stream_22036b923f",
+  "stream_name": "ОТ ФУНДАМЕНТА ДА КРОВЛИ",
+  "repository": "dbnzzdbnz/servis-remstroi",
+  "branch": "main",
+  "status": "completed",
+  "local_sandbox_job_id": "878aba5549ed4c508f404d2777edb72e",
+  "duration_seconds": 11.55,
+  "started_at": "2026-12-01T16:55:35Z",
+  "finished_at": "2026-12-01T16:55:35Z",
+  "source_sha": "4434582b4a3a41f1900263a3d40de8aebe46e0e2",
+  "input_files": [],
+  "output_files": [],
+  "output_warnings": [],
+  "report": {
+    "status": "ok",
+    "exit_code": 0,
+    "stdout": "{\"status\": \"ok\", \"viewports\": {\"360\": {\"bodyFont\": \"14.5px\", \"doc\": 360, \"formColumns\": \"290px\", \"inner\": 360, \"navClient\": 360, \"navScroll\": 670, \"overflow\": 0, \"trackClient\": 292, \"trackScroll\": 2277}, \"390\": {\"bodyFont\": \"14.5px\", \"doc\": 390, \"formColumns\": \"320px\", \"inner\": 390, \"navClient\": 390, \"navScroll\": 670, \"overflow\": 0, \"trackClient\": 322, \"trackScroll\": 2504}, \"420\": {\"bodyFont\": \"14.5px\", \"doc\": 420, \"formColumns\": \"350px\", \"inner\": 420, \"navClient\": 420, \"navScroll\": 670, \"overflow\": 0, \"trackClient\": 352, \"trackScroll\": 2731}, \"768\": {\"bodyFont\": \"14.5px\", \"doc\": 768, \"formColumns\": \"640.062px\", \"inner\": 768, \"navClient\": 768, \"navScroll\": 768, \"overflow\": 0, \"trackClient\": 659, \"trackScroll\": 3006}}}\r\n",
+    "stderr": "",
+    "duration_sec": 9.634,
+    "files": [],
+    "files_skipped": [],
+    "job": "878aba5549ed4c508f404d2777edb72e"
+  }
+}

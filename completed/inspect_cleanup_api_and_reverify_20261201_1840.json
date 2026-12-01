@@ -1,0 +1,9 @@
+{
+  "job_id": "inspect_cleanup_api_and_reverify_20261201_1840",
+  "stream_id": "stream_22036b923f",
+  "status": "completed",
+  "source_sha": "9b5a65b3c9f53d71831003137def366350cfad7f",
+  "result_path": "results/inspect_cleanup_api_and_reverify_20261201_1840.json",
+  "output_files": 0,
+  "finished_at": "2026-12-01T14:47:52Z"
+}

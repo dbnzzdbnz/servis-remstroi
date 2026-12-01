@@ -1,0 +1,27 @@
+{
+  "schema": "chat-cloud-result/v2",
+  "job_id": "fix_zalivka_gallery_image_keys_20261201_2105",
+  "stream_id": "stream_22036b923f",
+  "stream_name": "ОТ ФУНДАМЕНТА ДА КРОВЛИ",
+  "repository": "dbnzzdbnz/servis-remstroi",
+  "branch": "main",
+  "status": "completed",
+  "local_sandbox_job_id": "2d63007bca8844a28f80f20d4dbfd32c",
+  "duration_seconds": 9.458,
+  "started_at": "2026-12-01T15:51:20Z",
+  "finished_at": "2026-12-01T15:51:20Z",
+  "source_sha": "9f4b0346ac8b72535f6add4733ea92fea7bc3fb4",
+  "input_files": [],
+  "output_files": [],
+  "output_warnings": [],
+  "report": {
+    "status": "ok",
+    "exit_code": 0,
+    "stdout": "{\"status\": \"ok\", \"before_sha256\": \"56e8ec42b7d51c207abb9a1edeaff45f31e8e140a6887e5af939908042182b98\", \"after_sha256\": \"49dc23d20ddf712a6361bd1087e3a72bae50c43cd479f9a4cdc2db3108f807ae\", \"backup_and_write\": \"{'upload_id': 'e169bd436df51b43bb55aeff4ccb0766', 'path': 'pages/service-zalivka-fundamentov.php', 'bytes': 45450, 'sha256': '49dc23d20ddf712a6361bd1087e3a72bae50c43cd479f9a4cdc2db3108f807ae', 'backup': {'schema': 'cloud-agent-site-file-backup/v1', 'remote_path': 'pages/service-zalivka-fundamentov.php', 'backup_path': 'C:\\\\\\\\Users\\\\\\\\dbnzd\\\\\\\\OneDrive\\\\\\\\Рабочий стол\\\\\\\\CloudAgent_4\\\\\\\\backups\\\\\\\\site_files\\\\\\\\20261201T155115960338Z-fc794a\\\\\\\\pages\\\\\\\\service-zalivka-fundamentov.php.bak', 'created_at': '2026-12-01T15:51:16.461448+00:00', 'size_bytes': 45522, 'sha256': '56e8ec42b7d51c207abb9a1edeaff45f31e8e140a6887e5af939908042182b98'}, 'committed': True}\", \"map_entries\": [\"strip_finished\", \"slab_rebar\", \"foundation_formwork\", \"pouring_concrete\", \"insulated_strip\", \"fresh_belt\", \"slab_poured\", \"worker_rebar\", \"slab_edge\"], \"http_status\": 200, \"html_bytes\": 242562, \"title\": \"Заливка фундаментов в Москве и области — Servis-Remstroi\", \"h1s\": [\"Заливка фундаментов\"], \"gallery_image_urls\": [\"/assets/images/fundament/zalivka-gallery/strip_finished.jpg\", \"/assets/images/fundament/zalivka-gallery/slab_rebar.jpg\", \"/assets/images/fundament/zalivka-gallery/foundation_formwork.jpg\", \"/assets/images/fundament/zalivka-gallery/pouring_concrete.jpg\", \"/assets/images/fundament/zalivka-gallery/insulated_strip.png\", \"/assets/images/fundament/zalivka-gallery/fresh_belt.png\", \"/assets/images/fundament/zalivka-gallery/slab_poured.png\", \"/assets/images/fundament/zalivka-gallery/worker_rebar.png\", \"/assets/images/fundament/zalivka-gallery/slab_edge.png\"], \"gallery_count\": 9, \"image_checks\": [{\"src\": \"/assets/images/fundament/zalivka-gallery/strip_finished.jpg\", \"status\": 206, \"content_type\": \"image/jpeg\"}, {\"src\": \"/assets/images/fundament/zalivka-gallery/slab_rebar.jpg\", \"status\": 206, \"content_type\": \"image/jpeg\"}, {\"src\": \"/assets/images/fundament/zalivka-gallery/foundation_formwork.jpg\", \"status\": 206, \"content_type\": \"image/jpeg\"}, {\"src\": \"/assets/images/fundament/zalivka-gallery/pouring_concrete.jpg\", \"status\": 206, \"content_type\": \"image/jpeg\"}, {\"src\": \"/assets/images/fundament/zalivka-gallery/insulated_strip.png\", \"status\": 206, \"content_type\": \"image/png\"}, {\"src\": \"/assets/images/fundament/zalivka-gallery/fresh_belt.png\", \"status\": 206, \"content_type\": \"image/png\"}, {\"src\": \"/assets/images/fundament/zalivka-gallery/slab_poured.png\", \"status\": 206, \"content_type\": \"image/png\"}, {\"src\": \"/assets/images/fundament/zalivka-gallery/worker_rebar.png\", \"status\": 206, \"content_type\": \"image/png\"}, {\"src\": \"/assets/images/fundament/zalivka-gallery/slab_edge.png\", \"status\": 206, \"content_type\": \"image/png\"}], \"checks\": {\"all_gallery_sources_present\": true, \"all_images_http_200\": true, \"no_placeholder\": true, \"has_callback\": true, \"has_order_block\": true, \"has_faq\": true, \"has_gallery\": true, \"has_page_css\": true, \"inline_svg_count\": 57}}\r\n",
+    "stderr": "",
+    "duration_sec": 6.791,
+    "files": [],
+    "files_skipped": [],
+    "job": "2d63007bca8844a28f80f20d4dbfd32c"
+  }
+}

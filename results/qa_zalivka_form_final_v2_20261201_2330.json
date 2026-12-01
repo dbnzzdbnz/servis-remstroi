@@ -1,0 +1,27 @@
+{
+  "schema": "chat-cloud-result/v2",
+  "job_id": "qa_zalivka_form_final_v2_20261201_2330",
+  "stream_id": "stream_22036b923f",
+  "stream_name": "ОТ ФУНДАМЕНТА ДА КРОВЛИ",
+  "repository": "dbnzzdbnz/servis-remstroi",
+  "branch": "main",
+  "status": "completed",
+  "local_sandbox_job_id": "744d674d74c14cda9967ad41a864c5f8",
+  "duration_seconds": 31.288,
+  "started_at": "2026-12-01T16:24:48Z",
+  "finished_at": "2026-12-01T16:24:48Z",
+  "source_sha": "d2ec57df1c61e9b0dca3fdab2b2225b9287f0447",
+  "input_files": [],
+  "output_files": [],
+  "output_warnings": [],
+  "report": {
+    "status": "ok",
+    "exit_code": 0,
+    "stdout": "{\"status\": \"warning\", \"images\": [{\"height\": 1500, \"src\": \"/assets/images/fundament/zalivka-gallery/foundation_formwork.jpg\", \"width\": 1125}, {\"height\": 844, \"src\": \"/assets/images/fundament/zalivka-gallery/slab_rebar.jpg\", \"width\": 1500}, {\"height\": 675, \"src\": \"/assets/images/fundament/zalivka-gallery/pouring_concrete.jpg\", \"width\": 1500}, {\"height\": 1125, \"src\": \"/assets/images/fundament/zalivka-gallery/strip_finished.jpg\", \"width\": 1500}, {\"height\": 844, \"src\": \"/assets/images/fundament/zalivka-gallery/slab_rebar.jpg\", \"width\": 1500}, {\"height\": 1500, \"src\": \"/assets/images/fundament/zalivka-gallery/foundation_formwork.jpg\", \"width\": 1125}, {\"height\": 675, \"src\": \"/assets/images/fundament/zalivka-gallery/pouring_concrete.jpg\", \"width\": 1500}, {\"height\": 595, \"src\": \"/assets/images/fundament/zalivka-gallery/insulated_strip.png\", \"width\": 1018}, {\"height\": 606, \"src\": \"/assets/images/fundament/zalivka-gallery/fresh_belt.png\", \"width\": 989}, {\"height\": 630, \"src\": \"/assets/images/fundament/zalivka-gallery/slab_poured.png\", \"width\": 1113}, {\"height\": 599, \"src\": \"/assets/images/fundament/zalivka-gallery/worker_rebar.png\", \"width\": 1143}, {\"height\": 600, \"src\": \"/assets/images/fundament/zalivka-gallery/slab_edge.png\", \"width\": 1142}, {\"height\": 630, \"src\": \"/assets/images/fundament/zalivka-gallery/slab_poured.png\", \"width\": 1113}], \"phone\": {\"native_valid\": true, \"pattern_absent\": false, \"short_phone_blocked\": true, \"short_phone_message\": \"\"}, \"form_message\": \"\", \"shine\": {\"duration\": \"3.2s\", \"name\": \"sfOrderShine\"}, \"viewports\": [{\"client\": 360, \"overflow\": false, \"scroll\": 360, \"width\": 360}, {\"client\": 390, \"overflow\": false, \"scroll\": 390, \"width\": 390}, {\"client\": 420, \"overflow\": false, \"scroll\": 420, \"width\": 420}, {\"client\": 768, \"overflow\": false, \"scroll\": 768, \"width\": 768}, {\"client\": 805, \"overflow\": false, \"scroll\": 805, \"width\": 820}, {\"client\": 1009, \"overflow\": false, \"scroll\": 1009, \"width\": 1024}], \"console_errors\": [], \"checks\": {\"all_13_photo_assets_loaded\": true, \"phone_pattern_removed\": false, \"normal_phone_accepted\": true, \"empty_form_rejected\": true, \"short_phone_blocked\": false, \"valid_form_accepted\": true, \"whatsapp_url_generated\": false, \"whatsapp_message_has_name_phone_type_and_details\": false, \"shine_active\": true, \"two_split_photo_sections\": true, \"wide_photo_banner\": true, \"estimate_photo\": true, \"gallery_preserved\": true, \"shared_modal_works\": true, \"no_mobile_overflow\": true, \"no_console_errors\": true}}\r\n",
+    "stderr": "",
+    "duration_sec": 26.861,
+    "files": [],
+    "files_skipped": [],
+    "job": "744d674d74c14cda9967ad41a864c5f8"
+  }
+}

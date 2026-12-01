@@ -1,0 +1,9 @@
+{
+  "job_id": "phpmig_fix_guards_20261201_1729",
+  "stream_id": "stream_22036b923f",
+  "status": "completed",
+  "source_sha": "7ef3e4a66132cc9dceecedbc9494e9ffd3555128",
+  "result_path": "results/phpmig_fix_guards_20261201_1729.json",
+  "output_files": 0,
+  "finished_at": "2026-12-01T14:23:17Z"
+}

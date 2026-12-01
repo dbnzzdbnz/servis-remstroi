@@ -1,0 +1,11 @@
+{
+  "job_id": "a4c7e9d2b6f14380a5c1e7f9d3b62480",
+  "status": "running",
+  "started_at": "2026-12-01T11:32:18Z",
+  "source_repository": "dbnzzdbnz/servis-remstroi",
+  "source_branch": "main",
+  "source_sha": "65116a65d2dcca37635929d82e485ed1834ad959",
+  "stream_id": "stream_22036b923f",
+  "worker_session_id": "8eb17fdf83aa4338835db0d9ec24c0a4",
+  "claim_id": "1826919c8dd04be59df6ee1e9a5f213e"
+}

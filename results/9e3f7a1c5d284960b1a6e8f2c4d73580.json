@@ -1,0 +1,27 @@
+{
+  "schema": "chat-cloud-result/v2",
+  "job_id": "9e3f7a1c5d284960b1a6e8f2c4d73580",
+  "stream_id": "stream_22036b923f",
+  "stream_name": "ОТ ФУНДАМЕНТА ДА КРОВЛИ",
+  "repository": "dbnzzdbnz/servis-remstroi",
+  "branch": "main",
+  "status": "failed",
+  "local_sandbox_job_id": "ff224c135bd949bd8915d5af287822f4",
+  "duration_seconds": 5.341,
+  "started_at": "2026-12-01T11:31:44Z",
+  "finished_at": "2026-12-01T11:31:44Z",
+  "source_sha": "ab8adfc526b742a29f9856c18aaf7e3e2b5f3fbb",
+  "input_files": [],
+  "output_files": [],
+  "output_warnings": [],
+  "report": {
+    "status": "error",
+    "exit_code": 1,
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\r\n  File \"C:\\Users\\dbnzd\\AppData\\Local\\Temp\\sandbox_f20xm3gs\\task.py\", line 55, in <module>\r\n    api.write_file('results/9e3f7a1c5d284960b1a6e8f2c4d73580.json',str(out),overwrite=True)\r\n    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\r\n  File \"C:\\Users\\dbnzd\\OneDrive\\Рабочий стол\\CloudAgent_4\\sandbox\\sbx.py\", line 592, in write_file\r\n    backup_info = self._backup_remote_file(remote_path)\r\n  File \"C:\\Users\\dbnzd\\OneDrive\\Рабочий стол\\CloudAgent_4\\sandbox\\sbx.py\", line 485, in _backup_remote_file\r\n    downloaded = self.read_to_file(remote_path, backup_path)\r\n  File \"C:\\Users\\dbnzd\\OneDrive\\Рабочий стол\\CloudAgent_4\\sandbox\\sbx.py\", line 422, in read_to_file\r\n    remote=self.hash(path)\r\n  File \"C:\\Users\\dbnzd\\OneDrive\\Рабочий стол\\CloudAgent_4\\sandbox\\sbx.py\", line 397, in hash\r\n    return self._data(self._call({\"op\": \"hash\", \"path\": self._legacy._path(path)}))\r\n           ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\r\n  File \"C:\\Users\\dbnzd\\OneDrive\\Рабочий стол\\CloudAgent_4\\sandbox\\sbx.py\", line 300, in _data\r\n    raise SbxError(message)\r\nsbx.SbxError: Файловая операция отклонена. Проверьте путь, права доступа и защиту секретных файлов.\r\n",
+    "duration_sec": 2.683,
+    "files": [],
+    "files_skipped": [],
+    "job": "ff224c135bd949bd8915d5af287822f4"
+  }
+}

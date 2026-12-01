@@ -1,0 +1,11 @@
+{
+  "job_id": "browser_qa_zalivka_touch_modal_20261201",
+  "status": "running",
+  "started_at": "2026-12-01T16:51:26Z",
+  "source_repository": "dbnzzdbnz/servis-remstroi",
+  "source_branch": "main",
+  "source_sha": "145dea64f87fc559e16643b5a5f1903f1913933a",
+  "stream_id": "stream_22036b923f",
+  "worker_session_id": "8eb17fdf83aa4338835db0d9ec24c0a4",
+  "claim_id": "bb514c71cf644d8cac9b41628d1f9716"
+}

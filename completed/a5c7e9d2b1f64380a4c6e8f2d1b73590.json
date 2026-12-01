@@ -1,0 +1,9 @@
+{
+  "job_id": "a5c7e9d2b1f64380a4c6e8f2d1b73590",
+  "stream_id": "stream_22036b923f",
+  "status": "failed",
+  "source_sha": "7ecc0cefb240e86fe1a9a18cdbaac1a3c34397c1",
+  "result_path": "results/a5c7e9d2b1f64380a4c6e8f2d1b73590.json",
+  "output_files": 0,
+  "finished_at": "2026-12-01T12:34:23Z"
+}

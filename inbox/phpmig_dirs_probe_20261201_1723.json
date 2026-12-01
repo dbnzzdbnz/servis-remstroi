@@ -1,0 +1,10 @@
+{
+  "schema": "chat-cloud-job/v2",
+  "job_id": "phpmig_dirs_probe_20261201_1723",
+  "stream_id": "stream_22036b923f",
+  "operation": "python",
+  "filename": "task.py",
+  "timeout_seconds": 1800,
+  "input_files": [],
+  "python_code": "import sbx,json,os,re\napi=sbx.files_v2\nout={}\ntry: out[\"config_inventory\"]=api.walk_all(path=\"config\",limit=100,max_depth=5,max_entries=1000,include_hidden=True)\nexcept Exception as e: out[\"config_inventory_error\"]=repr(e)\nfor p in [\"config/site-backup-before-php-20261201.zip\",\"config/pre-php-migration-index.html\",\"config/pre-php-migration-updater.php\",\"config/pre-php-migration-config.htaccess\",\".htaccess\",\"index.php\"]:\n    try: out.setdefault(\"stat\",{})[p]=api.stat(p)\n    except Exception as e: out.setdefault(\"stat\",{})[p]={\"error\":repr(e)}\nfor p, txt in [\n    (\"includes/.htaccess\",\"<IfModule mod_authz_core.c>\\\\nRequire all denied\\\\n</IfModule>\\\\n<IfModule !mod_authz_core.c>\\\\nOrder allow,deny\\\\nDeny from all\\\\n</IfModule>\\\\n\"),\n    (\"pages/.htaccess\",\"<IfModule mod_authz_core.c>\\\\nRequire all denied\\\\n</IfModule>\\\\n<IfModule !mod_authz_core.c>\\\\nOrder allow,deny\\\\nDeny from all\\\\n</IfModule>\\\\n\")\n]:\n    try:\n        tmp=\"/tmp/probe_\"+p.replace(\"/\",\"_\")\n        open(tmp,\"w\",encoding=\"utf-8\").write(txt)\n        out.setdefault(\"directory_creation\",{})[p]=api.write_file(p,tmp,overwrite=False)\n        out[\"directory_creation\"][p+\"_stat\"]=api.stat(p)\n    except Exception as e: out.setdefault(\"directory_creation\",{})[p]={\"error\":repr(e)}\nprint(json.dumps(out,ensure_ascii=False,default=str))\n"
+}

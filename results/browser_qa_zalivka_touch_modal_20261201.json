@@ -1,0 +1,27 @@
+{
+  "schema": "chat-cloud-result/v2",
+  "job_id": "browser_qa_zalivka_touch_modal_20261201",
+  "stream_id": "stream_22036b923f",
+  "stream_name": "ОТ ФУНДАМЕНТА ДА КРОВЛИ",
+  "repository": "dbnzzdbnz/servis-remstroi",
+  "branch": "main",
+  "status": "completed",
+  "local_sandbox_job_id": "2e7ef617f9ff495992cb0557d4e9203b",
+  "duration_seconds": 11.048,
+  "started_at": "2026-12-01T16:51:41Z",
+  "finished_at": "2026-12-01T16:51:41Z",
+  "source_sha": "145dea64f87fc559e16643b5a5f1903f1913933a",
+  "input_files": [],
+  "output_files": [],
+  "output_warnings": [],
+  "report": {
+    "status": "ok",
+    "exit_code": 0,
+    "stdout": "{\"status\": \"failed\", \"result\": {\"mouse\": {\"before\": 2, \"after\": 2, \"moved\": false}}, \"error\": \"{'before': 2, 'after': 2, 'moved': False}\", \"trace\": \"Traceback (most recent call last):\\n  File \\\"C:\\\\Users\\\\dbnzd\\\\AppData\\\\Local\\\\Temp\\\\sandbox_qe7iq6rh\\\\task.py\\\", line 38, in <module>\\n    assert after>before+30,o['mouse']\\n           ^^^^^^^^^^^^^^^\\nAssertionError: {'before': 2, 'after': 2, 'moved': False}\\n\"}\r\n",
+    "stderr": "",
+    "duration_sec": 9.171,
+    "files": [],
+    "files_skipped": [],
+    "job": "2e7ef617f9ff495992cb0557d4e9203b"
+  }
+}

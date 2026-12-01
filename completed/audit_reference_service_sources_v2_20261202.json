@@ -1,0 +1,9 @@
+{
+  "job_id": "audit_reference_service_sources_v2_20261202",
+  "status": "failed",
+  "result_path": "results/audit_reference_service_sources_v2_20261202.json",
+  "output_files": 0,
+  "finished_at": "2026-12-01T17:22:42Z",
+  "stream_id": "stream_22036b923f",
+  "source_sha": "fa5f80afdb1d318e7503d300b2a748e5716b5462"
+}

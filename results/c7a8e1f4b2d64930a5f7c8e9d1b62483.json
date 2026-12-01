@@ -1,0 +1,27 @@
+{
+  "schema": "chat-cloud-result/v2",
+  "job_id": "c7a8e1f4b2d64930a5f7c8e9d1b62483",
+  "stream_id": "stream_22036b923f",
+  "stream_name": "ОТ ФУНДАМЕНТА ДА КРОВЛИ",
+  "repository": "dbnzzdbnz/servis-remstroi",
+  "branch": "main",
+  "status": "failed",
+  "local_sandbox_job_id": "c5d46020f04c4730a376fdde88d0ae5c",
+  "duration_seconds": 3.602,
+  "started_at": "2026-12-01T11:30:21Z",
+  "finished_at": "2026-12-01T11:30:21Z",
+  "source_sha": "da981c3ea5bfb74b621a4a006701de364dc9f848",
+  "input_files": [],
+  "output_files": [],
+  "output_warnings": [],
+  "report": {
+    "status": "error",
+    "exit_code": 1,
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\r\n  File \"C:\\Users\\dbnzd\\AppData\\Local\\Temp\\sandbox_l8lro2cv\\task.py\", line 64, in <module>\r\n    api.write_file(out,json.dumps(result,ensure_ascii=False,indent=2),overwrite=True)\r\n    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\r\n  File \"C:\\Users\\dbnzd\\OneDrive\\Рабочий стол\\CloudAgent_4\\sandbox\\sbx.py\", line 555, in write_file\r\n    if not src.is_file(): raise SbxError(f\"Upload source does not exist: {src}\")\r\n                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\r\nsbx.SbxError: Upload source does not exist: {\r\n  \"status\": \"inspected\",\r\n  \"index_length\": 146060,\r\n  \"index_sha256\": \"63fc6f1fef43580438ecf97dacb981ea562e1403b70f591f27c63ceaaedd4f68\",\r\n  \"style_block_count\": 0,\r\n  \"external_stylesheets\": [],\r\n  \"external\": [],\r\n  \"selectors\": {\r\n    \"cta_actions_html\": [\r\n      \"Первый слайд — опубликованный отзыв клиента. Остальные карточки показывают тематику услуг и не являются отзывами.<\\p>\\n    <\\div>\\n  <\\div>\\n\\n  <div class=\\\"cta\\\" id=\\\"contacts\\\">\\n    <span class=\\\"cta-kicker\\\"><i aria-hidden=\\\"true\\\"><\\i> ЗАБОТА О ВАШЕМ ДОМЕ — НАША РАБОТА<\\span>\\n    <h2>Ваш дом в надёжных руках<\\h2>\\n    <p class=\\\"cta-description\\\">Расскажите, что нужно сделать. Обсудим задачу, подскажем возможные решения и поможем определить следующий шаг.<\\p>\\n    <div class=\\\"cta-trustline\\\"><span aria-hidden=\\\"true\\\">⌂<\\span> Москва и Московская область <i><\\i> Работаем с деревянными домами<\\div>\\n    <div class=\\\"cta-actions\\\">\\n      <a class=\\\"btn yellow cta-consult-button\\\" href=\\\"tel:+79152925564\\\">Получить консультацию <span aria-hidden=\\\"true\\\">→<\\span><\\a>\\n      <a class=\\\"phone\\\" href=\\\"tel:+79152925564\\\"><span class=\\\"cta-contact-icon\\\" aria-hidden=\\\"true\\\">↗<\\span><span>8 (915) 292-55-64<\\span><\\a>\\n      <a class=\\\"cta-email\\\" href=\\\"mailto:alex_stroy2015@mail.ru\\\"><span class=\\\"cta-contact-icon\\\" aria-hidden=\\\"true\\\">✉<\\span><span>alex_stroy2015@mail.ru<\\span><\\a>\\n    <\\div>\\n    <div class=\\\"cta-footnote\\\"><span><\\span> Обсудим ваш проект лично и без лишних обещаний<\\div>\\n  <\\div>\\n<\\section>\\n<div class=\\\"reviews-modal\\\" data-revie\"\r\n    ],\r\n    \"cta_html\": [],\r\n    \"header_html\": [\r\n      \"eviews-modal-service-copy small{color:#82916f;font-size:10px;font-weight:700}\\n.reviews-modal-service-copy p{margin:4px 0 0;color:#526348;font-size:11px;line-height:1.55}\\n@media(max-width:760px){.review-project-image{width:58px;height:58px;margin:0;border-width:3px;border-radius:13px}.reviews-modal-service{grid-template-columns:82px minmax(0,1fr);gap:12px;padding:15px}.reviews-modal-service>img{width:82px;height:78px;border-radius:12px}.reviews-modal-service-copy strong{font-size:12px}.reviews-modal-service-copy p{font-size:10px}}\\n\\n<\\style><\\head><body>\\n\\n\\n\\n\\n\\n\\n\\n\\n<header class=\\\"site-header\\\"><div class=\\\"wrap header-inner\\\"><a class=\\\"brand\\\" href=\\\"#top\\\" aria-label=\\\"Servis-Remstroi — главная\\\"><img src=\\\"servis-logo-6-transparent.png\\\" alt=\\\"Servis-Remstroi — ремонт и строительство от фундамента до кровли\\\"><\\a>\\n\\n\\n\\n\\n\\n\\n\\n\\n<button class=\\\"mobile-menu-toggle\\\" type=\\\"button\\\" aria-label=\\\"Открыть меню\\\" aria-controls=\\\"primary-nav\\\" aria-expanded=\\\"false\\\">\\n\\n\\n\\n\\n\\n\\n\\n\\n  <span class=\\\"mobile-menu-lines\\\" aria-hidden=\\\"true\\\"><i><\\i><i><\\i><i><\\i><\\span><span class=\\\"mobile-menu-label\\\">Меню<\\span>\\n\\n\\n\\n\\n\\n\\n\\n\\n<\\button>\\n\\n\\n\\n\\n\\n\\n\\n\\n<nav class=\\\"nav\\\" id=\\\"primary-nav\\\" aria-label=\\\"Основная навигация\\\">\\n\\n\\n\\n\\n\\n\\n\\n\\n  <div class=\\\"nav-services\\\">\\n\\n\\n\\n\\n\\n\\n\\n\\n    <butt\"\r\n    ],\r\n    \"cta_css\": [],\r\n    \"cta_block_css\": [],\r\n    \"header_css\": [],\r\n    \"sticky_css\": [],\r\n    \"backdrop_css\": []\r\n  },\r\n  \"playwright_available\": false,\r\n  \"cloud_agent\": {\r\n    \"CLOUD_AGENT_AGENT_ID\": \"\",\r\n    \"CLOUD_AGENT_AGENT_NAME\": \"\",\r\n    \"CLOUD_AGENT_AGENT_ROLE\": \"\"\r\n  }\r\n}\r\n",
+    "duration_sec": 1.672,
+    "files": [],
+    "files_skipped": [],
+    "job": "c5d46020f04c4730a376fdde88d0ae5c"
+  }
+}

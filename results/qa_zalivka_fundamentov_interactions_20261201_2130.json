@@ -1,0 +1,27 @@
+{
+  "schema": "chat-cloud-result/v2",
+  "job_id": "qa_zalivka_fundamentov_interactions_20261201_2130",
+  "stream_id": "stream_22036b923f",
+  "stream_name": "ОТ ФУНДАМЕНТА ДА КРОВЛИ",
+  "repository": "dbnzzdbnz/servis-remstroi",
+  "branch": "main",
+  "status": "completed",
+  "local_sandbox_job_id": "a2bf4b7a1628451ba7a401c57fc83f6b",
+  "duration_seconds": 21.804,
+  "started_at": "2026-12-01T15:53:38Z",
+  "finished_at": "2026-12-01T15:53:38Z",
+  "source_sha": "fb473ac509bf466ae6469964ea08e8d1234d6f20",
+  "input_files": [],
+  "output_files": [],
+  "output_warnings": [],
+  "report": {
+    "status": "ok",
+    "exit_code": 0,
+    "stdout": "{\"status\": \"warning\", \"base\": {\"cards\": 9, \"css\": true, \"h1\": \"Заливка фундаментов\", \"hasOrder\": true, \"placeholder\": false, \"sections\": [{\"exists\": true, \"id\": \"advantages\"}, {\"exists\": true, \"id\": \"foundation-types\"}, {\"exists\": true, \"id\": \"process\"}, {\"exists\": true, \"id\": \"about\"}, {\"exists\": true, \"id\": \"sf-faq\"}, {\"exists\": true, \"id\": \"contacts\"}], \"svg\": 52, \"title\": \"Заливка фундаментов в Москве и области — Servis-Remstroi\"}, \"images\": [{\"complete\": true, \"height\": 1125, \"src\": \"/assets/images/fundament/zalivka-gallery/strip_finished.jpg\", \"width\": 1500}, {\"complete\": true, \"height\": 844, \"src\": \"/assets/images/fundament/zalivka-gallery/slab_rebar.jpg\", \"width\": 1500}, {\"complete\": true, \"height\": 1500, \"src\": \"/assets/images/fundament/zalivka-gallery/foundation_formwork.jpg\", \"width\": 1125}, {\"complete\": true, \"height\": 675, \"src\": \"/assets/images/fundament/zalivka-gallery/pouring_concrete.jpg\", \"width\": 1500}, {\"complete\": true, \"height\": 595, \"src\": \"/assets/images/fundament/zalivka-gallery/insulated_strip.png\", \"width\": 1018}, {\"complete\": true, \"height\": 606, \"src\": \"/assets/images/fundament/zalivka-gallery/fresh_belt.png\", \"width\": 989}, {\"complete\": true, \"height\": 630, \"src\": \"/assets/images/fundament/zalivka-gallery/slab_poured.png\", \"width\": 1113}, {\"complete\": true, \"height\": 599, \"src\": \"/assets/images/fundament/zalivka-gallery/worker_rebar.png\", \"width\": 1143}, {\"complete\": true, \"height\": 600, \"src\": \"/assets/images/fundament/zalivka-gallery/slab_edge.png\", \"width\": 1142}], \"viewports\": [{\"bodyScrollWidth\": 360, \"cardWidth\": 241.90625, \"clientWidth\": 360, \"galleryClient\": 292, \"galleryScroll\": 2277, \"introColumns\": \"324px\", \"overflow\": false, \"processColumns\": \"324px\", \"scrollWidth\": 360, \"width\": 360}, {\"bodyScrollWidth\": 390, \"cardWidth\": 267.109375, \"clientWidth\": 390, \"galleryClient\": 322, \"galleryScroll\": 2504, \"introColumns\": \"354px\", \"overflow\": false, \"processColumns\": \"354px\", \"scrollWidth\": 390, \"width\": 390}, {\"bodyScrollWidth\": 420, \"cardWidth\": 292.3125, \"clientWidth\": 420, \"galleryClient\": 352, \"galleryScroll\": 2731, \"introColumns\": \"384px\", \"overflow\": false, \"processColumns\": \"384px\", \"scrollWidth\": 420, \"width\": 420}, {\"bodyScrollWidth\": 768, \"cardWidth\": 319.28125, \"clientWidth\": 768, \"galleryClient\": 659, \"galleryScroll\": 3006, \"introColumns\": \"706.562px\", \"overflow\": false, \"processColumns\": \"225.516px 225.516px 225.516px\", \"scrollWidth\": 768, \"width\": 768}, {\"bodyScrollWidth\": 1009, \"cardWidth\": 429.546875, \"clientWidth\": 1009, \"galleryClient\": 879, \"galleryScroll\": 3998, \"introColumns\": \"529.391px 346.5px\", \"overflow\": false, \"processColumns\": \"299.031px 299.031px 299.031px\", \"scrollWidth\": 1009, \"width\": 1024}, {\"bodyScrollWidth\": 1350, \"cardWidth\": 385.59375, \"clientWidth\": 1350, \"galleryClient\": 1193, \"galleryScroll\": 3602, \"introColumns\": \"708.688px 463.859px\", \"overflow\": true, \"processColumns\": \"298.953px 298.953px 298.953px 298.953px\", \"scrollWidth\": 1367, \"width\": 1365}], \"interactions\": {\"carousel_before\": 2, \"carousel_after\": 281, \"carousel_moved\": true, \"lightbox_open\": true, \"close\": true, \"escape\": true, \"faq_open\": true, \"callback_modal_open\": true}, \"severe_console_errors\": [\"https://servis-remstroi.ru/favicon.ico - Failed to load resource: the server responded with a status of 404 ()\"], \"checks\": {\"css_loaded\": true, \"all_content_sections\": true, \"nine_gallery_cards\": true, \"all_nine_photos_decoded\": true, \"svg_icons\": true, \"not_placeholder\": true, \"no_horizontal_overflow_360_to_1365\": false, \"carousel_next_moves\": true, \"lightbox_opens\": true, \"lightbox_closes\": true, \"lightbox_escape\": true, \"faq_opens\": true, \"callback_modal_opens\": true, \"no_severe_console_errors\": false}}\r\n",
+    "stderr": "",
+    "duration_sec": 19.139,
+    "files": [],
+    "files_skipped": [],
+    "job": "a2bf4b7a1628451ba7a401c57fc83f6b"
+  }
+}

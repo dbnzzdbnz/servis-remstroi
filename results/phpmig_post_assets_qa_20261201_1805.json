@@ -1,0 +1,27 @@
+{
+  "schema": "chat-cloud-result/v2",
+  "job_id": "phpmig_post_assets_qa_20261201_1805",
+  "stream_id": "stream_22036b923f",
+  "stream_name": "ОТ ФУНДАМЕНТА ДА КРОВЛИ",
+  "repository": "dbnzzdbnz/servis-remstroi",
+  "branch": "main",
+  "status": "completed",
+  "local_sandbox_job_id": "61f305e9c6174ad38b300c0a8010d32b",
+  "duration_seconds": 7.153,
+  "started_at": "2026-12-01T14:35:23Z",
+  "finished_at": "2026-12-01T14:35:23Z",
+  "source_sha": "a063b9a813d1e3464660f162352c9f4230627862",
+  "input_files": [],
+  "output_files": [],
+  "output_warnings": [],
+  "report": {
+    "status": "ok",
+    "exit_code": 0,
+    "stdout": "{\"home\": {\"status\": 200, \"type\": \"text/html; charset=UTF-8\", \"location\": null, \"bytes\": 221454, \"text\": \"<!doctype html>\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n<html lang=\\\"ru\\\"><head><meta charset=\\\"utf-8\\\">\\n<base href=\\\"/\\\"><meta name=\\\"viewport\\\" content=\\\"width=device-width, initial-scale=1\\\"><meta name=\\\"theme-color\\\" content=\\\"#245c\"}, \"index_php\": {\"status\": 200, \"type\": \"text/html; charset=UTF-8\", \"location\": null, \"bytes\": 221454, \"text\": \"<!doctype html>\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n<html lang=\\\"ru\\\"><head><meta charset=\\\"utf-8\\\">\\n<base href=\\\"/\\\"><meta name=\\\"viewport\\\" content=\\\"width=device-width, initial-scale=1\\\"><meta name=\\\"theme-color\\\" content=\\\"#245c\"}, \"index_html_fallback\": {\"status\": 200, \"type\": \"text/html; charset=utf-8\", \"location\": null, \"bytes\": 219916, \"text\": \"<!doctype html>\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n<html lang=\\\"ru\\\"><head><meta charset=\\\"utf-8\\\"><meta name=\\\"viewport\\\" content=\\\"width=device-width, initial-scale=1\\\"><meta name=\\\"theme-color\\\" content=\\\"#245c12\\\"><meta name=\\\"\"}, \"includes_guard\": {\"status\": 403, \"type\": \"text/html; charset=iso-8859-1\", \"location\": null, \"bytes\": 199, \"text\": \"<!DOCTYPE HTML PUBLIC \\\"-//IETF//DTD HTML 2.0//EN\\\">\\n<html><head>\\n<title>403 Forbidden</title>\\n</head><body>\\n<h1>Forbidden</h1>\\n<p>You don't have permission to access this resource.</p>\\n</body></html>\\n\"}, \"pages_guard\": {\"status\": 403, \"type\": \"text/html; charset=iso-8859-1\", \"location\": null, \"bytes\": 199, \"text\": \"<!DOCTYPE HTML PUBLIC \\\"-//IETF//DTD HTML 2.0//EN\\\">\\n<html><head>\\n<title>403 Forbidden</title>\\n</head><body>\\n<h1>Forbidden</h1>\\n<p>You don't have permission to access this resource.</p>\\n</body></html>\\n\"}, \"cloud_agent_get\": {\"status\": 405, \"type\": \"application/json; charset=utf-8\", \"location\": null, \"bytes\": 87, \"text\": null}, \"cloud_agent_post_missing_key\": {\"status\": 403, \"type\": \"application/json; charset=utf-8\", \"location\": null, \"bytes\": 113, \"text\": null}, \"hashes\": {\"index.html\": {\"bytes\": 219916, \"sha256\": \"56d9e40cad275c47cf9cc8079e97306b3e30069eaa934dc73bc70675589e61fa\"}, \"cloud-agent/updater.php\": {\"bytes\": 53165, \"sha256\": \"0fe9759fe40dfe57dfebd0ea4255ed4a5f91e20156e369db800ead1b723c5ffa\"}, \"config/.htaccess\": {\"bytes\": 208, \"sha256\": \"b69da8ea9449e8e33dc0411b61a3d4e8a87b6728479de6aca3aaf4c89bfb7717\"}, \".htaccess\": {\"bytes\": 203, \"sha256\": \"a01e33a51cfb615f7a980ef6d3cdbc60e4d08008d65fcab01d68c54c3f1ead11\"}, \"includes/.htaccess\": {\"bytes\": 131, \"sha256\": \"bfc3d0d13359d43b1720c1dd6f66363a3c8475293ca5b1f17aed1f2785b23000\"}, \"pages/.htaccess\": {\"bytes\": 131, \"sha256\": \"bfc3d0d13359d43b1720c1dd6f66363a3c8475293ca5b1f17aed1f2785b23000\"}}, \"root_htaccess\": null, \"homepage_hooks\": {\"php_not_exposed\": true, \"status_200\": true}, \"checks\": {\"home_200\": true, \"index_php_200\": true, \"index_html_200\": true, \"includes_403\": true, \"pages_403\": true, \"updater_get_405\": true, \"updater_post_403\": true, \"no_updater_redirect\": true, \"homepage_hooks\": true}, \"status\": \"ok\"}\r\n",
+    "stderr": "",
+    "duration_sec": 5.273,
+    "files": [],
+    "files_skipped": [],
+    "job": "61f305e9c6174ad38b300c0a8010d32b"
+  }
+}

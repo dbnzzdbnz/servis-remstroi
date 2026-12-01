@@ -1,0 +1,9 @@
+{
+  "job_id": "audit_reference_service_page_compact_20261202_2350",
+  "status": "failed",
+  "result_path": "results/audit_reference_service_page_compact_20261202_2350.json",
+  "output_files": 0,
+  "finished_at": "2026-12-01T20:32:55Z",
+  "stream_id": "stream_22036b923f",
+  "source_sha": "6c05ee10406b85a3b846eee714cf54f7c90934e9"
+}

@@ -1,0 +1,27 @@
+{
+  "schema": "chat-cloud-result/v2",
+  "job_id": "3b8f1d6a9c2e4f70a5d7c3e9b1f62480",
+  "stream_id": "stream_22036b923f",
+  "stream_name": "ОТ ФУНДАМЕНТА ДА КРОВЛИ",
+  "repository": "dbnzzdbnz/servis-remstroi",
+  "branch": "main",
+  "status": "failed",
+  "local_sandbox_job_id": "852b8e710a554f6a98341e9ce869b09e",
+  "duration_seconds": 27.354,
+  "started_at": "2026-12-01T09:10:29Z",
+  "finished_at": "2026-12-01T09:10:29Z",
+  "source_sha": "d4ac790f076baaa887071c32dee88fc17d0964bb",
+  "input_files": [],
+  "output_files": [],
+  "output_warnings": [],
+  "report": {
+    "status": "error",
+    "exit_code": 1,
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\r\n  File \"C:\\Users\\dbnzd\\AppData\\Local\\Temp\\sandbox_zubhvq12\\task.py\", line 55, in <module>\r\n    d.find_element(By.CSS_SELECTOR,'[data-reviews-open]').click()\r\n    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^\r\n  File \"C:\\Users\\dbnzd\\OneDrive\\Рабочий стол\\CloudAgent_4\\sandbox\\libs\\selenium\\webdriver\\remote\\webelement.py\", line 117, in click\r\n    self._execute(Command.CLICK_ELEMENT)\r\n    ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^\r\n  File \"C:\\Users\\dbnzd\\OneDrive\\Рабочий стол\\CloudAgent_4\\sandbox\\libs\\selenium\\webdriver\\remote\\webelement.py\", line 532, in _execute\r\n    return self._parent.execute(command, params)\r\n           ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^\r\n  File \"C:\\Users\\dbnzd\\OneDrive\\Рабочий стол\\CloudAgent_4\\sandbox\\libs\\selenium\\webdriver\\remote\\webdriver.py\", line 569, in execute\r\n    self.error_handler.check_response(response)\r\n    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^\r\n  File \"C:\\Users\\dbnzd\\OneDrive\\Рабочий стол\\CloudAgent_4\\sandbox\\libs\\selenium\\webdriver\\remote\\errorhandler.py\", line 234, in check_response\r\n    raise exception_class(message, screen, stacktrace)\r\nselenium.common.exceptions.ElementClickInterceptedException: Message: element click intercepted: Element is not clickable at point (597, 3009)\r\n  (Session info: chrome=158.0.8127.38); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#elementclickinterceptedexception\r\nStacktrace:\r\nSymbols not available. Dumping unresolved backtrace:\r\n\t(No symbol) [0x7ff6298c0f05]\r\n\t(No symbol) [0x7ff6297c1db0]\r\n\t(No symbol) [0x7ff629643433]\r\n\t(No symbol) [0x7ff629e8bf22]\r\n\t(No symbol) [0x7ff629e8a53a]\r\n\t(No symbol) [0x7ff629e8842f]\r\n\t(No symbol) [0x7ff629e87bc0]\r\n\t(No symbol) [0x7ff629e7c842]\r\n\t(No symbol) [0x7ff629e9902a]\r\n\t(No symbol) [0x7ff629e7c289]\r\n\t(No symbol) [0x7ff629e7c220]\r\n\t(No symbol) [0x7ff629675b01]\r\n\t(No symbol) [0x7ff62965bea1]\r\n\t(No symbol) [0x7ff62965d1d3]\r\n\t(No symbol) [0x7ff629d60f4f]\r\n\t(No symbol) [0x7ff629d87678]\r\n\t(No symbol) [0x7ff629d7af68]\r\n\t(No symbol) [0x7ff6299de62e]\r\n\t(No symbol) [0x7ff6297d16f3]\r\n\t(No symbol) [0x7ff6297cc304]\r\n\t(No symbol) [0x7ff6297cc494]\r\n\t(No symbol) [0x7ff6297b509c]\r\n\t(No symbol) [0x7ffaa4867374]\r\n\t(No symbol) [0x7ffaa4a1cc91]\r\n\r\n",
+    "duration_sec": 24.834,
+    "files": [],
+    "files_skipped": [],
+    "job": "852b8e710a554f6a98341e9ce869b09e"
+  }
+}

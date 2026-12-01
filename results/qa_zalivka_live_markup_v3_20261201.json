@@ -1,0 +1,27 @@
+{
+  "schema": "chat-cloud-result/v2",
+  "job_id": "qa_zalivka_live_markup_v3_20261201",
+  "stream_id": "stream_22036b923f",
+  "stream_name": "ОТ ФУНДАМЕНТА ДА КРОВЛИ",
+  "repository": "dbnzzdbnz/servis-remstroi",
+  "branch": "main",
+  "status": "completed",
+  "local_sandbox_job_id": "05d61e13968448d48111ae1f6c67628e",
+  "duration_seconds": 6.574,
+  "started_at": "2026-12-01T16:46:37Z",
+  "finished_at": "2026-12-01T16:46:37Z",
+  "source_sha": "5eb209cde241086403860e67214c03ac85fa8896",
+  "input_files": [],
+  "output_files": [],
+  "output_warnings": [],
+  "report": {
+    "status": "ok",
+    "exit_code": 0,
+    "stdout": "{\"status\": \"ok\", \"page_status\": 200, \"page_bytes\": 262414, \"css_status\": 200, \"quicknav\": [\"/uslugi/fundamentnye-raboty/zalivka-fundamentov/#advantages\", \"/uslugi/fundamentnye-raboty/zalivka-fundamentov/#foundation-types\", \"/uslugi/fundamentnye-raboty/zalivka-fundamentov/#process\", \"/uslugi/fundamentnye-raboty/zalivka-fundamentov/#about\", \"/uslugi/fundamentnye-raboty/zalivka-fundamentov/#sf-faq\"], \"targets\": [\"advantages\", \"foundation-types\", \"process\", \"about\", \"sf-faq\"], \"section_order\": [\"<section class=\\\"sf-intro sf-section\\\" aria-labelledby=\\\"sf-intro-title\\\">\", \"<section class=\\\"sf-section sf-advantages\\\" id=\\\"advantages\\\" aria-labelledby=\\\"sf-advantages-title\\\">\", \"<section class=\\\"sf-section sf-order-section sf-order-section-v2\\\" id=\\\"contacts\\\" aria-labelledby=\\\"sf-order-title\\\">\", \"<section class=\\\"sf-editorial sf-editorial-prep\\\" aria-labelledby=\\\"sf-editorial-prep-title\\\">\"], \"form_position_index\": 4, \"svg_count\": 86, \"close_svg\": true, \"zoom_svg\": true, \"faq_svg\": true, \"drag_js\": true, \"drag_css\": true, \"quicknav_hover\": true, \"image_count\": 19, \"images\": [[\"/assets/images/fundament/zalivka-gallery/foundation_formwork.jpg\", 200, \"image/jpeg\"], [\"/assets/images/fundament/zalivka-gallery/fresh_belt.png\", 200, \"image/png\"], [\"/assets/images/fundament/zalivka-gallery/insulated_strip.png\", 200, \"image/png\"], [\"/assets/images/fundament/zalivka-gallery/pouring_concrete.jpg\", 200, \"image/jpeg\"], [\"/assets/images/fundament/zalivka-gallery/slab_edge.png\", 200, \"image/png\"], [\"/assets/images/fundament/zalivka-gallery/slab_poured.png\", 200, \"image/png\"], [\"/assets/images/fundament/zalivka-gallery/slab_rebar.jpg\", 200, \"image/jpeg\"], [\"/assets/images/fundament/zalivka-gallery/strip_finished.jpg\", 200, \"image/jpeg\"], [\"/assets/images/fundament/zalivka-gallery/worker_rebar.png\", 200, \"image/png\"], [\"/assets/images/services/service-exterior.png\", 200, \"image/png\"], [\"/assets/images/services/service-foundation.png\", 200, \"image/png\"], [\"/assets/images/services/service-interior.png\", 200, \"image/png\"], [\"/assets/images/services/service-renovation.png\", 200, \"image/png\"], [\"/assets/images/services/service-roof.png\", 200, \"image/png\"], [\"/assets/images/services/service-terrace.png\", 200, \"image/png\"], [\"assets/images/branding/servis-logo-6-transparent.png\", 200, \"image/png\"], [\"assets/images/hero/servis-hero-house-hq.png\", 200, \"image/png\"], [\"assets/images/icons/social-max.svg\", 200, \"image/svg+xml\"], [\"assets/images/icons/social-whatsapp.svg\", 200, \"image/svg+xml\"]], \"page_sha256\": \"f857b340ead6abf96a9e961af63690e49b5a823f72440c8771165abf87f0f81d\", \"css_sha256\": \"dd4c085c0f1f3f1186e6052c7f8cd287a0a2355e9fe7e26cf84c67cdc02ed018\"}\r\n",
+    "stderr": "",
+    "duration_sec": 4.838,
+    "files": [],
+    "files_skipped": [],
+    "job": "05d61e13968448d48111ae1f6c67628e"
+  }
+}

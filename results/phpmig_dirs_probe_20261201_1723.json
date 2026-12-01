@@ -1,0 +1,27 @@
+{
+  "schema": "chat-cloud-result/v2",
+  "job_id": "phpmig_dirs_probe_20261201_1723",
+  "stream_id": "stream_22036b923f",
+  "stream_name": "ОТ ФУНДАМЕНТА ДА КРОВЛИ",
+  "repository": "dbnzzdbnz/servis-remstroi",
+  "branch": "main",
+  "status": "completed",
+  "local_sandbox_job_id": "ddfd0ca4062847fab74e42748a21f566",
+  "duration_seconds": 4.613,
+  "started_at": "2026-12-01T14:19:18Z",
+  "finished_at": "2026-12-01T14:19:18Z",
+  "source_sha": "b3e15d9ae4194ac13ae3c1a362088cd0528eff96",
+  "input_files": [],
+  "output_files": [],
+  "output_warnings": [],
+  "report": {
+    "status": "ok",
+    "exit_code": 0,
+    "stdout": "{\"config_inventory\": [{\"name\": \".htaccess\", \"path\": \"config/.htaccess\", \"type\": \"file\", \"size\": 208, \"modified\": 1796039480, \"depth\": 1}], \"stat\": {\"config/site-backup-before-php-20261201.zip\": {\"error\": \"SbxFileNotFoundError('Запрошенный файл или путь не найден.')\"}, \"config/pre-php-migration-index.html\": {\"error\": \"SbxFileNotFoundError('Запрошенный файл или путь не найден.')\"}, \"config/pre-php-migration-updater.php\": {\"error\": \"SbxFileNotFoundError('Запрошенный файл или путь не найден.')\"}, \"config/pre-php-migration-config.htaccess\": {\"error\": \"SbxFileNotFoundError('Запрошенный файл или путь не найден.')\"}, \".htaccess\": {\"error\": \"SbxFileNotFoundError('Запрошенный файл или путь не найден.')\"}, \"index.php\": {\"error\": \"SbxFileNotFoundError('Запрошенный файл или путь не найден.')\"}}, \"directory_creation\": {\"includes/.htaccess\": {\"upload_id\": \"ec308081256206066e68a2395c45e0ec\", \"path\": \"includes/.htaccess\", \"bytes\": 138, \"sha256\": \"5f24b4477aa372c2ea47bc908ec07c9732f0354e30d48013e3eef25567ddf92d\", \"backup\": null, \"committed\": true}, \"includes/.htaccess_stat\": {\"path\": \"includes/.htaccess\", \"type\": \"file\", \"size\": 138, \"modified\": 1796134756, \"permissions\": \"644\"}, \"pages/.htaccess\": {\"upload_id\": \"149dd08e45988bfe489cf5cf691ed383\", \"path\": \"pages/.htaccess\", \"bytes\": 138, \"sha256\": \"5f24b4477aa372c2ea47bc908ec07c9732f0354e30d48013e3eef25567ddf92d\", \"backup\": null, \"committed\": true}, \"pages/.htaccess_stat\": {\"path\": \"pages/.htaccess\", \"type\": \"file\", \"size\": 138, \"modified\": 1796134756, \"permissions\": \"644\"}}}\r\n",
+    "stderr": "",
+    "duration_sec": 2.793,
+    "files": [],
+    "files_skipped": [],
+    "job": "ddfd0ca4062847fab74e42748a21f566"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "schema": "chat-cloud-result/v2",
+  "job_id": "c9d2a6f1e4b74380a5c7d9e2f6b13480",
+  "stream_id": "stream_22036b923f",
+  "stream_name": "ОТ ФУНДАМЕНТА ДА КРОВЛИ",
+  "repository": "dbnzzdbnz/servis-remstroi",
+  "branch": "main",
+  "status": "completed",
+  "local_sandbox_job_id": "e0e67fcb15ec46428d7ab1444fc65f0e",
+  "duration_seconds": 20.402,
+  "started_at": "2026-12-01T08:36:14Z",
+  "finished_at": "2026-12-01T08:36:14Z",
+  "source_sha": "7afe926b1946e1ef9f52ab039285b0fd772961b4",
+  "input_files": [],
+  "output_files": [],
+  "output_warnings": [],
+  "report": {
+    "status": "ok",
+    "exit_code": 0,
+    "stdout": "{\"url\": \"https://servis-remstroi.ru/?footer-check=20261201\", \"title\": \"Servis-Remstroi — ремонт и строительство от фундамента до кровли\", \"desktop\": {\"backgroundImage\": \"linear-gradient(112deg, rgba(16, 35, 13, 0.6) 0%, rgba(28, 43, 18, 0.43) 47%, rgba(43, 27, 15, 0.55) 100%), url(\\\"https://servis-remstroi.ru/footer-atmosphere.svg\\\"), url(\\\"https://servis-remstroi.ru/footer-pattern.svg\\\"), url(\\\"https://servis-remstroi.ru/servis-footer-wood-sunburst.jpg\\\")\", \"backgroundSize\": \"cover, cover, 330px auto, cover\", \"beforeBackground\": \"radial-gradient(at 12% 16%, rgba(151, 190, 84, 0.17), rgba(0, 0, 0, 0) 34%), radial-gradient(at 88% 82%, rgba(225, 183, 102, 0.14), rgba(0, 0, 0, 0) 38%), linear-gradient(rgba(10, 25, 8, 0.03) 0%, rgba(12, 20, 8, 0.18) 100%)\", \"bottomLineAnchors\": 0, \"footerExists\": true, \"footerRect\": {\"height\": 769.796875, \"top\": 2813.84375}, \"footerWidth\": 1403, \"menuLinks\": 12, \"oldLink\": false, \"pageWidth\": 1403, \"scrollWidth\": 1403, \"wave\": \"url(\\\"https://servis-remstroi.ru/footer-wave.svg\\\")\"}, \"hover\": {\"after\": \"0\", \"backgroundImage\": \"linear-gradient(105deg, rgba(255, 255, 255, 0.14), rgba(255, 255, 255, 0.055))\", \"before\": \"0\", \"borderColor\": \"rgba(0, 0, 0, 0)\", \"boxShadow\": \"rgba(0, 0, 0, 0) 0px 0px 0px 0px inset, rgba(0, 0, 0, 0) 0px 0px 0px 0px\", \"color\": \"rgba(255, 255, 255, 0.82)\", \"transform\": \"matrix(1, 0, 0, 1, 0, 0)\"}, \"assetFetch\": {\"bytes\": 2724, \"ok\": true, \"status\": 200, \"type\": \"image/svg+xml\"}, \"mobile\": {\"backgroundSize\": \"cover, cover, 260px auto, cover\", \"footerHeight\": 1204.4375, \"footerWidth\": 497, \"menuLinks\": 12, \"overflow\": false, \"scrollWidth\": 497, \"viewport\": 497}}\r\n",
+    "stderr": "",
+    "duration_sec": 18.461,
+    "files": [],
+    "files_skipped": [],
+    "job": "e0e67fcb15ec46428d7ab1444fc65f0e"
+  }
+}

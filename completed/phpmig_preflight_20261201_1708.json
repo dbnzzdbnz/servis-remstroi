@@ -1,0 +1,9 @@
+{
+  "job_id": "phpmig_preflight_20261201_1708",
+  "stream_id": "stream_22036b923f",
+  "status": "completed",
+  "source_sha": "44223016d6d248f38c7ff74e63d85b230bfb31a5",
+  "result_path": "results/phpmig_preflight_20261201_1708.json",
+  "output_files": 0,
+  "finished_at": "2026-12-01T14:08:29Z"
+}

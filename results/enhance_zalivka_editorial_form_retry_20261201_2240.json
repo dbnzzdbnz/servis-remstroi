@@ -1,0 +1,27 @@
+{
+  "schema": "chat-cloud-result/v2",
+  "job_id": "enhance_zalivka_editorial_form_retry_20261201_2240",
+  "stream_id": "stream_22036b923f",
+  "stream_name": "ОТ ФУНДАМЕНТА ДА КРОВЛИ",
+  "repository": "dbnzzdbnz/servis-remstroi",
+  "branch": "main",
+  "status": "completed",
+  "local_sandbox_job_id": "caca0e296b3e4ce08004cccd2f324eac",
+  "duration_seconds": 12.063,
+  "started_at": "2026-12-01T16:19:26Z",
+  "finished_at": "2026-12-01T16:19:26Z",
+  "source_sha": "dc761d08e77dce5588c8e7e9ee3d3a30a0e7057d",
+  "input_files": [],
+  "output_files": [],
+  "output_warnings": [],
+  "report": {
+    "status": "ok",
+    "exit_code": 0,
+    "stdout": "{\"status\": \"ok\", \"page_before_sha256\": \"49dc23d20ddf712a6361bd1087e3a72bae50c43cd479f9a4cdc2db3108f807ae\", \"page_after_sha256\": \"75530c3c13a535fafeaf41545aaf8bd30bc8910bcfa7fbe7fbfb41d5c07f4476\", \"page_bytes\": 55732, \"page_write\": \"{'upload_id': 'cd5cb92236162ae073d5721abe2ca37b', 'path': 'pages/service-zalivka-fundamentov.php', 'bytes': 55732, 'sha256': '75530c3c13a535fafeaf41545aaf8bd30bc8910bcfa7fbe7fbfb41d5c07f4476', 'backup': {'schema': 'cloud-agent-site-file-backup/v1', 'remote_path': 'pages/service-zalivka-fundamentov.php', 'backup_path': 'C:\\\\\\\\Users\\\\\\\\dbnzd\\\\\\\\OneDrive\\\\\\\\Рабочий стол\\\\\\\\CloudAgent_4\\\\\\\\backups\\\\\\\\site_files\\\\\\\\20261201T161922008042Z-2705f7\\\\\\\\pages\\\\\\\\service-zalivka-fundamentov.php.bak', 'created_at': '2026-12-01T16:19:22.589464+00:00', 'size_bytes': 45450, 'sha256': '49dc23d20ddf712a6361bd1087e3a72bae50c43cd479f9a4cdc2db3108f807ae'}, 'committed': True}\", \"css_before_sha256\": \"773c5f47e146281b7caf24c934b71e6e50be851934240b25c7ef82d821c8bca4\", \"css_after_sha256\": \"f1ca2592fb71eb5393b35dfa24056a9ae4406b8cd5cba808bccb555df085bb20\", \"css_bytes\": 36509, \"css_write\": \"{'upload_id': '45e5523cee58ffd9b25dd9a5145d8b07', 'path': 'assets/css/service-zalivka-fundamentov.css', 'bytes': 36509, 'sha256': 'f1ca2592fb71eb5393b35dfa24056a9ae4406b8cd5cba808bccb555df085bb20', 'backup': {'schema': 'cloud-agent-site-file-backup/v1', 'remote_path': 'assets/css/service-zalivka-fundamentov.css', 'backup_path': 'C:\\\\\\\\Users\\\\\\\\dbnzd\\\\\\\\OneDrive\\\\\\\\Рабочий стол\\\\\\\\CloudAgent_4\\\\\\\\backups\\\\\\\\site_files\\\\\\\\20261201T161923205167Z-8ff433\\\\\\\\assets\\\\\\\\css\\\\\\\\service-zalivka-fundamentov.css.bak', 'created_at': '2026-12-01T16:19:23.714767+00:00', 'size_bytes': 22508, 'sha256': '773c5f47e146281b7caf24c934b71e6e50be851934240b25c7ef82d821c8bca4'}, 'committed': True}\", \"image_checks\": {\"assets/images/fundament/zalivka-gallery/foundation_formwork.jpg\": {\"bytes\": 616111, \"sha256\": \"5fb674b4c7327a97be073d550e249b4eb087cdf9603183f15fbc45126c7ca2c3\"}, \"assets/images/fundament/zalivka-gallery/slab_rebar.jpg\": {\"bytes\": 394987, \"sha256\": \"63ea0106e2fbf78b5b16311847dd6c832e5876d038224d04c321cfb01157b6d6\"}, \"assets/images/fundament/zalivka-gallery/pouring_concrete.jpg\": {\"bytes\": 157369, \"sha256\": \"975c856d2bb0ddac08af07d44b3aedd3bbf98b8b93ed06e9ef2c987193ab79d8\"}, \"assets/images/fundament/zalivka-gallery/slab_poured.png\": {\"bytes\": 804576, \"sha256\": \"59682f334808a7f5b18eff0e56d89992d3972a68ad3f0c29446a3b779164aa97\"}}, \"components\": {\"editorial_photo_blocks\": 3, \"extra_estimate_photo\": 1, \"order_form_fields\": [\"name\", \"phone\", \"foundation\", \"details\", \"agreement\"], \"cta\": \"Отправить заявку в WhatsApp\", \"button_shine\": \"sfOrderShine keyframe + reduced-motion fallback\"}, \"sanity\": {\"page_closing_html\": true, \"form_unique\": true, \"existing_gallery_retained\": true, \"old_callback_triggers_retained\": false}}\r\n",
+    "stderr": "",
+    "duration_sec": 9.182,
+    "files": [],
+    "files_skipped": [],
+    "job": "caca0e296b3e4ce08004cccd2f324eac"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "schema": "chat-cloud-job/v2",
+  "job_id": "inspect_hero_css_20261201_1816",
+  "stream_id": "stream_22036b923f",
+  "operation": "python",
+  "filename": "task.py",
+  "timeout_seconds": 1800,
+  "input_files": [],
+  "python_code": "import sbx,json,re\napi=sbx.files_v2\napi.read_to_file(\"includes/head.php\",\"/tmp/head_for_css.html\")\ns=open(\"/tmp/head_for_css.html\",\"r\",encoding=\"utf-8\",errors=\"replace\").read()\nout={}\nfor sel in [\".site-header\",\".hero\",\".hero:before\",\".hero:after\",\".hero .wrap\",\".hero-copy\",\".hero h1\",\".btn\",\".free-visit\",\".free-visit-icon\",\".wrap\"]:\n    found=[]\n    # all flat CSS rules containing a selector fragment; include one immediate selector and declaration\n    for m in re.finditer(r\"([^{}]+)\\{([^{}]*)\\}\",s):\n        selector=m.group(1).strip()\n        if sel.lower() in selector.lower():\n            found.append({\"selector\":selector[:350],\"css\":m.group(2).strip()[:1500]})\n    out[sel]=found[-20:]\nout[\"style_tag_count\"]=len(re.findall(r\"<style\\b\",s,re.I))\nout[\"head_end_context\"]=s[max(0,s.lower().rfind(\"</style>\")-300):s.lower().rfind(\"</style>\")+100]\nprint(json.dumps(out,ensure_ascii=False))\n"
+}

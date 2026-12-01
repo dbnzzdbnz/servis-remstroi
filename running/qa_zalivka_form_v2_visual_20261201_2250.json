@@ -1,0 +1,11 @@
+{
+  "job_id": "qa_zalivka_form_v2_visual_20261201_2250",
+  "status": "running",
+  "started_at": "2026-12-01T16:20:03Z",
+  "source_repository": "dbnzzdbnz/servis-remstroi",
+  "source_branch": "main",
+  "source_sha": "f0852e836d721e9b2466a2b4b7d8868906c8ee58",
+  "stream_id": "stream_22036b923f",
+  "worker_session_id": "8eb17fdf83aa4338835db0d9ec24c0a4",
+  "claim_id": "75935c8293b4452585c424827d069900"
+}

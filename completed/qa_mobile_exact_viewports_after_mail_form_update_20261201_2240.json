@@ -1,0 +1,9 @@
+{
+  "job_id": "qa_mobile_exact_viewports_after_mail_form_update_20261201_2240",
+  "stream_id": "stream_22036b923f",
+  "status": "completed",
+  "source_sha": "0146fcd8edcbf3f34f4b853ec09d71c2bf1dd963",
+  "result_path": "results/qa_mobile_exact_viewports_after_mail_form_update_20261201_2240.json",
+  "output_files": 0,
+  "finished_at": "2026-12-01T18:14:47Z"
+}

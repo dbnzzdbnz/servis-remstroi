@@ -1,0 +1,9 @@
+{
+  "job_id": "probe_php_mail_runtime_20261202",
+  "stream_id": "stream_22036b923f",
+  "status": "completed",
+  "source_sha": "0808220fc8206604aae1896fb401d96acaeaa540",
+  "result_path": "results/probe_php_mail_runtime_20261202.json",
+  "output_files": 0,
+  "finished_at": "2026-12-01T17:27:34Z"
+}

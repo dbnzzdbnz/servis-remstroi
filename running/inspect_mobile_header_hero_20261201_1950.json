@@ -1,0 +1,11 @@
+{
+  "job_id": "inspect_mobile_header_hero_20261201_1950",
+  "status": "running",
+  "started_at": "2026-12-01T15:27:56Z",
+  "source_repository": "dbnzzdbnz/servis-remstroi",
+  "source_branch": "main",
+  "source_sha": "0f4a76a8e04721e18816ce7c9562ab661ddb0e13",
+  "stream_id": "stream_22036b923f",
+  "worker_session_id": "8eb17fdf83aa4338835db0d9ec24c0a4",
+  "claim_id": "442b77dab5104737920d70d15d53f36f"
+}

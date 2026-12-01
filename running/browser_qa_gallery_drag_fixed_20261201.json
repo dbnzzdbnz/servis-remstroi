@@ -1,0 +1,11 @@
+{
+  "job_id": "browser_qa_gallery_drag_fixed_20261201",
+  "status": "running",
+  "started_at": "2026-12-01T16:52:22Z",
+  "source_repository": "dbnzzdbnz/servis-remstroi",
+  "source_branch": "main",
+  "source_sha": "3be7a134a36d2a41c8b245527a21a842b86d0099",
+  "stream_id": "stream_22036b923f",
+  "worker_session_id": "8eb17fdf83aa4338835db0d9ec24c0a4",
+  "claim_id": "765eb1799ef74791a4be50f905082214"
+}

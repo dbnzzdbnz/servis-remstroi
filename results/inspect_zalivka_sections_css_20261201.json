@@ -1,0 +1,27 @@
+{
+  "schema": "chat-cloud-result/v2",
+  "job_id": "inspect_zalivka_sections_css_20261201",
+  "stream_id": "stream_22036b923f",
+  "stream_name": "ОТ ФУНДАМЕНТА ДА КРОВЛИ",
+  "repository": "dbnzzdbnz/servis-remstroi",
+  "branch": "main",
+  "status": "failed",
+  "local_sandbox_job_id": "954b1e3f42be4778b01fcc838f935da8",
+  "duration_seconds": 2.158,
+  "started_at": "2026-12-01T16:37:59Z",
+  "finished_at": "2026-12-01T16:37:59Z",
+  "source_sha": "7fecd82db48ed246aa77072c341c346260815945",
+  "input_files": [],
+  "output_files": [],
+  "output_warnings": [],
+  "report": {
+    "status": "error",
+    "exit_code": 1,
+    "stdout": "",
+    "stderr": "  File \"C:\\Users\\dbnzd\\AppData\\Local\\Temp\\sandbox_htpnf59o\\task.py\", line 42\r\n    icons={'inline_svg_count':len(re.findall(r'<svg\\\\b',php,re.I)),'svg_end_count':len(re.findall(r'</svg>',php,re.I)),'img_icons':len(re.findall(r'<img[^>]+(?:icon|logo)',php,re.I)),'icon_class_attrs':re.findall(r'class=[\"\\\\'][^\"\\\\']*(?:icon|fa-|lucide)[^\"\\\\']*[\"\\\\']',php,re.I)[:80],'special_glyphs':sorted(set(re.findall(r'[×✕✖☰★☆✓✔➜→←↑↓●◆■]',php)))}\r\n                                                                                                                                                                                                                                  ^\r\nSyntaxError: closing parenthesis ']' does not match opening parenthesis '('\r\n",
+    "duration_sec": 0.373,
+    "files": [],
+    "files_skipped": [],
+    "job": "954b1e3f42be4778b01fcc838f935da8"
+  }
+}

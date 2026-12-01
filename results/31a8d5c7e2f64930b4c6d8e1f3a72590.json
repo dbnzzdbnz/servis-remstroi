@@ -1,0 +1,27 @@
+{
+  "schema": "chat-cloud-result/v2",
+  "job_id": "31a8d5c7e2f64930b4c6d8e1f3a72590",
+  "stream_id": "stream_22036b923f",
+  "stream_name": "ОТ ФУНДАМЕНТА ДА КРОВЛИ",
+  "repository": "dbnzzdbnz/servis-remstroi",
+  "branch": "main",
+  "status": "completed",
+  "local_sandbox_job_id": "e571f46f5dd54dafadf6e690f755eee2",
+  "duration_seconds": 17.502,
+  "started_at": "2026-12-01T12:01:38Z",
+  "finished_at": "2026-12-01T12:01:38Z",
+  "source_sha": "a336918adb3bcc97d98fb429f0959ea49c08b4cc",
+  "input_files": [],
+  "output_files": [],
+  "output_warnings": [],
+  "report": {
+    "status": "ok",
+    "exit_code": 0,
+    "stdout": "{\"status\": \"published\", \"source_sha256\": \"2c34b8feed246a884e89662697b7b76e651264a9f083e2d118165f8d73019322\", \"readback_sha256\": \"ee8e258070c826f0d6fc3fd7eaf2cd0fc2eee38e81afee0ef67d4aa76ec326b9\", \"bytes_before\": 165854, \"bytes_after\": 198177, \"gallery_cards\": 20, \"images\": 20, \"gallery_inserted_before_reviews\": true, \"source_links\": 20, \"yandex_search_links\": 21, \"all_existing_reviews_retained\": true, \"contacts_retained\": true, \"image_files_total_bytes\": 6433310, \"categories\": [\"Венцы\", \"Дренаж\", \"Кровля\", \"Крыльцо\", \"Окна\", \"Отделка\", \"Отмостка\", \"Полы\", \"Пристройка\", \"Реконструкция\", \"Терраса\", \"Утепление\", \"Фасад\", \"Фундамент\"]}\r\n",
+    "stderr": "",
+    "duration_sec": 15.723,
+    "files": [],
+    "files_skipped": [],
+    "job": "e571f46f5dd54dafadf6e690f755eee2"
+  }
+}

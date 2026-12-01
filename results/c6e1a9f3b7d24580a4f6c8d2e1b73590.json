@@ -1,0 +1,27 @@
+{
+  "schema": "chat-cloud-result/v2",
+  "job_id": "c6e1a9f3b7d24580a4f6c8d2e1b73590",
+  "stream_id": "stream_22036b923f",
+  "stream_name": "ОТ ФУНДАМЕНТА ДА КРОВЛИ",
+  "repository": "dbnzzdbnz/servis-remstroi",
+  "branch": "main",
+  "status": "completed",
+  "local_sandbox_job_id": "8b34f972432848f498fe19bdb46dd724",
+  "duration_seconds": 13.951,
+  "started_at": "2026-12-01T11:37:28Z",
+  "finished_at": "2026-12-01T11:37:28Z",
+  "source_sha": "f8fddb0d2a41dbcd988cd11d2262e29032f67ce3",
+  "input_files": [],
+  "output_files": [],
+  "output_warnings": [],
+  "report": {
+    "status": "ok",
+    "exit_code": 0,
+    "stdout": "{\"status\": \"published\", \"source_sha256\": \"63fc6f1fef43580438ecf97dacb981ea562e1403b70f591f27c63ceaaedd4f68\", \"readback_sha256\": \"2c34b8feed246a884e89662697b7b76e651264a9f083e2d118165f8d73019322\", \"bytes_before\": 156015, \"bytes_after\": 157486, \"font_size_declarations_before\": 224, \"font_size_declarations_after\": 224, \"rules_seen\": 768, \"rules_scaled\": 179, \"font_size_declarations_scaled\": 179, \"line_height_declarations_scaled\": 0, \"heading_rules_skipped\": 31, \"decorative_rules_skipped\": 111, \"heading_font_sizes_unchanged\": true, \"cta_email_margin_reset\": true, \"cta_decorative_pseudo_removed\": true, \"cta_radial_highlight_removed\": true, \"sticky_parent_filter_removed\": true, \"sticky_glass_backdrop_enabled\": true, \"headings_untouched\": true}\r\n",
+    "stderr": "",
+    "duration_sec": 10.344,
+    "files": [],
+    "files_skipped": [],
+    "job": "8b34f972432848f498fe19bdb46dd724"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "schema": "chat-cloud-result/v2",
+  "job_id": "48b2d7e9c1f64350a6d8e2f4b1c73590",
+  "stream_id": "stream_22036b923f",
+  "stream_name": "ОТ ФУНДАМЕНТА ДА КРОВЛИ",
+  "repository": "dbnzzdbnz/servis-remstroi",
+  "branch": "main",
+  "status": "completed",
+  "local_sandbox_job_id": "8d9bca4aa2c242e5b5c9435f67f10a85",
+  "duration_seconds": 16.816,
+  "started_at": "2026-12-01T12:02:53Z",
+  "finished_at": "2026-12-01T12:02:53Z",
+  "source_sha": "c7dec2915431c18a379ba9087699df7b637e8178",
+  "input_files": [],
+  "output_files": [],
+  "output_warnings": [],
+  "report": {
+    "status": "ok",
+    "exit_code": 0,
+    "stdout": "{\"status\": \"browser_qa_ok\", \"http\": 200, \"initial\": {\"count\": 20, \"loaded_images\": [{\"height\": 780, \"src\": \"works-01.webp\", \"width\": 1170}, {\"height\": 675, \"src\": \"works-02.jpg\", \"width\": 1200}, {\"height\": 700, \"src\": \"works-03.jpg\", \"width\": 1000}, {\"height\": 456, \"src\": \"works-04.jpg\", \"width\": 811}, {\"height\": 741, \"src\": \"works-05.jpg\", \"width\": 1111}, {\"height\": 603, \"src\": \"works-06.jpg\", \"width\": 992}, {\"height\": 600, \"src\": \"works-07.jpg\", \"width\": 800}, {\"height\": 461, \"src\": \"works-08.jpg\", \"width\": 820}, {\"height\": 900, \"src\": \"works-09.jpg\", \"width\": 1200}, {\"height\": 532, \"src\": \"works-10.png\", \"width\": 838}, {\"height\": 1003, \"src\": \"works-11.jpg\", \"width\": 1284}, {\"height\": 670, \"src\": \"works-12.jpg\", \"width\": 670}, {\"height\": 582, \"src\": \"works-13.jpg\", \"width\": 1024}, {\"height\": 419, \"src\": \"works-14.jpg\", \"width\": 800}, {\"height\": 829, \"src\": \"works-15.jpg\", \"width\": 1280}, {\"height\": 1200, \"src\": \"works-16.jpg\", \"width\": 947}, {\"height\": 1191, \"src\": \"works-17.jpg\", \"width\": 940}, {\"height\": 683, \"src\": \"works-18.png\", \"width\": 1024}, {\"height\": 1440, \"src\": \"works-19.jpg\", \"width\": 1920}, {\"height\": 1800, \"src\": \"works-20.jpg\", \"width\": 3200}], \"source_links\": 40, \"yandex_links\": 21, \"counter\": \"01–03\", \"overflow\": {\"client\": 1403, \"scroll\": 1420}}, \"desktop_interaction\": {\"scroll_before\": \"0\", \"scroll_after_next\": \"434\", \"counter_after_next\": \"02–04\", \"counter_after_prev\": \"01–03\", \"next_enabled_initial\": true, \"prev_enabled_after_next\": false}, \"mobile\": {\"viewport\": {\"client\": 497, \"inner\": 512, \"scroll\": 497}, \"card\": {\"flex\": \"min(84%, 360px)\", \"height\": 342.109375, \"width\": 360}, \"counter\": \"01–01\", \"counter_after_swipe_scroll\": \"02–02\", \"scroll_left\": \"373\"}, \"checks\": {\"twenty_cards\": true, \"all_photos_loaded\": true, \"all_sources_linked\": true, \"desktop_forward_back_works\": true, \"mobile_has_no_overflow\": true, \"mobile_track_scrollable\": true}}\r\n",
+    "stderr": "",
+    "duration_sec": 15.065,
+    "files": [],
+    "files_skipped": [],
+    "job": "8d9bca4aa2c242e5b5c9435f67f10a85"
+  }
+}

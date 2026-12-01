@@ -1,0 +1,11 @@
+{
+  "job_id": "qa_two_mail_forms_delivery_mobile_20261201_2130",
+  "status": "running",
+  "started_at": "2026-12-01T18:05:50Z",
+  "source_repository": "dbnzzdbnz/servis-remstroi",
+  "source_branch": "main",
+  "source_sha": "7f89a9b8fc69c8acbed4efde9b366ae4b516c03c",
+  "stream_id": "stream_22036b923f",
+  "worker_session_id": "8eb17fdf83aa4338835db0d9ec24c0a4",
+  "claim_id": "4f0451dd9736417daa0dc7953b324898"
+}

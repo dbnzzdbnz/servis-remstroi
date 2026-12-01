@@ -1,0 +1,27 @@
+{
+  "schema": "chat-cloud-result/v2",
+  "job_id": "qa_zalivka_form_final_20261201_2310",
+  "stream_id": "stream_22036b923f",
+  "stream_name": "ОТ ФУНДАМЕНТА ДА КРОВЛИ",
+  "repository": "dbnzzdbnz/servis-remstroi",
+  "branch": "main",
+  "status": "completed",
+  "local_sandbox_job_id": "1ae0fd34aa5c40ca8f95fb48405e8a5f",
+  "duration_seconds": 19.234,
+  "started_at": "2026-12-01T16:22:42Z",
+  "finished_at": "2026-12-01T16:22:42Z",
+  "source_sha": "7da92f79dae059d21d113aa70340a4aed96ce86b",
+  "input_files": [],
+  "output_files": [],
+  "output_warnings": [],
+  "report": {
+    "status": "ok",
+    "exit_code": 0,
+    "stdout": "{\"status\": \"warning\", \"image_count\": 13, \"images\": [{\"complete\": true, \"height\": 1500, \"src\": \"/assets/images/fundament/zalivka-gallery/foundation_formwork.jpg\", \"width\": 1125}, {\"complete\": true, \"height\": 844, \"src\": \"/assets/images/fundament/zalivka-gallery/slab_rebar.jpg\", \"width\": 1500}, {\"complete\": true, \"height\": 675, \"src\": \"/assets/images/fundament/zalivka-gallery/pouring_concrete.jpg\", \"width\": 1500}, {\"complete\": true, \"height\": 1125, \"src\": \"/assets/images/fundament/zalivka-gallery/strip_finished.jpg\", \"width\": 1500}, {\"complete\": true, \"height\": 844, \"src\": \"/assets/images/fundament/zalivka-gallery/slab_rebar.jpg\", \"width\": 1500}, {\"complete\": true, \"height\": 1500, \"src\": \"/assets/images/fundament/zalivka-gallery/foundation_formwork.jpg\", \"width\": 1125}, {\"complete\": true, \"height\": 675, \"src\": \"/assets/images/fundament/zalivka-gallery/pouring_concrete.jpg\", \"width\": 1500}, {\"complete\": true, \"height\": 595, \"src\": \"/assets/images/fundament/zalivka-gallery/insulated_strip.png\", \"width\": 1018}, {\"complete\": true, \"height\": 606, \"src\": \"/assets/images/fundament/zalivka-gallery/fresh_belt.png\", \"width\": 989}, {\"complete\": true, \"height\": 630, \"src\": \"/assets/images/fundament/zalivka-gallery/slab_poured.png\", \"width\": 1113}, {\"complete\": true, \"height\": 599, \"src\": \"/assets/images/fundament/zalivka-gallery/worker_rebar.png\", \"width\": 1143}, {\"complete\": true, \"height\": 600, \"src\": \"/assets/images/fundament/zalivka-gallery/slab_edge.png\", \"width\": 1142}, {\"complete\": true, \"height\": 630, \"src\": \"/assets/images/fundament/zalivka-gallery/slab_poured.png\", \"width\": 1113}], \"phone_pattern\": \"[0-9()+\\\\\\\\x20\\\\\\\\x2D]{10,22}\", \"phone_valid\": true, \"empty_form_valid\": false, \"form_valid\": true, \"whatsapp_message\": \"Здравствуйте! Хочу оставить заявку на сайте Servis-Remstroi.\\nУслуга: заливка фундаментов.\\nИмя: Финальный тест\\nТелефон: +7 (915) 222-33-44\\nТип основания: Монолитная плита\\nОписание задачи: Плита под дом 9 на 11 метров\\nРегион: Москва и Московская область\", \"shine\": {\"content\": \"normal\", \"duration\": \"3.2s\", \"name\": \"sfOrderShine\"}, \"blocks\": {\"banner\": true, \"callback\": 8, \"estimate\": true, \"gallery\": 9, \"split\": 2}, \"viewports\": [{\"client\": 360, \"overflow\": false, \"scroll\": 360, \"width\": 360}, {\"client\": 390, \"overflow\": false, \"scroll\": 390, \"width\": 390}, {\"client\": 420, \"overflow\": false, \"scroll\": 420, \"width\": 420}, {\"client\": 768, \"overflow\": false, \"scroll\": 768, \"width\": 768}, {\"client\": 805, \"overflow\": false, \"scroll\": 805, \"width\": 820}, {\"client\": 1009, \"overflow\": false, \"scroll\": 1009, \"width\": 1024}], \"console_errors\": [\"rendering 2 Pattern attribute value [0-9()+\\\\\\\\x20\\\\\\\\x2D]{10,22} is not a valid regular expression: Uncaught SyntaxError: Failed to execute 'checkValidity' on 'HTMLInputElement': Invalid regular expression: /[0-9()+\\\\\\\\x20\\\\\\\\x2D]{10,22}/v: Invalid character in character class\"], \"checks\": {\"all_13_local_photos_loaded\": true, \"phone_pattern_valid\": true, \"empty_form_rejected\": true, \"form_submission_valid\": true, \"whatsapp_target_generated\": true, \"message_includes_fields\": true, \"shine_runs\": true, \"inline_photo_sections\": true, \"gallery_preserved\": true, \"other_callback_actions_preserved\": true, \"no_mobile_overflow\": true, \"no_js_errors\": false}}\r\n",
+    "stderr": "",
+    "duration_sec": 17.259,
+    "files": [],
+    "files_skipped": [],
+    "job": "1ae0fd34aa5c40ca8f95fb48405e8a5f"
+  }
+}

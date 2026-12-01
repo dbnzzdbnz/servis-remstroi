@@ -1,0 +1,9 @@
+{
+  "job_id": "qa_zalivka_live_markup_20261201",
+  "stream_id": "stream_22036b923f",
+  "status": "failed",
+  "source_sha": "33dadd23cc87ca9cc2411e6640c4f648544d73a3",
+  "result_path": "results/qa_zalivka_live_markup_20261201.json",
+  "output_files": 0,
+  "finished_at": "2026-12-01T16:45:16Z"
+}

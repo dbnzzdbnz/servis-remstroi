@@ -1,0 +1,27 @@
+{
+  "schema": "chat-cloud-result/v2",
+  "job_id": "phpmig_recheck_20261201_1716",
+  "stream_id": "stream_22036b923f",
+  "stream_name": "ОТ ФУНДАМЕНТА ДА КРОВЛИ",
+  "repository": "dbnzzdbnz/servis-remstroi",
+  "branch": "main",
+  "status": "completed",
+  "local_sandbox_job_id": "69d4d9881ef84cbeae90137034da725e",
+  "duration_seconds": 6.326,
+  "started_at": "2026-12-01T14:15:01Z",
+  "finished_at": "2026-12-01T14:15:01Z",
+  "source_sha": "0462950fa6c907e58c7ca4f7e5704463b90a92bf",
+  "input_files": [],
+  "output_files": [],
+  "output_warnings": [],
+  "report": {
+    "status": "ok",
+    "exit_code": 0,
+    "stdout": "{\"index.html\": {\"stat\": {\"path\": \"index.html\", \"type\": \"file\", \"size\": 219916, \"modified\": 1796129531, \"permissions\": \"644\"}, \"sha256\": \"56d9e40cad275c47cf9cc8079e97306b3e30069eaa934dc73bc70675589e61fa\", \"bytes\": 219916}, \"cloud-agent/updater.php\": {\"stat\": {\"path\": \"cloud-agent/updater.php\", \"type\": \"file\", \"size\": 53165, \"modified\": 1796038640, \"permissions\": \"600\"}, \"sha256\": \"0fe9759fe40dfe57dfebd0ea4255ed4a5f91e20156e369db800ead1b723c5ffa\", \"bytes\": 53165}, \"config/.htaccess\": {\"stat\": {\"path\": \"config/.htaccess\", \"type\": \"file\", \"size\": 208, \"modified\": 1796039480, \"permissions\": \"644\"}, \"sha256\": \"b69da8ea9449e8e33dc0411b61a3d4e8a87b6728479de6aca3aaf4c89bfb7717\", \"bytes\": 208}, \".htaccess\": {\"error\": \"SbxFileNotFoundError('Запрошенный файл или путь не найден.')\"}, \"index.php\": {\"error\": \"SbxFileNotFoundError('Запрошенный файл или путь не найден.')\"}}\r\n",
+    "stderr": "",
+    "duration_sec": 3.711,
+    "files": [],
+    "files_skipped": [],
+    "job": "69d4d9881ef84cbeae90137034da725e"
+  }
+}

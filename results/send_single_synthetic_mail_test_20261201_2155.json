@@ -1,0 +1,27 @@
+{
+  "schema": "chat-cloud-result/v2",
+  "job_id": "send_single_synthetic_mail_test_20261201_2155",
+  "stream_id": "stream_22036b923f",
+  "stream_name": "ОТ ФУНДАМЕНТА ДА КРОВЛИ",
+  "repository": "dbnzzdbnz/servis-remstroi",
+  "branch": "main",
+  "status": "completed",
+  "local_sandbox_job_id": "f203bff8492b46c181153ac176390ca1",
+  "duration_seconds": 2.95,
+  "started_at": "2026-12-01T18:10:08Z",
+  "finished_at": "2026-12-01T18:10:08Z",
+  "source_sha": "7fbeca02d4e5a5baf768edfac11704c59ef49372",
+  "input_files": [],
+  "output_files": [],
+  "output_warnings": [],
+  "report": {
+    "status": "ok",
+    "exit_code": 0,
+    "stdout": "{\"synthetic_delivery_test\": {\"status\": 503, \"location\": \"\", \"content_type\": \"text/html; charset=UTF-8\", \"bytes\": 185905, \"has_mail_failure\": true, \"has_php_fatal\": false}, \"expected_recipients\": [\"alex_stroy2015@mail.ru\", \"5954399@mail.ru\"], \"note\": \"If HTTP 303 Location /spasibo/, mail() accepted the multipart email for transfer; inbox delivery must be confirmed by checking both inboxes/spam.\"}\r\n",
+    "stderr": "",
+    "duration_sec": 1.077,
+    "files": [],
+    "files_skipped": [],
+    "job": "f203bff8492b46c181153ac176390ca1"
+  }
+}

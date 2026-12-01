@@ -1,0 +1,27 @@
+{
+  "schema": "chat-cloud-result/v2",
+  "job_id": "da8c5f1e7b3a4c209d6e1f8a5b7c3d90",
+  "stream_id": "stream_22036b923f",
+  "stream_name": "ОТ ФУНДАМЕНТА ДА КРОВЛИ",
+  "repository": "dbnzzdbnz/servis-remstroi",
+  "branch": "main",
+  "status": "completed",
+  "local_sandbox_job_id": "d0202533f58149ea9ff30a71dac04095",
+  "duration_seconds": 3.421,
+  "started_at": "2026-12-01T07:33:07Z",
+  "finished_at": "2026-12-01T07:33:07Z",
+  "source_sha": "aed531f024cf7a431a15232d492d93cd4ef90da5",
+  "input_files": [],
+  "output_files": [],
+  "output_warnings": [],
+  "report": {
+    "status": "ok",
+    "exit_code": 0,
+    "stdout": "{\"checks\": [{\"path\": \"C:\\\\Users\\\\dbnzd\\\\OneDrive\\\\Рабочий стол\\\\CloudAgent_4\\\\jobs\\\\streams\\\\stream_22036b923f\\\\f18b6d2a4c9e4370a5d1f6b8c2e9a30\", \"exists\": false, \"is_dir\": false}, {\"path\": \"C:\\\\Users\\\\dbnzd\\\\OneDrive\\\\Рабочий стол\\\\CloudAgent_4\\\\jobs\\\\retry_cache\", \"exists\": true, \"is_dir\": true, \"children\": [{\"name\": \"stream_22036b923f\", \"dir\": true, \"size\": null}, {\"name\": \"stream_468fdf6b1c\", \"dir\": true, \"size\": null}, {\"name\": \"stream_4745c91c9e\", \"dir\": true, \"size\": null}, {\"name\": \"stream_48ca44e0fa\", \"dir\": true, \"size\": null}, {\"name\": \"stream_4aca60790e\", \"dir\": true, \"size\": null}, {\"name\": \"stream_6614a4387f\", \"dir\": true, \"size\": null}, {\"name\": \"stream_9852dc2e7b\", \"dir\": true, \"size\": null}, {\"name\": \"stream_c05d511cf8\", \"dir\": true, \"size\": null}]}, {\"path\": \"C:\\\\Users\\\\dbnzd\\\\OneDrive\\\\Рабочий стол\\\\CloudAgent_4\\\\jobs\\\\streams\\\\stream_22036b923f\\\\f18b6d2a4c9e4370a5d1f6b8c2e9a30\\\\output\", \"exists\": false, \"is_dir\": false}, {\"path\": \"C:\\\\Users\\\\dbnzd\\\\OneDrive\\\\Рабочий стол\\\\CloudAgent_4\\\\jobs\\\\streams\\\\stream_22036b923f\\\\f18b6d2a4c9e4370a5d1f6b8c2e9a30\", \"exists\": false, \"is_dir\": false}], \"images\": [{\"under\": \"C:\\\\Users\\\\dbnzd\\\\OneDrive\\\\Рабочий стол\\\\CloudAgent_4\\\\jobs\\\\retry_cache\", \"hits\": []}, {\"under\": \"C:\\\\Users\\\\dbnzd\\\\OneDrive\\\\Рабочий стол\\\\CloudAgent_4\\\\jobs\\\\streams\\\\stream_22036b923f\", \"hits\": []}]}\r\n",
+    "stderr": "",
+    "duration_sec": 0.711,
+    "files": [],
+    "files_skipped": [],
+    "job": "d0202533f58149ea9ff30a71dac04095"
+  }
+}

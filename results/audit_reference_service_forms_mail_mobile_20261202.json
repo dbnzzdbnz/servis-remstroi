@@ -1,0 +1,27 @@
+{
+  "schema": "chat-cloud-result/v2",
+  "job_id": "audit_reference_service_forms_mail_mobile_20261202",
+  "stream_id": "stream_22036b923f",
+  "stream_name": "ОТ ФУНДАМЕНТА ДА КРОВЛИ",
+  "repository": "dbnzzdbnz/servis-remstroi",
+  "branch": "main",
+  "status": "failed",
+  "local_sandbox_job_id": "751ca81ac7034293ab42916fc8ac6100",
+  "duration_seconds": 3.787,
+  "started_at": "2026-12-01T17:22:08Z",
+  "finished_at": "2026-12-01T17:22:08Z",
+  "source_sha": "8c2b04ef644a7d584ff62a69a615d44e3822112f",
+  "input_files": [],
+  "output_files": [],
+  "output_warnings": [],
+  "report": {
+    "status": "error",
+    "exit_code": 1,
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\r\n  File \"C:\\Users\\dbnzd\\AppData\\Local\\Temp\\sandbox_tgfp_iz8\\task.py\", line 20, in <module>\r\n    inventory=api.walk_all(path='',limit=700,include_hidden=True)\r\n  File \"C:\\Users\\dbnzd\\OneDrive\\Рабочий стол\\CloudAgent_4\\sandbox\\sbx.py\", line 323, in walk_all\r\n    first = self._data(self._call({\r\n        \"op\": \"walk\", \"path\": normalized, \"limit\": int(limit), \"cursor\": 0,\r\n        \"max_depth\": int(max_depth), \"max_entries\": int(max_entries),\r\n        \"include_hidden\": bool(include_hidden),\r\n    }))\r\n  File \"C:\\Users\\dbnzd\\OneDrive\\Рабочий стол\\CloudAgent_4\\sandbox\\sbx.py\", line 300, in _data\r\n    raise SbxError(message)\r\nsbx.SbxError: Файловая операция отклонена. Проверьте путь, права доступа и защиту секретных файлов.\r\n",
+    "duration_sec": 1.176,
+    "files": [],
+    "files_skipped": [],
+    "job": "751ca81ac7034293ab42916fc8ac6100"
+  }
+}

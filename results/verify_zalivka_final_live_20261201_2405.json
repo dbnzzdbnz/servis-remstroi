@@ -1,0 +1,27 @@
+{
+  "schema": "chat-cloud-result/v2",
+  "job_id": "verify_zalivka_final_live_20261201_2405",
+  "stream_id": "stream_22036b923f",
+  "stream_name": "ОТ ФУНДАМЕНТА ДА КРОВЛИ",
+  "repository": "dbnzzdbnz/servis-remstroi",
+  "branch": "main",
+  "status": "completed",
+  "local_sandbox_job_id": "c3158c448342480b8cc46c27527fc53b",
+  "duration_seconds": 8.835,
+  "started_at": "2026-12-01T16:27:46Z",
+  "finished_at": "2026-12-01T16:27:46Z",
+  "source_sha": "41c3271f97b6d5e7e1f6e1500c34fcb3b85431d8",
+  "input_files": [],
+  "output_files": [],
+  "output_warnings": [],
+  "report": {
+    "status": "ok",
+    "exit_code": 0,
+    "stdout": "{\"status\": 200, \"html_bytes\": 253699, \"title\": \"Заливка фундаментов в Москве и области — Servis-Remstroi\", \"page_sha256\": \"e1bd40b9abc35dd2dfe96f4475c0909c5e09f3b277c1ec8fa6332d69d46eaa0d\", \"phone_input\": \"<input type=\\\"tel\\\" name=\\\"phone\\\" autocomplete=\\\"tel\\\" inputmode=\\\"tel\\\" placeholder=\\\"+7 (___) ___-__-__\\\" maxlength=\\\"22\\\" required>\", \"digit_filter_present\": true, \"phone_pattern\": null, \"sections\": {\"photo_splits\": 2, \"photo_banner\": true, \"estimate_photo\": true, \"gallery_cards\": 9, \"order_form\": true, \"shine\": false}, \"assets\": [{\"url\": \"/assets/images/fundament/zalivka-gallery/foundation_formwork.jpg\", \"status\": 206, \"type\": \"image/jpeg\"}, {\"url\": \"/assets/images/fundament/zalivka-gallery/slab_rebar.jpg\", \"status\": 206, \"type\": \"image/jpeg\"}, {\"url\": \"/assets/images/fundament/zalivka-gallery/pouring_concrete.jpg\", \"status\": 206, \"type\": \"image/jpeg\"}, {\"url\": \"/assets/images/fundament/zalivka-gallery/strip_finished.jpg\", \"status\": 206, \"type\": \"image/jpeg\"}, {\"url\": \"/assets/images/fundament/zalivka-gallery/slab_rebar.jpg\", \"status\": 206, \"type\": \"image/jpeg\"}, {\"url\": \"/assets/images/fundament/zalivka-gallery/foundation_formwork.jpg\", \"status\": 206, \"type\": \"image/jpeg\"}, {\"url\": \"/assets/images/fundament/zalivka-gallery/pouring_concrete.jpg\", \"status\": 206, \"type\": \"image/jpeg\"}, {\"url\": \"/assets/images/fundament/zalivka-gallery/insulated_strip.png\", \"status\": 206, \"type\": \"image/png\"}, {\"url\": \"/assets/images/fundament/zalivka-gallery/fresh_belt.png\", \"status\": 206, \"type\": \"image/png\"}, {\"url\": \"/assets/images/fundament/zalivka-gallery/slab_poured.png\", \"status\": 206, \"type\": \"image/png\"}, {\"url\": \"/assets/images/fundament/zalivka-gallery/worker_rebar.png\", \"status\": 206, \"type\": \"image/png\"}, {\"url\": \"/assets/images/fundament/zalivka-gallery/slab_edge.png\", \"status\": 206, \"type\": \"image/png\"}, {\"url\": \"/assets/images/fundament/zalivka-gallery/slab_poured.png\", \"status\": 206, \"type\": \"image/png\"}], \"assets_ok\": true}\r\n",
+    "stderr": "",
+    "duration_sec": 5.306,
+    "files": [],
+    "files_skipped": [],
+    "job": "c3158c448342480b8cc46c27527fc53b"
+  }
+}

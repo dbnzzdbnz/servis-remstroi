@@ -1,0 +1,27 @@
+{
+  "schema": "chat-cloud-result/v2",
+  "job_id": "phpmig_apply_20261201_1718",
+  "stream_id": "stream_22036b923f",
+  "stream_name": "ОТ ФУНДАМЕНТА ДА КРОВЛИ",
+  "repository": "dbnzzdbnz/servis-remstroi",
+  "branch": "main",
+  "status": "failed",
+  "local_sandbox_job_id": "2e9796155f624aa0bb7b72bd4ae2822b",
+  "duration_seconds": 5.619,
+  "started_at": "2026-12-01T14:16:34Z",
+  "finished_at": "2026-12-01T14:16:34Z",
+  "source_sha": "59579bc592dc651325f089e90c691105352c5759",
+  "input_files": [],
+  "output_files": [],
+  "output_warnings": [],
+  "report": {
+    "status": "error",
+    "exit_code": 1,
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\r\n  File \"C:\\Users\\dbnzd\\AppData\\Local\\Temp\\sandbox_4vveybiv\\task.py\", line 62, in <module>\r\n    raise RuntimeError(\"Защитная остановка: изменился \" + p + \"; актуальный SHA256=\" + str(actual.get(p)))\r\nRuntimeError: Защитная остановка: изменился config/.htaccess; актуальный SHA256=b69da8ea9449e8e33dc0411b61a3d4e8a87b6728479de6aca3aaf4c89bfb7717\r\n",
+    "duration_sec": 2.937,
+    "files": [],
+    "files_skipped": [],
+    "job": "2e9796155f624aa0bb7b72bd4ae2822b"
+  }
+}

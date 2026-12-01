@@ -1,0 +1,11 @@
+{
+  "job_id": "debug_zalivka_pointer_events_20261201",
+  "status": "running",
+  "started_at": "2026-12-01T16:50:22Z",
+  "source_repository": "dbnzzdbnz/servis-remstroi",
+  "source_branch": "main",
+  "source_sha": "d6dc601317176d15cb5fec3fb85ce0edb65efec9",
+  "stream_id": "stream_22036b923f",
+  "worker_session_id": "8eb17fdf83aa4338835db0d9ec24c0a4",
+  "claim_id": "923639093ab54cd3827c121f06246870"
+}

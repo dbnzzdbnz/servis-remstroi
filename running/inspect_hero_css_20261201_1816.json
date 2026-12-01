@@ -1,0 +1,11 @@
+{
+  "job_id": "inspect_hero_css_20261201_1816",
+  "status": "running",
+  "started_at": "2026-12-01T14:43:18Z",
+  "source_repository": "dbnzzdbnz/servis-remstroi",
+  "source_branch": "main",
+  "source_sha": "2f1ef8e01b65c99e1cb466c9a2ef535affc735bc",
+  "stream_id": "stream_22036b923f",
+  "worker_session_id": "8eb17fdf83aa4338835db0d9ec24c0a4",
+  "claim_id": "3d17987995f8444b9a93c860dffa52e5"
+}

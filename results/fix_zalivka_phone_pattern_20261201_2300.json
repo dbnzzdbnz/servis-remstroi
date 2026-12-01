@@ -1,0 +1,27 @@
+{
+  "schema": "chat-cloud-result/v2",
+  "job_id": "fix_zalivka_phone_pattern_20261201_2300",
+  "stream_id": "stream_22036b923f",
+  "stream_name": "ОТ ФУНДАМЕНТА ДА КРОВЛИ",
+  "repository": "dbnzzdbnz/servis-remstroi",
+  "branch": "main",
+  "status": "completed",
+  "local_sandbox_job_id": "52970abcfb6741d7889c6f30d3181fdc",
+  "duration_seconds": 7.14,
+  "started_at": "2026-12-01T16:21:23Z",
+  "finished_at": "2026-12-01T16:21:23Z",
+  "source_sha": "59fea34f61f7f816b532b16880375bb45b426a1a",
+  "input_files": [],
+  "output_files": [],
+  "output_warnings": [],
+  "report": {
+    "status": "ok",
+    "exit_code": 0,
+    "stdout": "{\"status\": \"ok\", \"before_sha256\": \"75530c3c13a535fafeaf41545aaf8bd30bc8910bcfa7fbe7fbfb41d5c07f4476\", \"after_sha256\": \"d0e48738c881ecbb2a794001d6f6873792e2d4227a1b519e7ba729e84301cf74\", \"write\": \"{'upload_id': '81228cbd5440cb5c0dfba653c7128cb6', 'path': 'pages/service-zalivka-fundamentov.php', 'bytes': 55740, 'sha256': 'd0e48738c881ecbb2a794001d6f6873792e2d4227a1b519e7ba729e84301cf74', 'backup': {'schema': 'cloud-agent-site-file-backup/v1', 'remote_path': 'pages/service-zalivka-fundamentov.php', 'backup_path': 'C:\\\\\\\\Users\\\\\\\\dbnzd\\\\\\\\OneDrive\\\\\\\\Рабочий стол\\\\\\\\CloudAgent_4\\\\\\\\backups\\\\\\\\site_files\\\\\\\\20261201T162121789347Z-9a84cb\\\\\\\\pages\\\\\\\\service-zalivka-fundamentov.php.bak', 'created_at': '2026-12-01T16:21:22.228484+00:00', 'size_bytes': 55732, 'sha256': '75530c3c13a535fafeaf41545aaf8bd30bc8910bcfa7fbe7fbfb41d5c07f4476'}, 'committed': True}\", \"pattern\": \"pattern=\\\"[0-9()+\\\\\\\\x20\\\\\\\\x2D]{10,22}\\\"\"}\r\n",
+    "stderr": "",
+    "duration_sec": 4.323,
+    "files": [],
+    "files_skipped": [],
+    "job": "52970abcfb6741d7889c6f30d3181fdc"
+  }
+}

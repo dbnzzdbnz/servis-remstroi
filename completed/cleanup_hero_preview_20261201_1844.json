@@ -1,0 +1,9 @@
+{
+  "job_id": "cleanup_hero_preview_20261201_1844",
+  "stream_id": "stream_22036b923f",
+  "status": "completed",
+  "source_sha": "0f149a70482d17fc35462db91d8028c3031fada3",
+  "result_path": "results/cleanup_hero_preview_20261201_1844.json",
+  "output_files": 0,
+  "finished_at": "2026-12-01T14:48:35Z"
+}

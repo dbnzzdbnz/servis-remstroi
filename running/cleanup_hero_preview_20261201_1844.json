@@ -1,0 +1,11 @@
+{
+  "job_id": "cleanup_hero_preview_20261201_1844",
+  "status": "running",
+  "started_at": "2026-12-01T14:48:24Z",
+  "source_repository": "dbnzzdbnz/servis-remstroi",
+  "source_branch": "main",
+  "source_sha": "0f149a70482d17fc35462db91d8028c3031fada3",
+  "stream_id": "stream_22036b923f",
+  "worker_session_id": "8eb17fdf83aa4338835db0d9ec24c0a4",
+  "claim_id": "8521561a8a794a3aa93ea9a669a4c9b8"
+}

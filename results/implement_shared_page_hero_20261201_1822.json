@@ -1,0 +1,27 @@
+{
+  "schema": "chat-cloud-result/v2",
+  "job_id": "implement_shared_page_hero_20261201_1822",
+  "stream_id": "stream_22036b923f",
+  "stream_name": "ОТ ФУНДАМЕНТА ДА КРОВЛИ",
+  "repository": "dbnzzdbnz/servis-remstroi",
+  "branch": "main",
+  "status": "completed",
+  "local_sandbox_job_id": "c1be146d0fdc4296bd05aab929f66f25",
+  "duration_seconds": 10.476,
+  "started_at": "2026-12-01T14:45:37Z",
+  "finished_at": "2026-12-01T14:45:37Z",
+  "source_sha": "9ed9b9bca9a7e2e1c0ad1f66712d0bead142b065",
+  "input_files": [],
+  "output_files": [],
+  "output_warnings": [],
+  "report": {
+    "status": "ok",
+    "exit_code": 0,
+    "stdout": "{\"phase\": \"shared_inner_page_hero\", \"component\": {\"bytes\": 3794, \"sha256\": \"4536061cf6b5425607272db3a1dab411bdc5e0893662d8ec3881f8e23e762164\", \"path\": \"includes/page-hero.php\"}, \"styles\": {\"bytes\": 4419, \"sha256\": \"412ca1a04fbd305ef944df89b2660b56c2b0799552533e1788dcc75d0d985a82\", \"head_before_sha256\": \"616d801d0b665ab05dd4ed0789ac34b0e704b2775d056a0c376ee0e310b0b2ce\", \"head_after_sha256\": \"0e7318350ff1160296a937e3ac9239cfb5b9cf041232e8b96517e6b32652cf2e\", \"write\": {\"upload_id\": \"1e4069960f9e38e405310a530db45447\", \"path\": \"includes/head.php\", \"bytes\": 112465, \"sha256\": \"0e7318350ff1160296a937e3ac9239cfb5b9cf041232e8b96517e6b32652cf2e\", \"backup\": {\"schema\": \"cloud-agent-site-file-backup/v1\", \"remote_path\": \"includes/head.php\", \"backup_path\": \"C:\\\\Users\\\\dbnzd\\\\OneDrive\\\\Рабочий стол\\\\CloudAgent_4\\\\backups\\\\site_files\\\\20261201T144533670937Z-ce1283\\\\includes\\\\head.php.bak\", \"created_at\": \"2026-12-01T14:45:34.222960+00:00\", \"size_bytes\": 108045, \"sha256\": \"616d801d0b665ab05dd4ed0789ac34b0e704b2775d056a0c376ee0e310b0b2ce\"}, \"committed\": true}}, \"php_validation\": {\"php_cli\": \"not available; syntax checked by structural inspection only\"}, \"live\": {\"home_status\": 200, \"home_content_type\": \"text/html; charset=UTF-8\", \"partial_direct_status\": 403, \"updater_get_status\": 405, \"updater_post_without_key_status\": 403}, \"integrity\": {\"config_htaccess_unchanged\": true, \"updater_unchanged\": true, \"head_styles_marker_count\": 1}, \"usage_example\": \"$pageHeroTitle = 'Фундаментные работы'; $pageHeroBreadcrumbs = [['label' => 'Услуги', 'url' => '/uslugi/']]; require APP_ROOT . '/includes/page-hero.php';\", \"status\": \"ok\"}\r\n",
+    "stderr": "",
+    "duration_sec": 7.875,
+    "files": [],
+    "files_skipped": [],
+    "job": "c1be146d0fdc4296bd05aab929f66f25"
+  }
+}

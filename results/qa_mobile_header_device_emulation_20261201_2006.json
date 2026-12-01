@@ -1,0 +1,27 @@
+{
+  "schema": "chat-cloud-result/v2",
+  "job_id": "qa_mobile_header_device_emulation_20261201_2006",
+  "stream_id": "stream_22036b923f",
+  "stream_name": "ОТ ФУНДАМЕНТА ДА КРОВЛИ",
+  "repository": "dbnzzdbnz/servis-remstroi",
+  "branch": "main",
+  "status": "completed",
+  "local_sandbox_job_id": "3bd4eebd041c44d991379f5d7521b855",
+  "duration_seconds": 13.883,
+  "started_at": "2026-12-01T15:31:52Z",
+  "finished_at": "2026-12-01T15:31:52Z",
+  "source_sha": "6bdd5a1f1907f2b396412277675397b5728dc857",
+  "input_files": [],
+  "output_files": [],
+  "output_warnings": [],
+  "report": {
+    "status": "ok",
+    "exit_code": 0,
+    "stdout": "{\r\n  \"job_id\": \"qa_mobile_header_device_emulation_20261201_2006\",\r\n  \"status\": \"ok\",\r\n  \"checks\": {\r\n    \"requested_widths_applied\": true,\r\n    \"breadcrumbs_below_header\": true,\r\n    \"socials_hidden_at_360_390_420\": true,\r\n    \"socials_visible_above_420\": true,\r\n    \"phone_visible_all_widths\": true,\r\n    \"header_fits_at_phone_widths\": true,\r\n    \"drawer_max_white\": true\r\n  },\r\n  \"responsive_results\": [\r\n    {\r\n      \"breadcrumbs\": {\r\n        \"bottom\": 181,\r\n        \"height\": 39,\r\n        \"top\": 142\r\n      },\r\n      \"crumbBelowHeader\": true,\r\n      \"header\": {\r\n        \"bottom\": 92,\r\n        \"height\": 82,\r\n        \"top\": 10\r\n      },\r\n      \"headerFits\": true,\r\n      \"pageHorizontalOverflow\": false,\r\n      \"phoneDisplay\": \"flex\",\r\n      \"socialDisplays\": [\r\n        \"none\",\r\n        \"none\"\r\n      ],\r\n      \"width\": 360,\r\n      \"status\": \"complete\"\r\n    },\r\n    {\r\n      \"breadcrumbs\": {\r\n        \"bottom\": 181,\r\n        \"height\": 39,\r\n        \"top\": 142\r\n      },\r\n      \"crumbBelowHeader\": true,\r\n      \"header\": {\r\n        \"bottom\": 92,\r\n        \"height\": 82,\r\n        \"top\": 10\r\n      },\r\n      \"headerFits\": true,\r\n      \"pageHorizontalOverflow\": false,\r\n      \"phoneDisplay\": \"flex\",\r\n      \"socialDisplays\": [\r\n        \"none\",\r\n        \"none\"\r\n      ],\r\n      \"width\": 390,\r\n      \"status\": \"complete\"\r\n    },\r\n    {\r\n      \"breadcrumbs\": {\r\n        \"bottom\": 181,\r\n        \"height\": 39,\r\n        \"top\": 142\r\n      },\r\n      \"crumbBelowHeader\": true,\r\n      \"header\": {\r\n        \"bottom\": 92,\r\n        \"height\": 82,\r\n        \"top\": 10\r\n      },\r\n      \"headerFits\": true,\r\n      \"pageHorizontalOverflow\": false,\r\n      \"phoneDisplay\": \"flex\",\r\n      \"socialDisplays\": [\r\n        \"none\",\r\n        \"none\"\r\n      ],\r\n      \"width\": 420,\r\n      \"status\": \"complete\"\r\n    },\r\n    {\r\n      \"breadcrumbs\": {\r\n        \"bottom\": 187,\r\n        \"height\": 39,\r\n        \"top\": 148\r\n      },\r\n      \"crumbBelowHeader\": true,\r\n      \"header\": {\r\n        \"bottom\": 92,\r\n        \"height\": 82,\r\n        \"top\": 10\r\n      },\r\n      \"headerFits\": true,\r\n      \"pageHorizontalOverflow\": false,\r\n      \"phoneDisplay\": \"flex\",\r\n      \"socialDisplays\": [\r\n        \"flex\",\r\n        \"flex\"\r\n      ],\r\n      \"width\": 421,\r\n      \"status\": \"complete\"\r\n    },\r\n    {\r\n      \"breadcrumbs\": {\r\n        \"bottom\": 183,\r\n        \"height\": 19,\r\n        \"top\": 164\r\n      },\r\n      \"crumbBelowHeader\": true,\r\n      \"header\": {\r\n        \"bottom\": 92,\r\n        \"height\": 82,\r\n        \"top\": 10\r\n      },\r\n      \"headerFits\": true,\r\n      \"pageHorizontalOverflow\": false,\r\n      \"phoneDisplay\": \"flex\",\r\n      \"socialDisplays\": [\r\n        \"flex\",\r\n        \"flex\"\r\n      ],\r\n      \"width\": 768,\r\n      \"status\": \"complete\"\r\n    },\r\n    {\r\n      \"breadcrumbs\": {\r\n        \"bottom\": 183,\r\n        \"height\": 19,\r\n        \"top\": 164\r\n      },\r\n      \"crumbBelowHeader\": true,\r\n      \"header\": {\r\n        \"bottom\": 118,\r\n        \"height\": 104,\r\n        \"top\": 14\r\n      },\r\n      \"headerFits\": false,\r\n      \"pageHorizontalOverflow\": true,\r\n      \"phoneDisplay\": \"flex\",\r\n      \"socialDisplays\": [\r\n        \"flex\",\r\n        \"flex\"\r\n      ],\r\n      \"width\": 1365,\r\n      \"status\": \"complete\"\r\n    }\r\n  ],\r\n  \"browser_error\": null,\r\n  \"drawer_max\": {\r\n    \"background\": \"rgb(255, 255, 255)\",\r\n    \"display\": \"flex\"\r\n  }\r\n}\r\n",
+    "stderr": "",
+    "duration_sec": 11.398,
+    "files": [],
+    "files_skipped": [],
+    "job": "3bd4eebd041c44d991379f5d7521b855"
+  }
+}

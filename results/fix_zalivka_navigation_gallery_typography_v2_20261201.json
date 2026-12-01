@@ -1,0 +1,27 @@
+{
+  "schema": "chat-cloud-result/v2",
+  "job_id": "fix_zalivka_navigation_gallery_typography_v2_20261201",
+  "stream_id": "stream_22036b923f",
+  "stream_name": "ОТ ФУНДАМЕНТА ДА КРОВЛИ",
+  "repository": "dbnzzdbnz/servis-remstroi",
+  "branch": "main",
+  "status": "completed",
+  "local_sandbox_job_id": "87bba442caac4580b63ea97b7d9b5717",
+  "duration_seconds": 8.621,
+  "started_at": "2026-12-01T16:44:24Z",
+  "finished_at": "2026-12-01T16:44:24Z",
+  "source_sha": "04c86946af88fbb563ea5a82da96e39bdbfa503a",
+  "input_files": [],
+  "output_files": [],
+  "output_warnings": [],
+  "report": {
+    "status": "ok",
+    "exit_code": 0,
+    "stdout": "{\"status\": \"ok\", \"before\": {\"page\": \"e1bd40b9abc35dd2dfe96f4475c0909c5e09f3b277c1ec8fa6332d69d46eaa0d\", \"css\": \"f1ca2592fb71eb5393b35dfa24056a9ae4406b8cd5cba808bccb555df085bb20\"}, \"after\": {\"page_sha256\": \"9f03bba9b7592b49a6b5521177256be993b0ce76c51cf2a520f8394b38896930\", \"page_bytes\": 60944, \"css_sha256\": \"dd4c085c0f1f3f1186e6052c7f8cd287a0a2355e9fe7e26cf84c67cdc02ed018\", \"css_bytes\": 40225}, \"writes\": {\"page\": \"{'upload_id': 'd6791e9d04387c9775c42ffdef44eaa2', 'path': 'pages/service-zalivka-fundamentov.php', 'bytes': 60944, 'sha256': '9f03bba9b7592b49a6b5521177256be993b0ce76c51cf2a520f8394b38896930', 'backup': {'schema': 'cloud-agent-site-file-backup/v1', 'remote_path': 'pages/service-zalivka-fundamentov.php', 'backup_path': 'C:\\\\\\\\Users\\\\\\\\dbnzd\\\\\\\\OneDrive\\\\\\\\Рабочий стол\\\\\\\\CloudAgent_4\\\\\\\\backups\\\\\\\\site_files\\\\\\\\20261201T164420137131Z-67ba88\\\\\\\\pages\\\\\\\\service-zalivka-fundamentov.php.bak', 'created_at': '2026-12-01T16:44:20.743805+00:00', 'size_bytes': 56363, 'sha256': 'e1bd40b9abc35dd2dfe96f4475c0909c5e09f3b277c1ec8fa6332d69d46eaa0d'}, 'committed': True}\", \"css\": \"{'upload_id': 'eff51d85bde7f32255e75c42d79507be', 'path': 'assets/css/service-zalivka-fundamentov.css', 'bytes': 40225, 'sha256': 'dd4c085c0f1f3f1186e6052c7f8cd287a0a2355e9fe7e26cf84c67cdc02ed018', 'backup': {'schema': 'cloud-agent-site-file-backup/v1', 'remote_path': 'assets/css/service-zalivka-fundamentov.css', 'backup_path': 'C:\\\\\\\\Users\\\\\\\\dbnzd\\\\\\\\OneDrive\\\\\\\\Рабочий стол\\\\\\\\CloudAgent_4\\\\\\\\backups\\\\\\\\site_files\\\\\\\\20261201T164421629209Z-de86ee\\\\\\\\assets\\\\\\\\css\\\\\\\\service-zalivka-fundamentov.css.bak', 'created_at': '2026-12-01T16:44:22.053782+00:00', 'size_bytes': 36509, 'sha256': 'f1ca2592fb71eb5393b35dfa24056a9ae4406b8cd5cba808bccb555df085bb20'}, 'committed': True}\"}, \"checks\": {\"current_path_anchors\": 7, \"form_position\": \"third section after intro and advantages\", \"bottom_links_remain_at_bottom\": true, \"gallery_mouse_touch_drag\": true, \"modal_close_svg\": true, \"zoom_and_faq_icons_svg\": true, \"arrow_and_check_glyphs_replaced\": true, \"svg_balanced\": true, \"nav_hover_shadow_disabled\": true, \"nav_hover_color_and_shine\": true, \"body_copy_increased\": true, \"headings_untouched\": true}}\r\n",
+    "stderr": "",
+    "duration_sec": 5.898,
+    "files": [],
+    "files_skipped": [],
+    "job": "87bba442caac4580b63ea97b7d9b5717"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "schema": "chat-cloud-result/v2",
+  "job_id": "9e5a1c7d3b6f4a20b8c2d9e1f5a73460",
+  "stream_id": "stream_22036b923f",
+  "stream_name": "ОТ ФУНДАМЕНТА ДА КРОВЛИ",
+  "repository": "dbnzzdbnz/servis-remstroi",
+  "branch": "main",
+  "status": "completed",
+  "local_sandbox_job_id": "d041304b4b8d40d097b0d8bfb9526430",
+  "duration_seconds": 2.238,
+  "started_at": "2026-12-01T08:04:43Z",
+  "finished_at": "2026-12-01T08:04:43Z",
+  "source_sha": "453ebe0984852c28fddb1ec1d0bb6f24b47cb5c2",
+  "input_files": [],
+  "output_files": [],
+  "output_warnings": [],
+  "report": {
+    "status": "ok",
+    "exit_code": 0,
+    "stdout": "{\"sbx_public\": [\"BASE\", \"MAX_TEXT\", \"SbxError\", \"SbxFileNotFoundError\", \"base64\", \"files\", \"files_v2\", \"http\", \"json\", \"list_local_file_backups\", \"os\", \"pathlib\", \"php\", \"restore_local_file_backup\", \"screenshot\", \"site\", \"time\", \"urllib\", \"write_local_file\"], \"http\": {\"type\": \"<class 'function'>\", \"methods\": []}, \"files\": {\"type\": \"<class 'sbx._SiteFiles'>\", \"methods\": [\"copy\", \"delete\", \"list\", \"mkdir\", \"move\", \"ping\", \"read_bytes\", \"read_text\", \"rmdir\", \"stat\", \"write\"], \"stat_signature\": \"(path)\"}, \"files_v2\": {\"type\": \"<class 'sbx._SiteFilesV2'>\", \"methods\": [\"backup_list\", \"backup_restore\", \"capabilities\", \"db_backup_delete\", \"db_backup_list\", \"db_backup_restore\", \"db_backup_restore_group\", \"db_execute\", \"db_export_create\", \"db_export_to_file\", \"db_ping\", \"db_query\", \"db_schema\", \"exists\", \"hash\", \"list_all\", \"read_to_file\", \"restore_site_file_backup\", \"site_file_backups\", \"stat\", \"upload_abort\", \"upload_status\", \"walk_all\", \"write_file\", \"zip_create\", \"zip_extract\", \"zip_list\", \"zip_test\"], \"stat_signature\": \"(path)\", \"exists_signature\": \"(path)\", \"capabilities_signature\": \"()\"}}\r\n",
+    "stderr": "",
+    "duration_sec": 0.483,
+    "files": [],
+    "files_skipped": [],
+    "job": "d041304b4b8d40d097b0d8bfb9526430"
+  }
+}

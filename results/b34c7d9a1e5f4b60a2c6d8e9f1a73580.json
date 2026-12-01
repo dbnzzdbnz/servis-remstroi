@@ -1,0 +1,27 @@
+{
+  "schema": "chat-cloud-result/v2",
+  "job_id": "b34c7d9a1e5f4b60a2c6d8e9f1a73580",
+  "stream_id": "stream_22036b923f",
+  "stream_name": "ОТ ФУНДАМЕНТА ДА КРОВЛИ",
+  "repository": "dbnzzdbnz/servis-remstroi",
+  "branch": "main",
+  "status": "completed",
+  "local_sandbox_job_id": "21c2ad2a4b114a65bdb677105096778a",
+  "duration_seconds": 3.029,
+  "started_at": "2026-12-01T07:33:59Z",
+  "finished_at": "2026-12-01T07:33:59Z",
+  "source_sha": "edc3e20d188409516d242b7f2013bbf76c6934d3",
+  "input_files": [],
+  "output_files": [],
+  "output_warnings": [],
+  "report": {
+    "status": "ok",
+    "exit_code": 0,
+    "stdout": "{\"base\": \"C:\\\\Users\\\\dbnzd\\\\OneDrive\\\\Рабочий стол\\\\CloudAgent_4\\\\jobs\\\\retry_cache\\\\stream_22036b923f\", \"exists\": true, \"items\": [{\"path\": \"C:\\\\Users\\\\dbnzd\\\\OneDrive\\\\Рабочий стол\\\\CloudAgent_4\\\\jobs\\\\retry_cache\\\\stream_22036b923f\\\\27b9d3e6f4a14850b2c7e9f1d5a63480.json\", \"size\": 2782}, {\"path\": \"C:\\\\Users\\\\dbnzd\\\\OneDrive\\\\Рабочий стол\\\\CloudAgent_4\\\\jobs\\\\retry_cache\\\\stream_22036b923f\\\\9b7e3c1a4d5f42a0b8c6e1f9d3a72584.json\", \"size\": 18642}, {\"path\": \"C:\\\\Users\\\\dbnzd\\\\OneDrive\\\\Рабочий стол\\\\CloudAgent_4\\\\jobs\\\\retry_cache\\\\stream_22036b923f\\\\9c3e7a1b5d8f4260a4c6e9f2b1d73580.json\", \"size\": 24942}, {\"path\": \"C:\\\\Users\\\\dbnzd\\\\OneDrive\\\\Рабочий стол\\\\CloudAgent_4\\\\jobs\\\\retry_cache\\\\stream_22036b923f\\\\a1e5c7f9b3d24680a4c6e8f1b5d73920.json\", \"size\": 8073}, {\"path\": \"C:\\\\Users\\\\dbnzd\\\\OneDrive\\\\Рабочий стол\\\\CloudAgent_4\\\\jobs\\\\retry_cache\\\\stream_22036b923f\\\\a4b8c2d6e0f14a7c9b3d5e8f1a2c6d70.json\", \"size\": 26033}, {\"path\": \"C:\\\\Users\\\\dbnzd\\\\OneDrive\\\\Рабочий стол\\\\CloudAgent_4\\\\jobs\\\\retry_cache\\\\stream_22036b923f\\\\b34c7d9a1e5f4b60a2c6d8e9f1a73580.json\", \"size\": 1107}, {\"path\": \"C:\\\\Users\\\\dbnzd\\\\OneDrive\\\\Рабочий стол\\\\CloudAgent_4\\\\jobs\\\\retry_cache\\\\stream_22036b923f\\\\c1d9e7a5b3f24680a4c6e8f2b1d73594.json\", \"size\": 2348}, {\"path\": \"C:\\\\Users\\\\dbnzd\\\\OneDrive\\\\Рабочий стол\\\\CloudAgent_4\\\\jobs\\\\retry_cache\\\\stream_22036b923f\\\\e3a9d2c47f6e4a5b8c1d9e2f6a7b4031.json\", \"size\": 27099}, {\"path\": \"C:\\\\Users\\\\dbnzd\\\\OneDrive\\\\Рабочий стол\\\\CloudAgent_4\\\\jobs\\\\retry_cache\\\\stream_22036b923f\\\\f3e5a7c9b1d24680a4c6e8f2b1d73594.json\", \"size\": 3276}]}\r\n",
+    "stderr": "",
+    "duration_sec": 0.45,
+    "files": [],
+    "files_skipped": [],
+    "job": "21c2ad2a4b114a65bdb677105096778a"
+  }
+}

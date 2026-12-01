@@ -1,0 +1,27 @@
+{
+  "schema": "chat-cloud-result/v2",
+  "job_id": "inspect_cleanup_api_and_reverify_20261201_1840",
+  "stream_id": "stream_22036b923f",
+  "stream_name": "ОТ ФУНДАМЕНТА ДА КРОВЛИ",
+  "repository": "dbnzzdbnz/servis-remstroi",
+  "branch": "main",
+  "status": "completed",
+  "local_sandbox_job_id": "9a8b0a07d9cd42d1b07ae6a8cbe23f51",
+  "duration_seconds": 3.243,
+  "started_at": "2026-12-01T14:47:50Z",
+  "finished_at": "2026-12-01T14:47:50Z",
+  "source_sha": "9b5a65b3c9f53d71831003137def366350cfad7f",
+  "input_files": [],
+  "output_files": [],
+  "output_warnings": [],
+  "report": {
+    "status": "ok",
+    "exit_code": 0,
+    "stdout": "{\"api_type\": \"<class 'sbx._SiteFilesV2'>\", \"legacy_type\": \"<class 'sbx._SiteFiles'>\", \"api_methods\": [{\"name\": \"_call\", \"sig\": \"(payload)\"}, {\"name\": \"backup_list\", \"sig\": \"(limit=100, cursor=0)\"}, {\"name\": \"backup_restore\", \"sig\": \"(backup_id, destination, expected_target_sha256=None)\"}, {\"name\": \"capabilities\", \"sig\": \"()\"}, {\"name\": \"db_backup_delete\", \"sig\": \"(backup_id)\"}, {\"name\": \"db_backup_list\", \"sig\": \"(limit=50, cursor=0)\"}, {\"name\": \"db_backup_restore\", \"sig\": \"(backup_id)\"}, {\"name\": \"db_backup_restore_group\", \"sig\": \"(backup_ids)\"}, {\"name\": \"db_execute\", \"sig\": \"(statements, operation_id=None)\"}, {\"name\": \"db_export_create\", \"sig\": \"()\"}, {\"name\": \"db_export_to_file\", \"sig\": \"(destination, export_id=None)\"}, {\"name\": \"db_ping\", \"sig\": \"()\"}, {\"name\": \"db_query\", \"sig\": \"(sql, params=None, max_rows=100, offset=0, max_bytes=131072)\"}, {\"name\": \"db_schema\", \"sig\": \"(limit=100, cursor=0)\"}, {\"name\": \"exists\", \"sig\": \"(path)\"}, {\"name\": \"hash\", \"sig\": \"(path)\"}, {\"name\": \"list_all\", \"sig\": \"(path='', limit=1000)\"}, {\"name\": \"read_to_file\", \"sig\": \"(path, destination, chunk_size=1048576)\"}, {\"name\": \"restore_site_file_backup\", \"sig\": \"(backup_path, chunk_size=1048576)\"}, {\"name\": \"site_file_backups\", \"sig\": \"(limit=100)\"}, {\"name\": \"stat\", \"sig\": \"(path)\"}, {\"name\": \"upload_abort\", \"sig\": \"(upload_id)\"}, {\"name\": \"upload_status\", \"sig\": \"(upload_id)\"}, {\"name\": \"walk_all\", \"sig\": \"(path='', limit=500, max_depth=64, max_entries=500000, include_hidden=True)\"}, {\"name\": \"write_file\", \"sig\": \"(path, source, overwrite=False, upload_id=None, chunk_size=1048576)\"}, {\"name\": \"zip_create\", \"sig\": \"(path, destination, overwrite=False, include_hidden=True, exclude=None)\"}, {\"name\": \"zip_extract\", \"sig\": \"(path, destination, overwrite=False)\"}, {\"name\": \"zip_list\", \"sig\": \"(path, limit=500, cursor=0)\"}, {\"name\": \"zip_test\", \"sig\": \"(path)\"}], \"legacy_methods\": [{\"name\": \"_call\", \"sig\": \"(payload)\"}, {\"name\": \"_path\", \"sig\": \"(path, allow_root=False)\"}, {\"name\": \"copy\", \"sig\": \"(path, destination, create_parents=True)\"}, {\"name\": \"delete\", \"sig\": \"(path)\"}, {\"name\": \"list\", \"sig\": \"(path='', limit=200)\"}, {\"name\": \"mkdir\", \"sig\": \"(path, parents=True)\"}, {\"name\": \"move\", \"sig\": \"(path, destination, create_parents=True)\"}, {\"name\": \"ping\", \"sig\": \"()\"}, {\"name\": \"read_bytes\", \"sig\": \"(path, offset=0, limit=98304)\"}, {\"name\": \"read_text\", \"sig\": \"(path, offset=0, limit=98304, encoding='utf-8', errors='strict')\"}, {\"name\": \"rmdir\", \"sig\": \"(path)\"}, {\"name\": \"stat\", \"sig\": \"(path)\"}, {\"name\": \"write\", \"sig\": \"(path, content, create_parents=True)\"}], \"capabilities\": {\"handler_version\": \"2.4.1\", \"api_version\": 2, \"php_version\": \"8.5.13\", \"sapi\": \"apache2handler\", \"extensions\": {\"pdo_drivers\": [\"dblib\", \"firebird\", \"mysql\", \"odbc\", \"pgsql\", \"sqlite\"], \"zip\": true, \"curl\": true, \"mbstring\": true, \"mysqli\": true}, \"features\": {\"pagination\": true, \"recursive_inventory\": true, \"inventory_snapshots\": true, \"sha256\": true, \"resumable_upload\": true, \"backup_list_restore\": true, \"zip_create\": true, \"zip_list_test_extract\": true, \"database\": false, \"database_export\": false, \"database_table_backups\": false, \"database_write\": false, \"database_group_restore\": false, \"database_idempotency\": false}, \"limits\": {\"list_page_max\": 1000, \"walk_page_max\": 500, \"read_write_chunk_bytes\": 1048576, \"upload_chunk_bytes\": 1048576, \"walk_scan_max_entries\": 500000, \"upload_session_max_age_seconds\": 86400, \"inventory_snapshot_max_age_seconds\": 3600}}, \"preview_file_stat\": {\"path\": \"__page_hero_preview_qa_83f2.php\", \"type\": \"file\", \"size\": 39, \"modified\": 1796136425, \"permissions\": \"644\"}, \"preview_file_content\": \"<?php http_response_code(404); exit; ?>\", \"preview_http\": {\"status\": 404, \"body\": \"\"}, \"home_http\": {\"status\": 200, \"body\": \"<!doctype html>\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n<html lang=\\\"ru\\\"><head><meta charset=\\\"utf-8\\\">\\n<base href=\\\"/\\\"><meta name=\\\"viewport\\\" content=\\\"width=device-width, initial-scale=1\\\"><meta name=\\\"theme-color\\\" content=\\\"#245c12\\\"><meta name=\\\"description\\\" content=\\\"Ремонт и строительство деревянных домов: фундамент, реставрация срубов, утепление, кровля, террасы и навесы.\\\"><title>Servis-Remstroi — ремонт и строитель�\"}}\r\n",
+    "stderr": "",
+    "duration_sec": 1.451,
+    "files": [],
+    "files_skipped": [],
+    "job": "9a8b0a07d9cd42d1b07ae6a8cbe23f51"
+  }
+}

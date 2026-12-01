@@ -1,0 +1,27 @@
+{
+  "schema": "chat-cloud-result/v2",
+  "job_id": "inspect_current_form_validation_20261201_2340",
+  "stream_id": "stream_22036b923f",
+  "stream_name": "ОТ ФУНДАМЕНТА ДА КРОВЛИ",
+  "repository": "dbnzzdbnz/servis-remstroi",
+  "branch": "main",
+  "status": "completed",
+  "local_sandbox_job_id": "77dc0351bd34465c82120a36cb4dd229",
+  "duration_seconds": 11.152,
+  "started_at": "2026-12-01T16:25:47Z",
+  "finished_at": "2026-12-01T16:25:47Z",
+  "source_sha": "d86f02baaed4c9c1e4c793029c6711f57f17fd7b",
+  "input_files": [],
+  "output_files": [],
+  "output_warnings": [],
+  "report": {
+    "status": "ok",
+    "exit_code": 0,
+    "stdout": "{\"sha256\": \"1ff002d935e07ed288d134dbe720e5d3f7b6090d7be86291307f3778e7f3797d\", \"bytes\": 56310, \"php_phone_input\": \"<input type=\\\"tel\\\" name=\\\"phone\\\" autocomplete=\\\"tel\\\" inputmode=\\\"tel\\\" placeholder=\\\"+7 (___) ___-__-__\\\" maxlength=\\\"22\\\" required>\", \"php_phone_digits_line\": \"var phoneDigits=phoneInput ? phoneInput.value.replace(/\\\\\\\\D/g,'') : '';\\n    if(phoneInput && (phoneDigits.length < 10 || phoneDigits.length > 15)){\\n      phoneInput.setCustomValidity('Введите номер телефона с кодом страны или города.');\\n      phoneInput.reportValidity();\\n      return;\\n    }\\n    if(phoneInput) phoneInput.setCustomValidity('');\\n    \", \"dom_status\": 200, \"dom_phone_input\": \"<input type=\\\"tel\\\" name=\\\"phone\\\" autocomplete=\\\"tel\\\" inputmode=\\\"tel\\\" placeholder=\\\"+7 (___) ___-__-__\\\" maxlength=\\\"22\\\" required>\", \"dom_phone_digits_script\": \"var phoneDigits=phoneInput ? phoneInput.value.replace(/\\\\\\\\D/g,'') : '';\\n    if(phoneInput && (phoneDigits.length < 10 || phoneDigits.length > 15)){\\n      phoneInput.setCustomValidity('Введите номер телефона с кодом страны или города.');\\n      phoneInput.reportValidity();\\n      return;\\n    }\\n    if(phoneInput) phoneInput.setCustomValidity('');\\n    var data=new FormData(form);\\n    var name=String(data.get('n\"}\r\n",
+    "stderr": "",
+    "duration_sec": 5.597,
+    "files": [],
+    "files_skipped": [],
+    "job": "77dc0351bd34465c82120a36cb4dd229"
+  }
+}

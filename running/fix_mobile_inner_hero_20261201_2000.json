@@ -1,0 +1,11 @@
+{
+  "job_id": "fix_mobile_inner_hero_20261201_2000",
+  "status": "running",
+  "started_at": "2026-12-01T15:29:32Z",
+  "source_repository": "dbnzzdbnz/servis-remstroi",
+  "source_branch": "main",
+  "source_sha": "3a98d11d69a1eea02ecb9e3728ac80ad51edc54d",
+  "stream_id": "stream_22036b923f",
+  "worker_session_id": "8eb17fdf83aa4338835db0d9ec24c0a4",
+  "claim_id": "79a74b075adc4c8382fc3619960b3868"
+}

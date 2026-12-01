@@ -1,0 +1,27 @@
+{
+  "schema": "chat-cloud-result/v2",
+  "job_id": "enhance_zalivka_editorial_form_20261201_2230",
+  "stream_id": "stream_22036b923f",
+  "stream_name": "ОТ ФУНДАМЕНТА ДА КРОВЛИ",
+  "repository": "dbnzzdbnz/servis-remstroi",
+  "branch": "main",
+  "status": "failed",
+  "local_sandbox_job_id": "6402098447eb4f80a919d5110d3f44d6",
+  "duration_seconds": 7.538,
+  "started_at": "2026-12-01T16:18:26Z",
+  "finished_at": "2026-12-01T16:18:26Z",
+  "source_sha": "468a2acb5f5342cf12adf2a910a7b24169b2ac12",
+  "input_files": [],
+  "output_files": [],
+  "output_warnings": [],
+  "report": {
+    "status": "error",
+    "exit_code": 1,
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\r\n  File \"C:\\Users\\dbnzd\\AppData\\Local\\Temp\\sandbox_5e77wo9n\\task.py\", line 111, in <module>\r\n    if page.count(estimate_marker)!=1: raise RuntimeError('Could not locate estimate card photo insertion point')\r\n                                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\r\nRuntimeError: Could not locate estimate card photo insertion point\r\n",
+    "duration_sec": 4.029,
+    "files": [],
+    "files_skipped": [],
+    "job": "6402098447eb4f80a919d5110d3f44d6"
+  }
+}

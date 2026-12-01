@@ -1,0 +1,27 @@
+{
+  "schema": "chat-cloud-result/v2",
+  "job_id": "browser_env_check_zalivka_20261201",
+  "stream_id": "stream_22036b923f",
+  "stream_name": "ОТ ФУНДАМЕНТА ДА КРОВЛИ",
+  "repository": "dbnzzdbnz/servis-remstroi",
+  "branch": "main",
+  "status": "completed",
+  "local_sandbox_job_id": "6854237f24524c0a9fdb0b84a73c9301",
+  "duration_seconds": 10.545,
+  "started_at": "2026-12-01T16:47:22Z",
+  "finished_at": "2026-12-01T16:47:22Z",
+  "source_sha": "8751af1a077ef8e4dbff6ba657e2a7d07238b5b3",
+  "input_files": [],
+  "output_files": [],
+  "output_warnings": [],
+  "report": {
+    "status": "ok",
+    "exit_code": 0,
+    "stdout": "{\"modules\": {\"selenium\": true, \"playwright\": false, \"pyppeteer\": false}, \"endpoints\": {\"http://127.0.0.1:9222/json/version\": {\"error\": \"HTTPConnectionPool(host='127.0.0.1', port=9222): Max retries exceeded with url: /json/version (Caused by ConnectTimeoutError(<HTTPConnection(host='127.0.0.1', port=9222) at 0x207d0f84440>, 'Connection to 127.0.0.1 timed out. (connect timeout=2)'))\"}, \"http://localhost:9222/json/version\": {\"error\": \"HTTPConnectionPool(host='localhost', port=9222): Max retries exceeded with url: /json/version (Caused by ConnectTimeoutError(<HTTPConnection(host='localhost', port=9222) at 0x207d0f760d0>, 'Connection to localhost timed out. (connect timeout=2)'))\"}, \"http://127.0.0.1:9515/status\": {\"error\": \"HTTPConnectionPool(host='127.0.0.1', port=9515): Max retries exceeded with url: /status (Caused by ConnectTimeoutError(<HTTPConnection(host='127.0.0.1', port=9515) at 0x207d0f76990>, 'Connection to 127.0.0.1 timed out. (connect timeout=2)'))\"}}}\r\n",
+    "stderr": "",
+    "duration_sec": 8.783,
+    "files": [],
+    "files_skipped": [],
+    "job": "6854237f24524c0a9fdb0b84a73c9301"
+  }
+}

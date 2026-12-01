@@ -1,0 +1,27 @@
+{
+  "schema": "chat-cloud-result/v2",
+  "job_id": "implement_two_mail_forms_thankyou_privacy_fix_20261201_2120",
+  "stream_id": "stream_22036b923f",
+  "stream_name": "ОТ ФУНДАМЕНТА ДА КРОВЛИ",
+  "repository": "dbnzzdbnz/servis-remstroi",
+  "branch": "main",
+  "status": "completed",
+  "local_sandbox_job_id": "450d82f38fde413daaecc9b78bb7f0a7",
+  "duration_seconds": 13.34,
+  "started_at": "2026-12-01T18:04:56Z",
+  "finished_at": "2026-12-01T18:04:56Z",
+  "source_sha": "82526df5603badc51811c3b71404027f769c53e5",
+  "input_files": [],
+  "output_files": [],
+  "output_warnings": [],
+  "report": {
+    "status": "ok",
+    "exit_code": 0,
+    "stdout": "{\"status\": \"ok\", \"files\": {\"pages/service-zalivka-fundamentov.php\": {\"bytes\": 60615, \"sha256\": \"d4117d46b4e380bb54d646523aed838317ba3fcf075ccb9d345f395e479ee939\", \"write\": {\"upload_id\": \"03d095efb39828ca10d3c1fc25dd36a1\", \"path\": \"pages/service-zalivka-fundamentov.php\", \"bytes\": 60615, \"sha256\": \"d4117d46b4e380bb54d646523aed838317ba3fcf075ccb9d345f395e479ee939\", \"backup\": {\"schema\": \"cloud-agent-site-file-backup/v1\", \"remote_path\": \"pages/service-zalivka-fundamentov.php\", \"backup_path\": \"C:\\\\Users\\\\dbnzd\\\\OneDrive\\\\Рабочий стол\\\\CloudAgent_4\\\\backups\\\\site_files\\\\20261201T180447470680Z-12c544\\\\pages\\\\service-zalivka-fundamentov.php.bak\", \"created_at\": \"2026-12-01T18:04:48.011478+00:00\", \"size_bytes\": 60944, \"sha256\": \"9f03bba9b7592b49a6b5521177256be993b0ce76c51cf2a520f8394b38896930\"}, \"committed\": true}, \"readback\": true}, \"includes/after-footer.php\": {\"bytes\": 44293, \"sha256\": \"bbeb23d3475a2cd1f0ef5a180df54833f0194c7a5523c6e200f18e3c44aedf75\", \"write\": {\"upload_id\": \"2ca496b600c2261eae0e21a854f39467\", \"path\": \"includes/after-footer.php\", \"bytes\": 44293, \"sha256\": \"bbeb23d3475a2cd1f0ef5a180df54833f0194c7a5523c6e200f18e3c44aedf75\", \"backup\": {\"schema\": \"cloud-agent-site-file-backup/v1\", \"remote_path\": \"includes/after-footer.php\", \"backup_path\": \"C:\\\\Users\\\\dbnzd\\\\OneDrive\\\\Рабочий стол\\\\CloudAgent_4\\\\backups\\\\site_files\\\\20261201T180449433170Z-1c10c7\\\\includes\\\\after-footer.php.bak\", \"created_at\": \"2026-12-01T18:04:49.968779+00:00\", \"size_bytes\": 44300, \"sha256\": \"da8d4b58a2bb13ede529caa42b4d0dcad9b66a47970ed7c02fe612ce558e4e9e\"}, \"committed\": true}, \"readback\": true}, \"submit-application.php\": {\"bytes\": 11620, \"sha256\": \"138d0379b7634198de8fa0fb38e223b67c2805e6bcefd066777ea0bb674df352\"}, \"spasibo/index.php\": {\"bytes\": 2681, \"sha256\": \"ea621c2d2fc7a8b0c42811214b9d885f171ba20091eb9ac866a8efe938a8c399\"}, \"privacy/index.php\": {\"bytes\": 7752, \"sha256\": \"f74787a2b0d7fee5bc184f4a686359b7d62eb6f91d60f88cf83e260cb464ad81\"}}, \"php_syntax\": {\"submit-application.php\": {\"unavailable\": \"FileNotFoundError: [WinError 2] Не удается найти указанный файл\"}, \"spasibo/index.php\": {\"unavailable\": \"FileNotFoundError: [WinError 2] Не удается найти указанный файл\"}, \"privacy/index.php\": {\"unavailable\": \"FileNotFoundError: [WinError 2] Не удается найти указанный файл\"}, \"pages/service-zalivka-fundamentov.php\": {\"unavailable\": \"FileNotFoundError: [WinError 2] Не удается найти указанный файл\"}}, \"recipients\": [\"alex_stroy2015@mail.ru\", \"5954399@mail.ru\"]}\r\n",
+    "stderr": "",
+    "duration_sec": 11.453,
+    "files": [],
+    "files_skipped": [],
+    "job": "450d82f38fde413daaecc9b78bb7f0a7"
+  }
+}

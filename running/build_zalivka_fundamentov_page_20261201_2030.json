@@ -1,0 +1,11 @@
+{
+  "job_id": "build_zalivka_fundamentov_page_20261201_2030",
+  "status": "running",
+  "started_at": "2026-12-01T15:46:07Z",
+  "source_repository": "dbnzzdbnz/servis-remstroi",
+  "source_branch": "main",
+  "source_sha": "eeb0c1c473f8bb009685b3d3196ae547e35a7278",
+  "stream_id": "stream_22036b923f",
+  "worker_session_id": "8eb17fdf83aa4338835db0d9ec24c0a4",
+  "claim_id": "b88773ee6e1c40daa1804296fe2a2795"
+}

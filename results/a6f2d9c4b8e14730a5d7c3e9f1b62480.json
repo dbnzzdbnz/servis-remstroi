@@ -1,0 +1,27 @@
+{
+  "schema": "chat-cloud-result/v2",
+  "job_id": "a6f2d9c4b8e14730a5d7c3e9f1b62480",
+  "stream_id": "stream_22036b923f",
+  "stream_name": "ОТ ФУНДАМЕНТА ДА КРОВЛИ",
+  "repository": "dbnzzdbnz/servis-remstroi",
+  "branch": "main",
+  "status": "completed",
+  "local_sandbox_job_id": "7b80eea879124772ae9eea78c1a6326e",
+  "duration_seconds": 35.247,
+  "started_at": "2026-12-01T11:08:18Z",
+  "finished_at": "2026-12-01T11:08:18Z",
+  "source_sha": "972fd2b7172dcee394e6807d5ff03d8f4ef2f53e",
+  "input_files": [],
+  "output_files": [],
+  "output_warnings": [],
+  "report": {
+    "status": "ok",
+    "exit_code": 0,
+    "stdout": "{\"desktop\": {\"carouselCounter\": \"01 / 07\", \"clientWidth\": 1403, \"ctaBackground\": \"linear-gradient(101deg, rgb(33, 106, 19) 0%, rgba(32, 101, 16, 0.99) 38%, rgba(29, 90, 16, 0.9) 52%, rgba(25, 72, 14, 0.58) 70%, rgba(21, 57, 12, 0.18) 100%), url(\\\"https://servis-remstroi.ru/servis-hero-house-hq.png\\\"), radial-gradient(at 82% 18%, rgba(210, 235, 145, 0.2), rgba(0, 0, 0, 0) 40%)\", \"ctaBgSize\": \"cover, auto 112%, cover\", \"desktopOverflow\": false, \"emailLinks\": [{\"href\": \"mailto:alex_stroy2015@mail.ru\", \"text\": \"✉\\nalex_stroy2015@mail.ru\"}, {\"href\": \"mailto:alex_stroy2015@mail.ru\", \"text\": \"alex_stroy2015@mail.ru\"}, {\"href\": \"mailto:alex_stroy2015@mail.ru\", \"text\": \"\"}, {\"href\": \"mailto:alex_stroy2015@mail.ru\", \"text\": \"Или напишите на alex_stroy2015@mail.ru\"}], \"imageLoads\": [{\"loaded\": false, \"naturalHeight\": 512, \"naturalWidth\": 1024, \"src\": \"service-foundation.png\"}, {\"loaded\": false, \"naturalHeight\": 512, \"naturalWidth\": 1024, \"src\": \"service-roof.png\"}, {\"loaded\": false, \"naturalHeight\": 512, \"naturalWidth\": 1024, \"src\": \"service-exterior.png\"}, {\"loaded\": false, \"naturalHeight\": 512, \"naturalWidth\": 1024, \"src\": \"service-interior.png\"}, {\"loaded\": false, \"naturalHeight\": 512, \"naturalWidth\": 1024, \"src\": \"service-renovation.png\"}, {\"loaded\": false, \"naturalHeight\": 512, \"naturalWidth\": 1024, \"src\": \"service-terrace.png\"}, {\"loaded\": false, \"naturalHeight\": 512, \"naturalWidth\": 1024, \"src\": \"service-foundation.png\"}, {\"loaded\": false, \"naturalHeight\": 512, \"naturalWidth\": 1024, \"src\": \"service-roof.png\"}, {\"loaded\": false, \"naturalHeight\": 512, \"naturalWidth\": 1024, \"src\": \"service-exterior.png\"}, {\"loaded\": false, \"naturalHeight\": 512, \"naturalWidth\": 1024, \"src\": \"service-interior.png\"}, {\"loaded\": false, \"naturalHeight\": 512, \"naturalWidth\": 1024, \"src\": \"service-renovation.png\"}, {\"loaded\": false, \"naturalHeight\": 512, \"naturalWidth\": 1024, \"src\": \"service-terrace.png\"}], \"newMailCount\": 8, \"nextDisabled\": false, \"oldMailPresent\": false, \"prevDisabled\": true, \"scrollWidth\": 1403, \"slideCount\": 7, \"slideLabels\": [\"ОТЗЫВ НА САЙТЕ\", \"ТЕМАТИКА РАБОТ\", \"ТЕМАТИКА РАБОТ\", \"ТЕМАТИКА РАБОТ\", \"ТЕМАТИКА РАБОТ\", \"ТЕМАТИКА РАБОТ\", \"ТЕМАТИКА РАБОТ\"], \"title\": \"Servis-Remstroi — ремонт и строительство от фундамента до кровли\"}, \"carouselNext\": {\"counter\": \"02 / 07\", \"firstSlideHidden\": \"true\"}, \"carouselPrev\": {\"counter\": \"01 / 07\", \"firstSlideHidden\": \"false\"}, \"modal\": {\"aria\": \"false\", \"cards\": 7, \"originalReviewPresent\": true, \"serviceCards\": 6, \"visible\": true}, \"modalClosed\": true, \"mobile\": {\"allButtonWidth\": 314, \"clientWidth\": 390, \"counter\": \"01 / 07\", \"ctaHeight\": 609.46875, \"ctaWidth\": 354, \"emailColors\": [\"rgb(255, 255, 255)\", \"rgba(255, 255, 255, 0.78)\", \"rgb(45, 62, 32)\", \"rgb(56, 107, 32)\"], \"emailVisible\": false, \"overflow\": false, \"reviewsWidth\": 354, \"scrollWidth\": 390, \"slides\": 7, \"viewport\": 390}}\r\n",
+    "stderr": "",
+    "duration_sec": 33.368,
+    "files": [],
+    "files_skipped": [],
+    "job": "7b80eea879124772ae9eea78c1a6326e"
+  }
+}

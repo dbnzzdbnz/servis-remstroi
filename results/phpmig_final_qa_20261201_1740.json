@@ -1,0 +1,27 @@
+{
+  "schema": "chat-cloud-result/v2",
+  "job_id": "phpmig_final_qa_20261201_1740",
+  "stream_id": "stream_22036b923f",
+  "stream_name": "ОТ ФУНДАМЕНТА ДА КРОВЛИ",
+  "repository": "dbnzzdbnz/servis-remstroi",
+  "branch": "main",
+  "status": "completed",
+  "local_sandbox_job_id": "5882237a640b48529e2016d71d20be7a",
+  "duration_seconds": 8.258,
+  "started_at": "2026-12-01T14:27:20Z",
+  "finished_at": "2026-12-01T14:27:20Z",
+  "source_sha": "8e96566fb6a1d424b961fd6689f0501cbe1cb332",
+  "input_files": [],
+  "output_files": [],
+  "output_warnings": [],
+  "report": {
+    "status": "ok",
+    "exit_code": 0,
+    "stdout": "{\"/\": {\"status\": 200, \"type\": \"text/html; charset=UTF-8\", \"location\": null, \"bytes\": 219932, \"body\": \"<!doctype html>\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n<html lang=\\\"ru\\\"><head><meta charset=\\\"utf-8\\\">\\n<base href=\\\"/\\\"><meta name=\\\"viewport\\\" content=\\\"width=device-width, initial-scale=1\\\"><meta name=\\\"theme-color\\\" content=\\\"#245c\"}, \"/index.php\": {\"status\": 200, \"type\": \"text/html; charset=UTF-8\", \"location\": null, \"bytes\": 219932, \"body\": \"<!doctype html>\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n<html lang=\\\"ru\\\"><head><meta charset=\\\"utf-8\\\">\\n<base href=\\\"/\\\"><meta name=\\\"viewport\\\" content=\\\"width=device-width, initial-scale=1\\\"><meta name=\\\"theme-color\\\" content=\\\"#245c\"}, \"/index.html\": {\"status\": 200, \"type\": \"text/html; charset=utf-8\", \"location\": null, \"bytes\": 219916, \"body\": \"<!doctype html>\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n<html lang=\\\"ru\\\"><head><meta charset=\\\"utf-8\\\"><meta name=\\\"viewport\\\" content=\\\"width=device-width, initial-scale=1\\\"><meta name=\\\"theme-color\\\" content=\\\"#245c12\\\"><meta name=\\\"\"}, \"/includes/\": {\"status\": 403, \"type\": \"text/html; charset=iso-8859-1\", \"location\": null, \"bytes\": 199, \"body\": \"<!DOCTYPE HTML PUBLIC \\\"-//IETF//DTD HTML 2.0//EN\\\">\\n<html><head>\\n<title>403 Forbidden</title>\\n</head><body>\\n<h1>Forbidden</h1>\\n<p>You don't have permission to access this resource.</p>\\n</body></html>\\n\"}, \"/pages/\": {\"status\": 403, \"type\": \"text/html; charset=iso-8859-1\", \"location\": null, \"bytes\": 199, \"body\": \"<!DOCTYPE HTML PUBLIC \\\"-//IETF//DTD HTML 2.0//EN\\\">\\n<html><head>\\n<title>403 Forbidden</title>\\n</head><body>\\n<h1>Forbidden</h1>\\n<p>You don't have permission to access this resource.</p>\\n</body></html>\\n\"}, \"/includes/header.php\": {\"status\": 403, \"type\": \"text/html; charset=iso-8859-1\", \"location\": null, \"bytes\": 199, \"body\": \"<!DOCTYPE HTML PUBLIC \\\"-//IETF//DTD HTML 2.0//EN\\\">\\n<html><head>\\n<title>403 Forbidden</title>\\n</head><body>\\n<h1>Forbidden</h1>\\n<p>You don't have permission to access this resource.</p>\\n</body></html>\\n\"}, \"/includes/footer.php\": {\"status\": 403, \"type\": \"text/html; charset=iso-8859-1\", \"location\": null, \"bytes\": 199, \"body\": \"<!DOCTYPE HTML PUBLIC \\\"-//IETF//DTD HTML 2.0//EN\\\">\\n<html><head>\\n<title>403 Forbidden</title>\\n</head><body>\\n<h1>Forbidden</h1>\\n<p>You don't have permission to access this resource.</p>\\n</body></html>\\n\"}, \"/pages/home.php\": {\"status\": 403, \"type\": \"text/html; charset=iso-8859-1\", \"location\": null, \"bytes\": 199, \"body\": \"<!DOCTYPE HTML PUBLIC \\\"-//IETF//DTD HTML 2.0//EN\\\">\\n<html><head>\\n<title>403 Forbidden</title>\\n</head><body>\\n<h1>Forbidden</h1>\\n<p>You don't have permission to access this resource.</p>\\n</body></html>\\n\"}, \"/cloud-agent/updater.php\": {\"status\": 405, \"type\": \"application/json; charset=utf-8\", \"location\": null, \"bytes\": 87, \"body\": null}, \"/servis-logo-6-transparent.png\": {\"status\": 200, \"type\": \"image/png\", \"location\": null, \"bytes\": 800000, \"body\": null}, \"/works-01.webp\": {\"status\": 200, \"type\": \"image/webp\", \"location\": null, \"bytes\": 168258, \"body\": null}, \"cloud_agent_post_no_key\": {\"status\": 403, \"type\": \"application/json; charset=utf-8\", \"location\": null, \"bytes\": 113, \"body\": null}, \"files\": {\"index.php\": {\"size\": 405, \"permissions\": \"644\"}, \".htaccess\": {\"size\": 203, \"permissions\": \"644\"}, \"includes/bootstrap.php\": {\"size\": 172, \"permissions\": \"644\"}, \"includes/head.php\": {\"size\": 107764, \"permissions\": \"644\"}, \"includes/header.php\": {\"size\": 14085, \"permissions\": \"644\"}, \"includes/footer.php\": {\"size\": 4186, \"permissions\": \"644\"}, \"includes/after-footer.php\": {\"size\": 44221, \"permissions\": \"644\"}, \"pages/home.php\": {\"size\": 49603, \"permissions\": \"644\"}, \"includes/.htaccess\": {\"size\": 131, \"permissions\": \"644\"}, \"pages/.htaccess\": {\"size\": 131, \"permissions\": \"644\"}, \"cloud-agent/updater.php\": {\"size\": 53165, \"permissions\": \"600\"}, \"config/.htaccess\": {\"size\": 208, \"permissions\": \"644\"}}, \"verified_original_index_backup\": {\"count\": 2, \"latest\": {\"backup_id\": \"private-backups/index.20261201_172604.166d9217.html.bak\", \"original_path\": \"index.html\", \"size_bytes\": 219916, \"modified\": 1796135164, \"sha256\": \"56d9e40cad275c47cf9cc8079e97306b3e30069eaa934dc73bc70675589e61fa\", \"created_at\": 1796135164}}, \"status\": \"ok\"}\r\n",
+    "stderr": "",
+    "duration_sec": 5.71,
+    "files": [],
+    "files_skipped": [],
+    "job": "5882237a640b48529e2016d71d20be7a"
+  }
+}

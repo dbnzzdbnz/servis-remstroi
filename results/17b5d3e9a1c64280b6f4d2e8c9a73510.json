@@ -1,0 +1,27 @@
+{
+  "schema": "chat-cloud-result/v2",
+  "job_id": "17b5d3e9a1c64280b6f4d2e8c9a73510",
+  "stream_id": "stream_22036b923f",
+  "stream_name": "ОТ ФУНДАМЕНТА ДА КРОВЛИ",
+  "repository": "dbnzzdbnz/servis-remstroi",
+  "branch": "main",
+  "status": "completed",
+  "local_sandbox_job_id": "78065ae43a1a4cc2955eed038ff200a9",
+  "duration_seconds": 17.976,
+  "started_at": "2026-12-01T09:14:38Z",
+  "finished_at": "2026-12-01T09:14:38Z",
+  "source_sha": "8a5c8404b9cd2f9c30efc6f3c3ae508fd7bb766d",
+  "input_files": [],
+  "output_files": [],
+  "output_warnings": [],
+  "report": {
+    "status": "ok",
+    "exit_code": 0,
+    "stdout": "{\"initial\": {\"bodyOverflow\": \"visible\", \"clientWidth\": 390, \"htmlOverflow\": \"visible\", \"innerWidth\": 391, \"offenders\": [{\"bottom\": 71, \"cls\": \"header-contact\", \"id\": \"\", \"left\": 175, \"overflow\": \"visible\", \"position\": \"static\", \"right\": 390.578125, \"tag\": \"DIV\", \"top\": 31, \"transform\": \"none\", \"width\": 215.578125}, {\"bottom\": 71, \"cls\": \"header-social header-social-max\", \"id\": \"\", \"left\": 350.578125, \"overflow\": \"visible\", \"position\": \"static\", \"right\": 390.578125, \"tag\": \"A\", \"top\": 31, \"transform\": \"none\", \"width\": 40}], \"scrollWidth\": 391}, \"steps\": {\"contains\": false, \"hit\": null, \"iconZ\": \"1\", \"rect\": {\"h\": 34, \"w\": 34, \"x\": 138, \"y\": 2824.75}, \"scrollY\": 171, \"z\": \"9\"}}\r\n",
+    "stderr": "",
+    "duration_sec": 15.225,
+    "files": [],
+    "files_skipped": [],
+    "job": "78065ae43a1a4cc2955eed038ff200a9"
+  }
+}

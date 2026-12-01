@@ -1,0 +1,11 @@
+{
+  "job_id": "fix_zalivka_navigation_gallery_typography_v2_20261201",
+  "status": "running",
+  "started_at": "2026-12-01T16:44:11Z",
+  "source_repository": "dbnzzdbnz/servis-remstroi",
+  "source_branch": "main",
+  "source_sha": "04c86946af88fbb563ea5a82da96e39bdbfa503a",
+  "stream_id": "stream_22036b923f",
+  "worker_session_id": "8eb17fdf83aa4338835db0d9ec24c0a4",
+  "claim_id": "548bce517947421cbfc6038caf04b0b7"
+}

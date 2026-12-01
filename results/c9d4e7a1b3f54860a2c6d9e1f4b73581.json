@@ -1,0 +1,27 @@
+{
+  "schema": "chat-cloud-result/v2",
+  "job_id": "c9d4e7a1b3f54860a2c6d9e1f4b73581",
+  "stream_id": "stream_22036b923f",
+  "stream_name": "ОТ ФУНДАМЕНТА ДА КРОВЛИ",
+  "repository": "dbnzzdbnz/servis-remstroi",
+  "branch": "main",
+  "status": "completed",
+  "local_sandbox_job_id": "e2f4b6aa4c844e1f9d880b51ab413598",
+  "duration_seconds": 3.61,
+  "started_at": "2026-12-01T08:03:56Z",
+  "finished_at": "2026-12-01T08:03:56Z",
+  "source_sha": "bd78874db9afc13f181f9cf53f061c15ca903100",
+  "input_files": [],
+  "output_files": [],
+  "output_warnings": [],
+  "report": {
+    "status": "ok",
+    "exit_code": 0,
+    "stdout": "{\"checks\": [{\"path\": \"C:\\\\Users\\\\dbnzd\\\\OneDrive\\\\Рабочий стол\\\\CloudAgent_4\\\\jobs\\\\streams\\\\stream_22036b923f\\\\2e11ebf6fe1641f3be7e3a4cd1279550\", \"exists\": false}, {\"path\": \"C:\\\\Users\\\\dbnzd\\\\OneDrive\\\\Рабочий стол\\\\CloudAgent_4\\\\jobs\\\\streams\\\\stream_22036b923f\\\\c28fb54c5f76469b9c9b58eee82eeb08\", \"exists\": false}, {\"path\": \"C:\\\\Users\\\\dbnzd\\\\OneDrive\\\\Рабочий стол\\\\CloudAgent_4\\\\jobs\\\\streams\\\\stream_22036b923f\\\\5f3406a953ec4bfdb91bc61d14d09bd3\", \"exists\": false}], \"hits\": []}\r\n",
+    "stderr": "",
+    "duration_sec": 0.269,
+    "files": [],
+    "files_skipped": [],
+    "job": "e2f4b6aa4c844e1f9d880b51ab413598"
+  }
+}

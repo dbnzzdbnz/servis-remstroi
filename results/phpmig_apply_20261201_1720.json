@@ -1,0 +1,27 @@
+{
+  "schema": "chat-cloud-result/v2",
+  "job_id": "phpmig_apply_20261201_1720",
+  "stream_id": "stream_22036b923f",
+  "stream_name": "ОТ ФУНДАМЕНТА ДА КРОВЛИ",
+  "repository": "dbnzzdbnz/servis-remstroi",
+  "branch": "main",
+  "status": "failed",
+  "local_sandbox_job_id": "d97dbb60dc0a4971b3af919a0c613ccb",
+  "duration_seconds": 5.301,
+  "started_at": "2026-12-01T14:18:15Z",
+  "finished_at": "2026-12-01T14:18:15Z",
+  "source_sha": "ca8855a3a4f8b32d14b6ab73e92652b01631df9a",
+  "input_files": [],
+  "output_files": [],
+  "output_warnings": [],
+  "report": {
+    "status": "error",
+    "exit_code": 1,
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\r\n  File \"C:\\Users\\dbnzd\\AppData\\Local\\Temp\\sandbox_anok524s\\task.py\", line 54, in <module>\r\n    if api.exists(p):\r\n       ~~~~~~~~~~^^^\r\n  File \"C:\\Users\\dbnzd\\OneDrive\\Рабочий стол\\CloudAgent_4\\sandbox\\sbx.py\", line 390, in exists\r\n    self.stat(path)\r\n    ~~~~~~~~~^^^^^^\r\n  File \"C:\\Users\\dbnzd\\OneDrive\\Рабочий стол\\CloudAgent_4\\sandbox\\sbx.py\", line 385, in stat\r\n    return self._data(self._call({\"op\": \"stat\", \"path\": self._legacy._path(path)}))\r\n           ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\r\n  File \"C:\\Users\\dbnzd\\OneDrive\\Рабочий стол\\CloudAgent_4\\sandbox\\sbx.py\", line 300, in _data\r\n    raise SbxError(message)\r\nsbx.SbxError: Файловая операция отклонена. Проверьте путь, права доступа и защиту секретных файлов.\r\n",
+    "duration_sec": 2.632,
+    "files": [],
+    "files_skipped": [],
+    "job": "d97dbb60dc0a4971b3af919a0c613ccb"
+  }
+}

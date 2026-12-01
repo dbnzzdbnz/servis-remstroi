@@ -1,0 +1,27 @@
+{
+  "schema": "chat-cloud-result/v2",
+  "job_id": "e94a2c6d8b1f4370a5d7e3c9f2b61480",
+  "stream_id": "stream_22036b923f",
+  "stream_name": "ОТ ФУНДАМЕНТА ДА КРОВЛИ",
+  "repository": "dbnzzdbnz/servis-remstroi",
+  "branch": "main",
+  "status": "completed",
+  "local_sandbox_job_id": "86f7106c1ef84d18ba862fcac00e57fe",
+  "duration_seconds": 22.674,
+  "started_at": "2026-12-01T09:11:26Z",
+  "finished_at": "2026-12-01T09:11:26Z",
+  "source_sha": "e467ac670d5fcbc2bcfb162e3240729c593e66f6",
+  "input_files": [],
+  "output_files": [],
+  "output_warnings": [],
+  "report": {
+    "status": "ok",
+    "exit_code": 0,
+    "stdout": "{\"desktop\": {\"avatarLoaded\": true, \"buttonAnimation\": \"ctaButtonPulse\", \"ctaBackground\": \"linear-gradient(101deg, rgb(33, 106, 19) 0%, rgba(32, 101, 16, 0.99) 38%, rgba(29, 90, 16, 0.9) 52%, rgba(25, 72, 14, 0.58) 70%, rgba(21, 57, 12, 0.18) 100%), url(\\\"https://servis-remstroi.ru/servis-cta-house.png\\\"), radial-gradient(at 82% 18%, rgba(210, 235, 145, 0.2), rgba(0, 0, 0, 0) 40%)\", \"ctaBackgroundSize\": \"cover, auto 112%, cover\", \"desktopOverflow\": false, \"docWidth\": 1403, \"email\": {\"background\": \"rgba(10, 45, 7, 0.32)\", \"color\": \"rgb(255, 255, 255)\", \"visible\": true}, \"modalInitiallyHidden\": true, \"reviewSlides\": 1, \"stepNumbers\": [{\"iconZ\": \"1\", \"parentZ\": \"1\", \"position\": \"absolute\", \"rect\": {\"height\": 34, \"left\": 924.15625, \"top\": 1950.203125, \"width\": 34}, \"text\": \"1\", \"z\": \"9\"}, {\"iconZ\": \"1\", \"parentZ\": \"1\", \"position\": \"absolute\", \"rect\": {\"height\": 34, \"left\": 1198.546875, \"top\": 1950.203125, \"width\": 34}, \"text\": \"2\", \"z\": \"9\"}, {\"iconZ\": \"1\", \"parentZ\": \"1\", \"position\": \"absolute\", \"rect\": {\"height\": 34, \"left\": 924.15625, \"top\": 2144.140625, \"width\": 34}, \"text\": \"3\", \"z\": \"9\"}, {\"iconZ\": \"1\", \"parentZ\": \"1\", \"position\": \"absolute\", \"rect\": {\"height\": 34, \"left\": 1198.546875, \"top\": 2144.140625, \"width\": 34}, \"text\": \"4\", \"z\": \"9\"}], \"title\": \"Servis-Remstroi — ремонт и строительство от фундамента до кровли\", \"viewAll\": true, \"viewport\": 1403}, \"modalOpen\": {\"aria\": \"false\", \"bodyLocked\": true, \"hidden\": false, \"panelVisible\": true, \"text\": \"×\\nОБРАТНАЯ СВЯЗЬ\\nОтзывы наших клиентов\\n\\nЗдесь собраны опубликованные отзывы о работе команды.\\n\\nАнна и Сергей\\nМосковская область\\n★★★★★\\n\\n«Отличная команда! Ремонтировали наш деревянный дом — результат превзошёл ожидания. Быстро, качественно, красиво!»\\n\\nСейчас опубликован один отзыв. Для добавления остальных нужны тексты и согласие их авторов на публикацию.\"}, \"modalClose\": {\"aria\": \"true\", \"bodyLocked\": false, \"hidden\": true}, \"mobile\": {\"buttonWidth\": 413, \"ctaHeight\": 543.421875, \"ctaWidth\": 461, \"emailColor\": \"rgb(255, 255, 255)\", \"emailRect\": {\"height\": 41, \"width\": 259.015625}, \"innerWidth\": 512, \"overflow\": false, \"reviewSlides\": 1, \"reviewWidth\": 461, \"scrollWidth\": 497, \"sectionWidth\": 497, \"viewport\": 497}, \"assets\": [{\"bytes\": 40095, \"ok\": true, \"status\": 200, \"url\": \"/servis-cta-house.png\"}, {\"bytes\": 15753, \"ok\": true, \"status\": 200, \"url\": \"/servis-review-couple.png\"}]}\r\n",
+    "stderr": "",
+    "duration_sec": 19.74,
+    "files": [],
+    "files_skipped": [],
+    "job": "86f7106c1ef84d18ba862fcac00e57fe"
+  }
+}

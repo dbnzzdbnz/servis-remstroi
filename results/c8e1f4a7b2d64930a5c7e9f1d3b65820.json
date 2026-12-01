@@ -1,0 +1,27 @@
+{
+  "schema": "chat-cloud-result/v2",
+  "job_id": "c8e1f4a7b2d64930a5c7e9f1d3b65820",
+  "stream_id": "stream_22036b923f",
+  "stream_name": "ОТ ФУНДАМЕНТА ДА КРОВЛИ",
+  "repository": "dbnzzdbnz/servis-remstroi",
+  "branch": "main",
+  "status": "failed",
+  "local_sandbox_job_id": "15695a04b8c4445b8b101be1e700bd81",
+  "duration_seconds": 2.21,
+  "started_at": "2026-12-01T12:26:26Z",
+  "finished_at": "2026-12-01T12:26:26Z",
+  "source_sha": "99287ce8b05bcce5c7475685d34f31943f084cb9",
+  "input_files": [],
+  "output_files": [],
+  "output_warnings": [],
+  "report": {
+    "status": "error",
+    "exit_code": 1,
+    "stdout": "",
+    "stderr": "  File \"C:\\Users\\dbnzd\\AppData\\Local\\Temp\\sandbox_g05231za\\task.py\", line 527\r\n    'form_handler_preserved':'document.querySelectorAll(\\\\'[data-open-callback]\\\\')' in actual,\r\n                                                                                ^\r\nSyntaxError: unexpected character after line continuation character\r\n",
+    "duration_sec": 0.348,
+    "files": [],
+    "files_skipped": [],
+    "job": "15695a04b8c4445b8b101be1e700bd81"
+  }
+}

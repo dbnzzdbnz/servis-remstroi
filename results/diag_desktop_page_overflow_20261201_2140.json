@@ -1,0 +1,27 @@
+{
+  "schema": "chat-cloud-result/v2",
+  "job_id": "diag_desktop_page_overflow_20261201_2140",
+  "stream_id": "stream_22036b923f",
+  "stream_name": "ОТ ФУНДАМЕНТА ДА КРОВЛИ",
+  "repository": "dbnzzdbnz/servis-remstroi",
+  "branch": "main",
+  "status": "completed",
+  "local_sandbox_job_id": "bdb485bd55c3413f8da5e3aa58ad5d45",
+  "duration_seconds": 13.767,
+  "started_at": "2026-12-01T15:54:31Z",
+  "finished_at": "2026-12-01T15:54:31Z",
+  "source_sha": "a75638762286fcdaffe1144eda65cda486857ca6",
+  "input_files": [],
+  "output_files": [],
+  "output_warnings": [],
+  "report": {
+    "status": "ok",
+    "exit_code": 0,
+    "stdout": "{\"error\": \"JavascriptException()\", \"traceback\": \"Traceback (most recent call last):\\n  File \\\"C:\\\\Users\\\\dbnzd\\\\AppData\\\\Local\\\\Temp\\\\sandbox_mtfmho_b\\\\task.py\\\", line 35, in <module>\\n    res=d.execute_script(\\\"\\\"\\\"\\n    const root=document.documentElement,body=document.body,W=root.clientWidth;\\n    ...<20 lines>...\\n     offenders};\\n    \\\"\\\"\\\")\\n  File \\\"C:\\\\Users\\\\dbnzd\\\\OneDrive\\\\\\u0420\\u0430\\u0431\\u043e\\u0447\\u0438\\u0439 \\u0441\\u0442\\u043e\\u043b\\\\CloudAgent_4\\\\sandbox\\\\libs\\\\selenium\\\\webdriver\\\\remote\\\\webdriver.py\\\", line 680, in execute_script\\n    return self.execute(command, {\\\"script\\\": script, \\\"args\\\": converted_args})[\\\"value\\\"]\\n           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\\n  File \\\"C:\\\\Users\\\\dbnzd\\\\OneDrive\\\\\\u0420\\u0430\\u0431\\u043e\\u0447\\u0438\\u0439 \\u0441\\u0442\\u043e\\u043b\\\\CloudAgent_4\\\\sandbox\\\\libs\\\\selenium\\\\webdriver\\\\remote\\\\webdriver.py\\\", line 569, in execute\\n    self.error_handler.check_response(response)\\n    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^\\n  File \\\"C:\\\\Users\\\\dbnzd\\\\OneDrive\\\\\\u0420\\u0430\\u0431\\u043e\\u0447\\u0438\\u0439 \\u0441\\u0442\\u043e\\u043b\\\\CloudAgent_4\\\\sandbox\\\\libs\\\\selenium\\\\webdriver\\\\remote\\\\errorhandler.py\\\", line 234, in check_response\\n    raise exception_class(message, screen, stacktrace)\\nselenium.common.exceptions.JavascriptException: Message: javascript error: Cannot read properties of null (reading 'parentElement')\\n  (Session info: chrome=158.0.8127.38)\\nStacktrace:\\nSymbols not available. Dumping unresolved backtrace:\\n\\t(No symbol) [0x7ff725590f05]\\n\\t(No symbol) [0x7ff725491db0]\\n\\t(No symbol) [0x7ff725313433]\\n\\t(No symbol) [0x7ff725316cbe]\\n\\t(No symbol) [0x7ff725318c82]\\n\\t(No symbol) [0x7ff725346cdf]\\n\\t(No symbol) [0x7ff72533cf5a]\\n\\t(No symbol) [0x7ff725345b01]\\n\\t(No symbol) [0x7ff72532bea1]\\n\\t(No symbol) [0x7ff72532d1d3]\\n\\t(No symbol) [0x7ff725a30f4f]\\n\\t(No symbol) [0x7ff725a57678]\\n\\t(No symbol) [0x7ff725a4af68]\\n\\t(No symbol) [0x7ff7256ae62e]\\n\\t(No symbol) [0x7ff7254a16f3]\\n\\t(No symbol) [0x7ff72549c304]\\n\\t(No symbol) [0x7ff72549c494]\\n\\t(No symbol) [0x7ff72548509c]\\n\\t(No symbol) [0x7ffaa4867374]\\n\\t(No symbol) [0x7ffaa4a1cc91]\\n\\n\"}\r\n",
+    "stderr": "",
+    "duration_sec": 11.114,
+    "files": [],
+    "files_skipped": [],
+    "job": "bdb485bd55c3413f8da5e3aa58ad5d45"
+  }
+}

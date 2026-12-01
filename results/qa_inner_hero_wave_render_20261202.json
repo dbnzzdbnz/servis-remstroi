@@ -1,0 +1,27 @@
+{
+  "schema": "chat-cloud-result/v2",
+  "job_id": "qa_inner_hero_wave_render_20261202",
+  "stream_id": "stream_22036b923f",
+  "stream_name": "ОТ ФУНДАМЕНТА ДА КРОВЛИ",
+  "repository": "dbnzzdbnz/servis-remstroi",
+  "branch": "main",
+  "status": "completed",
+  "local_sandbox_job_id": "68fe2e5519024f7da28f5ca10de9c4ef",
+  "duration_seconds": 19.035,
+  "started_at": "2026-12-01T17:16:18Z",
+  "finished_at": "2026-12-01T17:16:18Z",
+  "source_sha": "2018def879c208909a9aa3248c200dfe76724c1e",
+  "input_files": [],
+  "output_files": [],
+  "output_warnings": [],
+  "report": {
+    "status": "ok",
+    "exit_code": 0,
+    "stdout": "{\"status\": \"ok\", \"pages\": {\"catalog\": {\"afterHeight\": \"112px\", \"afterImage\": \"url(\\\"https://servis-remstroi.ru/assets/images/hero/inner-page-wave.svg\\\")\", \"beforeBg\": \"linear-gradient(rgba(255, 253, 247, 0) 48%, rgba(255, 253, 247, 0.96) 100%), linear-gradient(90deg, rgba(255, 249, 233, 0.93) 0%, rgba(255, 249, 233, 0.72) 55%, rgba(255, 249, 233, 0.333) 100%)\", \"found\": true, \"heroHeight\": 401, \"kind\": \"inner\"}, \"category\": {\"afterHeight\": \"112px\", \"afterImage\": \"url(\\\"https://servis-remstroi.ru/assets/images/hero/inner-page-wave.svg\\\")\", \"beforeBg\": \"linear-gradient(rgba(255, 253, 247, 0) 48%, rgba(255, 253, 247, 0.96) 100%), linear-gradient(90deg, rgba(255, 249, 233, 0.93) 0%, rgba(255, 249, 233, 0.72) 55%, rgba(255, 249, 233, 0.333) 100%)\", \"found\": true, \"heroHeight\": 401, \"kind\": \"inner\"}, \"service\": {\"afterHeight\": \"112px\", \"afterImage\": \"url(\\\"https://servis-remstroi.ru/assets/images/hero/inner-page-wave.svg\\\")\", \"beforeBg\": \"linear-gradient(rgba(255, 253, 247, 0) 48%, rgba(255, 253, 247, 0.96) 100%), linear-gradient(90deg, rgba(255, 249, 233, 0.93) 0%, rgba(255, 249, 233, 0.72) 55%, rgba(255, 249, 233, 0.333) 100%)\", \"found\": true, \"heroHeight\": 401, \"kind\": \"inner\"}, \"home\": {\"afterHeight\": \"150px\", \"afterImage\": \"url(\\\"https://servis-remstroi.ru/assets/images/hero/hero-wave.svg\\\")\", \"beforeBg\": \"linear-gradient(90deg, rgba(255, 249, 233, 0.96) 0%, rgba(255, 249, 233, 0.85) 23%, rgba(255, 249, 233, 0.333) 43%, rgba(0, 0, 0, 0) 66%)\", \"found\": true, \"heroHeight\": 833, \"kind\": \"home\"}, \"responsive\": {\"1440\": {\"blendLayers\": 21, \"docOverflow\": -15, \"heroHeight\": 401, \"viewport\": 1440, \"waveHeight\": \"112px\", \"waveImage\": \"url(\\\"https://servis-remstroi.ru/assets/images/hero/inner-page-wave.svg\\\")\"}, \"768\": {\"blendLayers\": 21, \"docOverflow\": -15, \"heroHeight\": 380, \"viewport\": 768, \"waveHeight\": \"112px\", \"waveImage\": \"url(\\\"https://servis-remstroi.ru/assets/images/hero/inner-page-wave.svg\\\")\"}, \"390\": {\"blendLayers\": 21, \"docOverflow\": 0, \"heroHeight\": 406, \"viewport\": 390, \"waveHeight\": \"84px\", \"waveImage\": \"url(\\\"https://servis-remstroi.ru/assets/images/hero/inner-page-wave.svg\\\")\"}, \"360\": {\"blendLayers\": 21, \"docOverflow\": 0, \"heroHeight\": 403, \"viewport\": 360, \"waveHeight\": \"84px\", \"waveImage\": \"url(\\\"https://servis-remstroi.ru/assets/images/hero/inner-page-wave.svg\\\")\"}}}}\r\n",
+    "stderr": "",
+    "duration_sec": 17.167,
+    "files": [],
+    "files_skipped": [],
+    "job": "68fe2e5519024f7da28f5ca10de9c4ef"
+  }
+}

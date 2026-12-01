@@ -1,0 +1,13 @@
+{
+  "schema": "chat-cloud-result/v2",
+  "job_id": "inspect_nav_pages_20261201_1905",
+  "stream_id": "stream_22036b923f",
+  "stream_name": "ОТ ФУНДАМЕНТА ДА КРОВЛИ",
+  "repository": "dbnzzdbnz/servis-remstroi",
+  "branch": "main",
+  "status": "failed",
+  "error": "GitHubError: GitHub HTTP 500: ",
+  "finished_at": "2026-12-01T15:00:09Z",
+  "source_sha": "77624f494ae76b5eda0a5797997897c6465be74a",
+  "output_files": []
+}

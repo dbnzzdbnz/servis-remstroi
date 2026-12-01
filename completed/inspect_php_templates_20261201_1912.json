@@ -1,0 +1,9 @@
+{
+  "job_id": "inspect_php_templates_20261201_1912",
+  "stream_id": "stream_22036b923f",
+  "status": "completed",
+  "source_sha": "b7d51f5c841d0c78c40340707d44888f131e12d6",
+  "result_path": "results/inspect_php_templates_20261201_1912.json",
+  "output_files": 0,
+  "finished_at": "2026-12-01T15:07:26Z"
+}

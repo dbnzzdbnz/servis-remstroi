@@ -1,0 +1,27 @@
+{
+  "schema": "chat-cloud-result/v2",
+  "job_id": "f2a6d9c4b8e14730a5c7d1e3f9b62480",
+  "stream_id": "stream_22036b923f",
+  "stream_name": "ОТ ФУНДАМЕНТА ДА КРОВЛИ",
+  "repository": "dbnzzdbnz/servis-remstroi",
+  "branch": "main",
+  "status": "completed",
+  "local_sandbox_job_id": "ff5acaa1945b459083ba56fe3177d570",
+  "duration_seconds": 20.267,
+  "started_at": "2026-12-01T12:38:11Z",
+  "finished_at": "2026-12-01T12:38:11Z",
+  "source_sha": "a8f660693498af25c38316550928b8daff39a779",
+  "input_files": [],
+  "output_files": [],
+  "output_warnings": [],
+  "report": {
+    "status": "ok",
+    "exit_code": 0,
+    "stdout": "{\"status\": \"browser_qa_ok\", \"base\": {\"cards\": 20, \"visible_credits\": 0, \"loaded_images\": 20, \"shadow\": \"none\", \"init_guard\": \"true\", \"page\": {\"client\": 1403, \"scroll\": 1403}}, \"carousel\": {\"counter_before\": \"01–03\", \"counter_after_arrow\": \"02–04\", \"drag_before\": \"420\", \"drag_after\": \"1074\"}, \"lightbox\": {\"before\": \"01 / 20\", \"next\": \"02 / 20\", \"prev\": \"01 / 20\", \"swipe\": \"02 / 20\"}, \"all_works\": {\"cards\": 20, \"nested_count\": \"05 / 20\", \"grid_retained\": true}, \"callback_forms\": {\".hero .btn[data-open-callback]\": true, \".cta-consult-button[data-open-callback]\": true, \".footer-project-button[data-open-callback]\": true}, \"mobile\": [{\"width\": 390, \"page\": {\"client\": 390, \"scroll\": 390}, \"all_modal\": {\"client\": 369, \"left\": 9.359375, \"right\": 380.640625, \"scroll\": 369, \"width\": 371.28125}, \"lightbox\": {\"left\": 9.359375, \"right\": 380.640625, \"width\": 371.28125}}, {\"width\": 360, \"page\": {\"client\": 360, \"scroll\": 360}, \"all_modal\": {\"client\": 341, \"left\": 8.625, \"right\": 351.375, \"scroll\": 341, \"width\": 342.75}, \"lightbox\": {\"left\": 8.625, \"right\": 351.375, \"width\": 342.75}}, {\"width\": 320, \"page\": {\"client\": 320, \"scroll\": 320}, \"all_modal\": {\"client\": 302, \"left\": 8, \"right\": 312, \"scroll\": 302, \"width\": 304}, \"lightbox\": {\"left\": 8, \"right\": 312, \"width\": 304}}], \"checks\": {\"20_cards\": true, \"20_photos_loaded\": true, \"source_labels_removed\": true, \"no_card_shadow\": true, \"single_init_guard\": true, \"carousel_arrow\": true, \"mouse_drag\": true, \"lightbox_arrows\": true, \"lightbox_swipe\": true, \"all_modal_exactly_20\": true, \"grid_opens_correct_photo\": true, \"grid_retained_after_photo\": true, \"three_ctas_open_form\": true, \"mobile_page_fit\": true, \"mobile_modal_fit\": true}}\r\n",
+    "stderr": "",
+    "duration_sec": 17.734,
+    "files": [],
+    "files_skipped": [],
+    "job": "ff5acaa1945b459083ba56fe3177d570"
+  }
+}

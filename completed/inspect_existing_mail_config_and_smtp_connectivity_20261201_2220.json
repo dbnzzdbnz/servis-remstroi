@@ -1,0 +1,9 @@
+{
+  "job_id": "inspect_existing_mail_config_and_smtp_connectivity_20261201_2220",
+  "stream_id": "stream_22036b923f",
+  "status": "completed",
+  "source_sha": "9485f4443391fbcce79beb602bbefb72ad325ebe",
+  "result_path": "results/inspect_existing_mail_config_and_smtp_connectivity_20261201_2220.json",
+  "output_files": 0,
+  "finished_at": "2026-12-01T18:11:48Z"
+}

@@ -1,0 +1,9 @@
+{
+  "job_id": "inspect_background_rules_compact_20261202_2305",
+  "stream_id": "stream_22036b923f",
+  "status": "completed",
+  "source_sha": "ad9a256a4583abceae9552b4ca6f0108e1d4f910",
+  "result_path": "results/inspect_background_rules_compact_20261202_2305.json",
+  "output_files": 0,
+  "finished_at": "2026-12-01T18:38:41Z"
+}

@@ -1,0 +1,9 @@
+{
+  "job_id": "send_single_synthetic_mail_test_20261201_2155",
+  "stream_id": "stream_22036b923f",
+  "status": "completed",
+  "source_sha": "7fbeca02d4e5a5baf768edfac11704c59ef49372",
+  "result_path": "results/send_single_synthetic_mail_test_20261201_2155.json",
+  "output_files": 0,
+  "finished_at": "2026-12-01T18:10:09Z"
+}

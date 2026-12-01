@@ -1,0 +1,9 @@
+{
+  "job_id": "inspect_legacy_dir_api_20261201_1923",
+  "stream_id": "stream_22036b923f",
+  "status": "completed",
+  "source_sha": "adb498ea79b83cb382305e4772f3948104b981b5",
+  "result_path": "results/inspect_legacy_dir_api_20261201_1923.json",
+  "output_files": 0,
+  "finished_at": "2026-12-01T15:09:47Z"
+}

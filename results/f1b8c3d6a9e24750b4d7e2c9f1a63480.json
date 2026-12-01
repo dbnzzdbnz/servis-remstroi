@@ -1,0 +1,27 @@
+{
+  "schema": "chat-cloud-result/v2",
+  "job_id": "f1b8c3d6a9e24750b4d7e2c9f1a63480",
+  "stream_id": "stream_22036b923f",
+  "stream_name": "ОТ ФУНДАМЕНТА ДА КРОВЛИ",
+  "repository": "dbnzzdbnz/servis-remstroi",
+  "branch": "main",
+  "status": "completed",
+  "local_sandbox_job_id": "1fb64ed0fc864d19a2fd3c1d6fb48279",
+  "duration_seconds": 17.458,
+  "started_at": "2026-12-01T08:40:39Z",
+  "finished_at": "2026-12-01T08:40:39Z",
+  "source_sha": "2d5b008990bc4a52b82e7079cc32de8b4001749c",
+  "input_files": [],
+  "output_files": [],
+  "output_warnings": [],
+  "report": {
+    "status": "ok",
+    "exit_code": 0,
+    "stdout": "{\"afterOpacity\": \"0.932321\", \"beforeOpacity\": \"0.932321\", \"bg\": \"linear-gradient(105deg, rgba(255, 255, 255, 0.14), rgba(255, 255, 255, 0.055))\", \"borderColor\": \"rgba(246, 218, 145, 0.216)\", \"color\": \"rgba(255, 241, 194, 0.98)\", \"forcedHover\": true, \"shadow\": \"rgba(255, 255, 255, 0.07) 0px 0.901317px 0px 0px inset, rgba(0, 0, 0, 0.11) 0px 7.21053px 18.0263px 0px\", \"transform\": \"matrix(1, 0, 0, 1, 5.85473, 0)\"}\r\n",
+    "stderr": "",
+    "duration_sec": 17.085,
+    "files": [],
+    "files_skipped": [],
+    "job": "1fb64ed0fc864d19a2fd3c1d6fb48279"
+  }
+}

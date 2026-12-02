@@ -1,0 +1,25 @@
+{
+  "status": "published",
+  "execution_status": "skipped",
+  "execute_step_outcome": "success",
+  "repository": "dbnzzdbnz/servis-remstroi",
+  "run_id": "46871876983",
+  "run_attempt": 1,
+  "source_commit": "ef2d72ddc66cbf3c65e5d02d77fd54aed52a1ff5",
+  "results_branch": "sandbox-results/run-46871876983-attempt-1",
+  "published_at_utc": "2026-12-02T11:30:58.967569+00:00",
+  "persisted_file_count": 1,
+  "persisted_bytes": 225,
+  "artifact_only_file_count": 0,
+  "artifact_only_files": [],
+  "excluded_sensitive_file_count": 0,
+  "excluded_sensitive_files": [],
+  "persisted_files": [
+    {
+      "path": "dispatch.json",
+      "size_bytes": 225,
+      "sha256": "384015b5b7b3ebae6f37d022d2f04ff4484342945bf3ea58995f120b23b9abf9"
+    }
+  ],
+  "actions_artifact": "cloud-sandbox-task-results-46871876983"
+}

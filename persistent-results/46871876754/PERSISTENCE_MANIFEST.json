@@ -1,0 +1,60 @@
+{
+  "status": "published",
+  "execution_status": "success",
+  "execute_step_outcome": "success",
+  "repository": "dbnzzdbnz/servis-remstroi",
+  "run_id": "46871876754",
+  "run_attempt": 1,
+  "source_commit": "ef2d72ddc66cbf3c65e5d02d77fd54aed52a1ff5",
+  "results_branch": "sandbox-results/run-46871876754-attempt-1",
+  "published_at_utc": "2026-12-02T11:31:40.785688+00:00",
+  "persisted_file_count": 8,
+  "persisted_bytes": 4261,
+  "artifact_only_file_count": 0,
+  "artifact_only_files": [],
+  "excluded_sensitive_file_count": 0,
+  "excluded_sensitive_files": [],
+  "persisted_files": [
+    {
+      "path": "dispatch.json",
+      "size_bytes": 476,
+      "sha256": "f183099d65d803e22b0e0b9e90c31e55ffb2c451e3c055ef18aad51401863873"
+    },
+    {
+      "path": "summary.json",
+      "size_bytes": 1319,
+      "sha256": "3551dabb7d6bdeb8c62712525cc9acf56f600ae82c8319f758660711ba5f9708"
+    },
+    {
+      "path": "summary.md",
+      "size_bytes": 687,
+      "sha256": "37c988512553052237b3c4f89aedc487ca8821eedeb7a97a038d9adce019db27"
+    },
+    {
+      "path": "tasks/setup-e2e-probe/artifacts/setup-e2e.json",
+      "size_bytes": 142,
+      "sha256": "d839fc2b29db8e53357c48a7ebf7600303b90892e45b0294838108582fbea134"
+    },
+    {
+      "path": "tasks/setup-e2e-probe/result.json",
+      "size_bytes": 817,
+      "sha256": "d0518aa9232a222bff4590b5d385bdce3fa4702240f9f3f44a4c535023307d47"
+    },
+    {
+      "path": "tasks/setup-e2e-probe/stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tasks/setup-e2e-probe/stdout.log",
+      "size_bytes": 24,
+      "sha256": "86968ab8d0cf262efb385f10f5ddad183a317338530439584b4022633dd0f86b"
+    },
+    {
+      "path": "tasks/setup-e2e-probe/workspace/_cloud_task.py",
+      "size_bytes": 796,
+      "sha256": "12d8a21283a991e8c5e516599ae2f8eb0d10a846b4be4c0b9f68551dda86dcde"
+    }
+  ],
+  "actions_artifact": "cloud-sandbox-task-results-46871876754"
+}
